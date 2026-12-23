@@ -1,0 +1,37 @@
+Running src/audit
+Running src/more
+Running src/practice
+Running src/independent
+Running src/frontier
+Running src/selective
+Running src/sweep
+Running src/endpoint
+Running src/path
+Running src/fixed
+Running proofs/check
+Running proofs/check8
+Running checks/recompute
+Running checks/secondary
+Running src/revoke
+Running explore/create
+Running src/mixed
+Running src/large
+Running bounded/run
+Running incidence/replay
+Running incidence/examples
+Running incidence/summarize
+Running checks/raw_check
+Running src/plots
+Running src/downstream
+Running src/joint
+Running src/shared
+Running verify/check
+Running verify/check_large
+Running verify/summarize
+Running verify/check_joint
+Running src/limits
+Running coupled/run
+Running src/sparse_joint
+Running coupled/verify
+Exact certificates, masks, selected policies, scope and bounded coverage all match.
+PASS

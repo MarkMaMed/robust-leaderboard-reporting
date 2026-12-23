@@ -1,0 +1,25 @@
+tag,space,anchor_masks,graph_edges,graph_forced,cap1_full,cap1_full_additional,cap1_coverage_mask_difference,cap1_half_coverage_mask_difference,cap1_min_solutions,cap1_min_additional,cap1_half_tied_exact_intersection,cap1_policy_matches,cap2_full,cap2_full_additional,cap2_coverage_mask_difference,cap2_half_coverage_mask_difference,cap2_min_solutions,cap2_min_additional,cap2_half_tied_exact_intersection,cap2_policy_matches,cap3_full,cap3_full_additional,cap3_coverage_mask_difference,cap3_half_coverage_mask_difference,cap3_min_solutions,cap3_min_additional,cap3_half_tied_exact_intersection,cap3_policy_matches,all_full,all_full_additional,all_coverage_mask_difference,all_half_coverage_mask_difference,all_min_solutions,all_min_additional,all_half_tied_exact_intersection,all_policy_matches,example_anchors,example_failed_pair,example_unlimited_drop,pair_mask_cap_comparisons
+cellular_iid_100,near,16384,15,2,4096,3953,16142,3432,1,1,1,0|0|1,288,145,15849,3432,3,3,0,0|0|1,146,3,13153,3229,19,3,1,0|0|1,143,0,0,0,16,0,1,1|1|1,CellOT|SCREEN|baseMLP|biolord|controlMean|scGen|scPRAM|scPreGAN,CellOT > scPRAM,baseReg|inVAE|scVIDR|trainMean,6946816
+cellular_iid_100,simplex,16384,12,8,64,54,16364,3432,1,1,0,0|0|1,10,0,16193,3432,3,0,0,0|0|1,10,0,15028,3421,3,0,1,1|0|1,10,0,0,0,3,0,1,1|1|1,,,,9961472
+cellular_iid_5000,near,16384,23,5,512,485,16329,3432,1,1,0,0|0|1,27,0,15682,3431,4,0,1,1|0|1,27,0,13340,3282,4,0,0,0|0|1,27,0,0,0,4,0,1,1|1|1,,,,6684672
+cellular_iid_5000,simplex,16384,0,14,1,0,16366,3432,1,0,0,0|0|1,1,0,16150,3432,1,0,0,0|0|1,1,0,12910,3038,1,0,0,0|0|1,1,0,0,0,1,0,1,1|1|1,,,,9830400
+cellular_ood_100,near,16384,5,1,8192,7790,15946,3432,1,1,2,0|0|1,2560,2158,15689,3432,3,3,2,0|0|1,482,80,13496,3262,8,8,0,0|0|1,402,0,0,0,16,0,2,1|1|1,SCREEN|baseMLP|baseReg|biolord,CellOT > scPRAM,scDisInFact|scGen|scVIDR,6750208
+cellular_ood_100,simplex,16384,22,6,256,241,16361,3432,1,1,0,0|0|1,15,0,16221,3432,6,0,0,0|0|1,15,0,15381,3432,6,0,0,0|0|1,15,0,0,0,6,0,1,1|1|1,,,,11206656
+cellular_ood_5000,near,16384,48,2,4096,4065,16331,3432,1,1,1,0|0|1,31,0,15629,3432,18,0,0,0|0|1,31,0,11339,2766,18,0,0,0|0|1,31,0,0,0,18,0,1,1|1|1,,,,6946816
+cellular_ood_5000,simplex,16384,0,13,2,0,16363,3432,1,0,0,0|0|1,2,0,16119,3432,1,0,0,0|0|1,2,0,14456,3403,1,0,0,0|0|1,2,0,0,0,1,0,1,1|1|1,,,,9830400
+chemical_combo_100,near,64,1,1,32,8,24,7,1,1,7,1|1|1,24,0,4,0,2,0,7,1|1|1,24,0,4,0,2,0,7,1|1|1,24,0,0,0,2,0,7,1|1|1,,,,3840
+chemical_combo_100,simplex,64,0,5,2,0,54,20,1,0,0,0|0|1,2,0,14,2,1,0,4,1|1|1,2,0,4,0,1,0,4,1|1|1,2,0,0,0,1,0,4,1|1|1,,,,6656
+chemical_combo_5000,near,64,1,1,32,8,16,4,1,1,7,1|1|1,24,0,0,0,2,0,7,1|1|1,24,0,0,0,2,0,7,1|1|1,24,0,0,0,2,0,7,1|1|1,,,,3840
+chemical_combo_5000,simplex,64,0,4,4,0,32,10,1,0,2,1|0|1,4,0,12,2,1,0,2,1|0|1,4,0,0,0,1,0,2,1|1|1,4,0,0,0,1,0,2,1|1|1,,,,5632
+chemical_single_100,near,512,5,3,64,40,469,126,1,1,0,0|0|1,26,2,356,117,2,1,0,0|0|1,24,0,162,45,1,0,1,1|1|1,24,0,0,0,1,0,1,1|1|1,baseControl|baseMLP|biolord|chemCPA|trainMean,biolord > baseMLP,CPA|PRnet|baseReg,90112
+chemical_single_100,simplex,512,1,7,4,1,501,126,1,1,0,0|0|1,3,0,377,121,2,0,1,0|0|1,3,0,140,50,2,0,2,0|1|1,3,0,0,0,2,0,3,1|1|1,,,,131072
+chemical_single_5000,near,512,3,6,8,4,478,126,1,1,0,0|0|1,4,0,293,96,3,0,1,1|0|1,4,0,91,22,3,0,3,1|0|1,4,0,0,0,3,0,3,1|1|1,,,,88064
+chemical_single_5000,simplex,512,0,9,1,0,492,126,1,0,0,0|0|1,1,0,380,119,1,0,1,1|1|1,1,0,96,26,1,0,1,1|1|1,1,0,0,0,1,0,1,1|1|1,,,,118784
+genetic_combo_100,near,16384,10,0,16384,15860,15860,3432,1,1,3,0|0|1,2720,2196,15546,3421,3,3,3,0|0|1,555,31,13149,3232,4,4,0,0|0|1,524,0,0,0,35,0,3,1|1|1,GenePert|baseControl|linearModel|scFoundation,AttentionPert > GenePert,GEARS|GeneCompass|baseReg|scELMo|trainMean,7208960
+genetic_combo_100,simplex,16384,31,5,512,497,16337,3432,1,1,0,0|0|1,15,0,16126,3432,5,0,0,0|0|1,15,0,14870,3432,5,0,1,1|0|1,15,0,0,0,5,0,1,1|1|1,,,,10878976
+genetic_combo_5000,near,16384,28,3,2048,1999,16317,3432,1,1,0,0|0|1,49,0,15416,3432,2,0,0,0|0|1,49,0,10946,2522,2,0,0,0|0|1,49,0,0,0,2,0,1,1|1|1,,,,6684672
+genetic_combo_5000,simplex,16384,6,10,16,11,16361,3432,1,1,0,0|0|1,5,0,16178,3432,4,0,0,0|0|1,5,0,14123,3379,4,0,1,0|0|1,5,0,0,0,4,0,3,1|1|1,,,,9306112
+genetic_single_100,near,16384,7,0,16384,15686,15686,3432,1,1,1,0|0|1,5120,4422,14539,3340,1,1,1,0|0|1,890,192,13182,3204,9,9,0,0|0|1,698,0,0,0,13,0,1,1|1|1,baseControl|baseMLP,AttentionPert > baseReg,GEARS|GeneCompass|scELMo,7208960
+genetic_single_100,simplex,16384,46,3,2048,2027,16298,3432,1,1,0,0|0|1,21,0,15888,3432,9,0,0,0|0|1,21,0,14249,3431,9,0,1,0|0|1,21,0,0,0,9,0,1,1|1|1,,,,9764864
+genetic_single_5000,near,16384,35,1,8192,8020,16205,3432,1,1,2,0|0|1,265,93,15236,3425,2,2,1,0|0|1,176,4,10533,2432,2,1,1,0|0|1,172,0,0,0,1,0,2,1|1|1,AttentionPert|GenePert|baseMLP|baseReg|linearModel|scouter|trainMean,baseControl > AttentionPert,GEARS|GeneCompass|biolord|scELMo,6684672
+genetic_single_5000,simplex,16384,19,6,256,238,16350,3432,1,1,0,0|0|1,18,0,16018,3432,9,0,1,0|0|1,18,0,14190,3430,9,0,1,1|1|1,18,0,0,0,9,0,2,1|1|1,,,,8519680

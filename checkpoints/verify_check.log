@@ -1,0 +1,25 @@
+cellular_iid_100 near edges 15 two extra 145 three extra 3 two conditional difference 15849
+cellular_iid_100 simplex edges 12 two extra 0 three extra 0 two conditional difference 16193
+cellular_iid_5000 near edges 23 two extra 0 three extra 0 two conditional difference 15682
+cellular_iid_5000 simplex edges 0 two extra 0 three extra 0 two conditional difference 16150
+cellular_ood_100 near edges 5 two extra 2158 three extra 80 two conditional difference 15689
+cellular_ood_100 simplex edges 22 two extra 0 three extra 0 two conditional difference 16221
+cellular_ood_5000 near edges 48 two extra 0 three extra 0 two conditional difference 15629
+cellular_ood_5000 simplex edges 0 two extra 0 three extra 0 two conditional difference 16119
+chemical_combo_100 near edges 1 two extra 0 three extra 0 two conditional difference 4
+chemical_combo_100 simplex edges 0 two extra 0 three extra 0 two conditional difference 14
+chemical_combo_5000 near edges 1 two extra 0 three extra 0 two conditional difference 0
+chemical_combo_5000 simplex edges 0 two extra 0 three extra 0 two conditional difference 12
+chemical_single_100 near edges 5 two extra 2 three extra 0 two conditional difference 356
+chemical_single_100 simplex edges 1 two extra 0 three extra 0 two conditional difference 377
+chemical_single_5000 near edges 3 two extra 0 three extra 0 two conditional difference 293
+chemical_single_5000 simplex edges 0 two extra 0 three extra 0 two conditional difference 380
+genetic_combo_100 near edges 10 two extra 2196 three extra 31 two conditional difference 15546
+genetic_combo_100 simplex edges 31 two extra 0 three extra 0 two conditional difference 16126
+genetic_combo_5000 near edges 28 two extra 0 three extra 0 two conditional difference 15416
+genetic_combo_5000 simplex edges 6 two extra 0 three extra 0 two conditional difference 16178
+genetic_single_100 near edges 7 two extra 4422 three extra 192 two conditional difference 14539
+genetic_single_100 simplex edges 46 two extra 0 three extra 0 two conditional difference 15888
+genetic_single_5000 near edges 35 two extra 93 three extra 4 two conditional difference 15236
+genetic_single_5000 simplex edges 19 two extra 0 three extra 0 two conditional difference 16018
+Checked 134862336 pair-mask-cap flags with two algorithms and all 96 archived rows

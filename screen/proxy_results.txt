@@ -1,0 +1,6 @@
+zero proxy: 20 verified full worlds, 796 actual reranked positives, 135 exact exclusion certificates (135 used)
+zero proxy: 948750 total joint events, 283 individual candidates, 1602 separate joint candidates
+zero proxy: 593 joint candidates excluded by cut enumeration, 213 by integer inequalities; positives by restored team [54, 39, 34, 26, 22, 32, 11, 25, 14, 4, 58, 37, 50, 17, 26, 15, 13, 15, 30, 51, 10, 49, 80, 36, 48]
+last proxy: 28 verified full worlds, 717 actual reranked positives, 115 exact exclusion certificates (115 used)
+last proxy: 948750 total joint events, 271 individual candidates, 1464 separate joint candidates
+last proxy: 554 joint candidates excluded by cut enumeration, 193 by integer inequalities; positives by restored team [54, 35, 34, 22, 19, 29, 11, 22, 13, 4, 53, 35, 47, 16, 25, 14, 13, 12, 28, 51, 8, 47, 53, 26, 46]

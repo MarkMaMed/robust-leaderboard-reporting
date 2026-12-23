@@ -1,0 +1,5 @@
+         multistart  pair_start  old_min  old_max  eligible  old  old_robust  optimal  nominal  top  greedy      random  all_robust  min_cost
+space                                                                                                                                        
+near            709         721      635      644       958  889         638      724      793  655     679  629.263553         918       128
+simplex         482         488      402      412      1380  854         408      491      666  389     462  388.169447        1021       139
+uniform         744         744      701      743       750  749         725      744      745  728     739  723.112263         750        60

@@ -1,0 +1,7 @@
+space,policy,eligible,zero,one,greedy,edges,nodes,upper_nodes
+simplex,deletion,1380,1021,1261,1260,378,3322,16
+simplex,addition,1380,204,404,395,33355,47481,1781
+simplex,both,1380,193,365,358,39410,10725,1694
+near,deletion,958,918,948,948,15,41,12
+near,addition,958,507,616,614,4065,1899,353
+near,both,958,480,580,578,5306,3618,470

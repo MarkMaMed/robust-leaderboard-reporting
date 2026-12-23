@@ -1,0 +1,5 @@
+# Preserve byte-exact reference files and nested checksum manifests on every platform.
+* -text
+*.npz binary
+*.npy binary
+*.gz binary

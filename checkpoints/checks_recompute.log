@@ -1,0 +1,20 @@
+cellular_iid_100 verified
+cellular_iid_5000 verified
+cellular_ood_100 verified
+cellular_ood_5000 verified
+chemical_combo_100 verified
+chemical_combo_5000 verified
+chemical_single_100 verified
+chemical_single_5000 verified
+genetic_combo_100 verified
+genetic_combo_5000 verified
+genetic_single_100 verified
+genetic_single_5000 verified
+ae_norman_from_scfoundation verified
+ae_adamson verified
+ae_replogle_k562_essential verified
+ae_replogle_rpe1_essential verified
+simplex {'N': 1380, 'fail': 1109, 'one': 359, 'd2': 811, 'd3': 967, 'min_anchors': 126, 'forced': 90, 'axes_fail': 198, 'ties': 21, 'half': 854, 'conditional_top': 655, 'conditional_random': 640.8283688533688, 'min_cond': 171, 'max_cond': 184, 'best': 231, 'top': 129, 'random': 117.89243534243533, 'cond_at_best': 679, 'check_count': 15566, 'below_margin_strict': 0}
+near {'N': 958, 'fail': 477, 'one': 40, 'd2': 216, 'd3': 311, 'min_anchors': 94, 'forced': 25, 'axes_fail': 291, 'ties': 30, 'half': 889, 'conditional_top': 768, 'conditional_random': 763.48281995782, 'min_cond': 182, 'max_cond': 184, 'best': 208, 'top': 149, 'random': 159.4016788766789, 'cond_at_best': 808, 'check_count': 10821, 'below_margin_strict': 0}
+uniform {'N': 750, 'fail': 81, 'one': 0, 'd2': 5, 'd3': 22, 'min_anchors': 37, 'forced': 0, 'axes_fail': 81, 'ties': 17302, 'half': 749, 'conditional_top': 741, 'conditional_random': 741.3212121212122, 'min_cond': 123, 'max_cond': 186, 'best': 186, 'top': 147, 'random': 164.76742701742702, 'cond_at_best': 745, 'check_count': 8433, 'below_margin_strict': 31, 'new_mix_fail': 455}
+single-criterion masks per ties rule: 249984

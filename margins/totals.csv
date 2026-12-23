@@ -1,0 +1,9 @@
+tau,rule,views,m,budget,eligible,u_without_anchors,i_without_anchors,j_without_anchors,u_opt,j_opt,num_u_opt,num_j_opt,num_both_opt,masks_at_budget,j_at_u_opt_selected,j_at_u_opt_min,j_at_u_opt_max,u_at_j_opt_selected,u_at_j_opt_min,u_at_j_opt_max,min_joint_gain_vs_u_opt,max_joint_gain_vs_u_opt,min_certificate_cost,max_certificate_cost,certificates_u_opt,certificates_j_opt_best,certificates_j_opt_worst,views_with_disjoint_optima
+0.25,ties_fail,12,142,70,1380,811,244,67,346,32,27,658,9,27748,51,51,52,479,381,532,19,20,35,186,1034,999,848,8
+0.25,strict_reversal,12,142,70,1380,811,244,67,346,32,27,658,9,27748,51,51,52,479,381,532,19,20,35,186,1034,999,848,8
+0.26,ties_fail,12,142,70,1377,790,235,65,313,30,23,621,8,27748,39,38,41,424,339,479,8,11,26,166,1064,1038,898,6
+0.26,strict_reversal,12,142,70,1377,790,235,65,313,30,23,621,8,27748,39,38,41,424,339,479,8,11,26,166,1064,1038,898,6
+0.30,ties_fail,12,142,70,1372,700,210,59,210,25,21,1178,12,27748,30,29,31,316,229,382,4,6,19,172,1162,1143,990,4
+0.30,strict_reversal,12,142,70,1372,700,210,59,210,25,21,1178,12,27748,30,29,31,316,229,382,4,6,19,172,1162,1143,990,4
+0.50,ties_fail,12,142,70,1326,276,110,35,28,6,2751,4648,2746,27748,9,8,10,61,31,92,2,4,3,64,1298,1295,1234,2
+0.50,strict_reversal,12,142,70,1326,276,110,35,28,6,2751,4648,2746,27748,9,8,10,61,31,92,2,4,3,64,1298,1295,1234,2

@@ -1,0 +1,7 @@
+margin,eligible,safe,integer_optimum,integer_edges,integer_upper_nodes,fractional_optimum,fractional_edges,fractional_upper_nodes,independent_optimum,independent_edges,independent_upper_nodes,shared_gain,fractional_extra_edges,independent_extra_edges,views,strict_advantage_views,fractional_difference_views
+1/10,1406,183,334,46768,1632,334,46768,1632,312,47671,2072,22,0,903,12,10,0
+1/5,1385,190,352,42252,1579,352,42252,1579,324,43395,1828,28,0,1143,12,11,0
+1/4,1380,193,365,39410,1694,365,39410,1694,333,41088,2046,32,0,1678,12,10,0
+13/50,1377,194,366,38764,2054,366,38764,2054,334,40619,2609,32,0,1855,12,11,0
+3/10,1372,198,374,35839,1747,374,35839,1747,343,38823,1809,31,0,2984,12,11,0
+1/2,1326,263,571,12745,3637,571,12746,3637,500,22726,1937,71,1,9981,12,11,1

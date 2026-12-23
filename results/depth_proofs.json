@@ -1,0 +1,8052 @@
+[
+ {
+  "tag": "cellular_iid_100",
+  "space": "near",
+  "d": 1,
+  "objective": "J",
+  "upper_set": [
+   "CellOT",
+   "SCREEN",
+   "baseMLP",
+   "baseReg",
+   "biolord",
+   "controlMean",
+   "inVAE"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "cellular_iid_100",
+  "space": "near",
+  "d": 1,
+  "objective": "I",
+  "upper_set": [
+   "CellOT",
+   "SCREEN",
+   "baseMLP",
+   "baseReg",
+   "biolord",
+   "controlMean",
+   "inVAE"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "cellular_iid_100",
+  "space": "near",
+  "d": 2,
+  "objective": "J",
+  "upper_set": [
+   "CellOT",
+   "SCREEN",
+   "baseMLP",
+   "controlMean",
+   "scGen",
+   "scPRAM",
+   "scPreGAN"
+  ],
+  "value": 1,
+  "forced": [
+   2,
+   5
+  ],
+  "proof": {
+   "edge": [
+    0,
+    9
+   ],
+   "children": [
+    {
+     "edge": [
+      1,
+      13
+     ],
+     "children": [
+      {
+       "edge": [
+        9,
+        10
+       ],
+       "children": [
+        {
+         "edge": [
+          4,
+          8
+         ],
+         "children": [
+          {
+           "packing": [
+            [
+             8,
+             11
+            ],
+            [
+             3,
+             10
+            ]
+           ]
+          },
+          {
+           "packing": [
+            [
+             4,
+             11
+            ],
+            [
+             3,
+             10
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "edge": [
+          4,
+          8
+         ],
+         "children": [
+          {
+           "packing": [
+            [
+             8,
+             11
+            ],
+            [
+             9,
+             12
+            ]
+           ]
+          },
+          {
+           "packing": [
+            [
+             4,
+             11
+            ],
+            [
+             9,
+             12
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "edge": [
+        1,
+        3
+       ],
+       "children": [
+        {
+         "packing": [
+          [
+           3,
+           10
+          ],
+          [
+           9,
+           12
+          ],
+          [
+           4,
+           8
+          ]
+         ]
+        },
+        {
+         "packing": [
+          [
+           1,
+           12
+          ],
+          [
+           9,
+           10
+          ],
+          [
+           4,
+           8
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "edge": [
+      0,
+      10
+     ],
+     "children": [
+      {
+       "edge": [
+        1,
+        3
+       ],
+       "children": [
+        {
+         "edge": [
+          4,
+          8
+         ],
+         "children": [
+          {
+           "packing": [
+            [
+             8,
+             11
+            ],
+            [
+             3,
+             10
+            ]
+           ]
+          },
+          {
+           "packing": [
+            [
+             4,
+             11
+            ],
+            [
+             3,
+             10
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "packing": [
+          [
+           1,
+           12
+          ],
+          [
+           10,
+           13
+          ],
+          [
+           4,
+           8
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "edge": [
+        1,
+        12
+       ],
+       "children": [
+        {
+         "edge": [
+          4,
+          8
+         ],
+         "children": [
+          {
+           "packing": [
+            [
+             8,
+             11
+            ],
+            [
+             0,
+             12
+            ]
+           ]
+          },
+          {
+           "packing": [
+            [
+             4,
+             11
+            ],
+            [
+             0,
+             12
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "packing": [
+          [
+           0,
+           13
+          ],
+          [
+           1,
+           3
+          ],
+          [
+           4,
+           8
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "tag": "cellular_iid_100",
+  "space": "near",
+  "d": 2,
+  "objective": "I",
+  "upper_set": [
+   "CellOT",
+   "SCREEN",
+   "baseMLP",
+   "controlMean",
+   "scGen",
+   "scPRAM",
+   "scPreGAN"
+  ],
+  "value": 1,
+  "forced": [
+   2,
+   5
+  ],
+  "proof": {
+   "edge": [
+    0,
+    9
+   ],
+   "children": [
+    {
+     "edge": [
+      1,
+      13
+     ],
+     "children": [
+      {
+       "edge": [
+        9,
+        10
+       ],
+       "children": [
+        {
+         "edge": [
+          4,
+          8
+         ],
+         "children": [
+          {
+           "packing": [
+            [
+             8,
+             11
+            ],
+            [
+             3,
+             10
+            ]
+           ]
+          },
+          {
+           "packing": [
+            [
+             4,
+             11
+            ],
+            [
+             3,
+             10
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "edge": [
+          4,
+          8
+         ],
+         "children": [
+          {
+           "packing": [
+            [
+             8,
+             11
+            ],
+            [
+             9,
+             12
+            ]
+           ]
+          },
+          {
+           "packing": [
+            [
+             4,
+             11
+            ],
+            [
+             9,
+             12
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "edge": [
+        1,
+        3
+       ],
+       "children": [
+        {
+         "packing": [
+          [
+           3,
+           10
+          ],
+          [
+           9,
+           12
+          ],
+          [
+           4,
+           8
+          ]
+         ]
+        },
+        {
+         "packing": [
+          [
+           1,
+           12
+          ],
+          [
+           9,
+           10
+          ],
+          [
+           4,
+           8
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "edge": [
+      0,
+      10
+     ],
+     "children": [
+      {
+       "edge": [
+        1,
+        3
+       ],
+       "children": [
+        {
+         "edge": [
+          4,
+          8
+         ],
+         "children": [
+          {
+           "packing": [
+            [
+             8,
+             11
+            ],
+            [
+             3,
+             10
+            ]
+           ]
+          },
+          {
+           "packing": [
+            [
+             4,
+             11
+            ],
+            [
+             3,
+             10
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "packing": [
+          [
+           1,
+           12
+          ],
+          [
+           10,
+           13
+          ],
+          [
+           4,
+           8
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "edge": [
+        1,
+        12
+       ],
+       "children": [
+        {
+         "edge": [
+          4,
+          8
+         ],
+         "children": [
+          {
+           "packing": [
+            [
+             8,
+             11
+            ],
+            [
+             0,
+             12
+            ]
+           ]
+          },
+          {
+           "packing": [
+            [
+             4,
+             11
+            ],
+            [
+             0,
+             12
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "packing": [
+          [
+           0,
+           13
+          ],
+          [
+           1,
+           3
+          ],
+          [
+           4,
+           8
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "tag": "cellular_iid_100",
+  "space": "simplex",
+  "d": 1,
+  "objective": "J",
+  "upper_set": [
+   "CellOT",
+   "SCREEN",
+   "baseMLP",
+   "controlMean",
+   "scPRAM",
+   "scPreGAN",
+   "trVAE"
+  ],
+  "value": 1,
+  "forced": [
+   0,
+   1,
+   2,
+   5,
+   9,
+   10,
+   12,
+   13
+  ],
+  "proof": {
+   "packing": []
+  }
+ },
+ {
+  "tag": "cellular_iid_100",
+  "space": "simplex",
+  "d": 1,
+  "objective": "I",
+  "upper_set": [
+   "CellOT",
+   "SCREEN",
+   "baseMLP",
+   "controlMean",
+   "scPRAM",
+   "trVAE",
+   "trainMean"
+  ],
+  "value": 2,
+  "forced": [
+   0,
+   1,
+   2,
+   5,
+   9,
+   10,
+   12,
+   13
+  ],
+  "proof": {
+   "packing": []
+  }
+ },
+ {
+  "tag": "cellular_iid_100",
+  "space": "simplex",
+  "d": 2,
+  "objective": "J",
+  "upper_set": [
+   "CellOT",
+   "SCREEN",
+   "baseMLP",
+   "baseReg",
+   "controlMean",
+   "trVAE",
+   "trainMean"
+  ],
+  "value": 3,
+  "forced": [
+   2
+  ],
+  "proof": {
+   "edge": [
+    0,
+    3
+   ],
+   "children": [
+    {
+     "edge": [
+      3,
+      10
+     ],
+     "children": [
+      {
+       "edge": [
+        10,
+        12
+       ],
+       "children": [
+        {
+         "packing": [
+          [
+           8,
+           11
+          ],
+          [
+           4,
+           12
+          ],
+          [
+           1,
+           5
+          ],
+          [
+           9,
+           13
+          ]
+         ]
+        },
+        {
+         "edge": [
+          10,
+          13
+         ],
+         "children": [
+          {
+           "packing": [
+            [
+             8,
+             11
+            ],
+            [
+             1,
+             5
+            ],
+            [
+             9,
+             13
+            ]
+           ]
+          },
+          {
+           "packing": [
+            [
+             1,
+             5
+            ],
+            [
+             8,
+             11
+            ],
+            [
+             9,
+             10
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "packing": [
+        [
+         8,
+         11
+        ],
+        [
+         3,
+         7
+        ],
+        [
+         4,
+         12
+        ],
+        [
+         1,
+         5
+        ],
+        [
+         9,
+         13
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "edge": [
+      0,
+      10
+     ],
+     "children": [
+      {
+       "edge": [
+        10,
+        12
+       ],
+       "children": [
+        {
+         "packing": [
+          [
+           8,
+           11
+          ],
+          [
+           4,
+           12
+          ],
+          [
+           1,
+           5
+          ],
+          [
+           9,
+           13
+          ]
+         ]
+        },
+        {
+         "edge": [
+          10,
+          13
+         ],
+         "children": [
+          {
+           "packing": [
+            [
+             8,
+             11
+            ],
+            [
+             1,
+             5
+            ],
+            [
+             9,
+             13
+            ]
+           ]
+          },
+          {
+           "packing": [
+            [
+             1,
+             5
+            ],
+            [
+             8,
+             11
+            ],
+            [
+             9,
+             10
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "edge": [
+        0,
+        12
+       ],
+       "children": [
+        {
+         "packing": [
+          [
+           8,
+           11
+          ],
+          [
+           4,
+           12
+          ],
+          [
+           1,
+           5
+          ],
+          [
+           9,
+           13
+          ]
+         ]
+        },
+        {
+         "packing": [
+          [
+           8,
+           11
+          ],
+          [
+           0,
+           4
+          ],
+          [
+           1,
+           5
+          ],
+          [
+           9,
+           13
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "tag": "cellular_iid_100",
+  "space": "simplex",
+  "d": 2,
+  "objective": "I",
+  "upper_set": [
+   "CellOT",
+   "SCREEN",
+   "baseMLP",
+   "baseReg",
+   "controlMean",
+   "scPRAM",
+   "trVAE"
+  ],
+  "value": 16,
+  "forced": [],
+  "proof": {
+   "edge": [
+    2,
+    5
+   ],
+   "children": [
+    {
+     "edge": [
+      5,
+      9
+     ],
+     "children": [
+      {
+       "edge": [
+        0,
+        8
+       ],
+       "children": [
+        {
+         "packing": [
+          [
+           3,
+           4
+          ],
+          [
+           1,
+           13
+          ],
+          [
+           9,
+           10
+          ],
+          [
+           6,
+           12
+          ],
+          [
+           8,
+           11
+          ]
+         ]
+        },
+        {
+         "edge": [
+          0,
+          9
+         ],
+         "children": [
+          {
+           "packing": [
+            [
+             6,
+             12
+            ],
+            [
+             3,
+             4
+            ],
+            [
+             1,
+             13
+            ],
+            [
+             9,
+             10
+            ]
+           ]
+          },
+          {
+           "packing": [
+            [
+             0,
+             10
+            ],
+            [
+             6,
+             12
+            ],
+            [
+             1,
+             13
+            ],
+            [
+             3,
+             4
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "edge": [
+        5,
+        12
+       ],
+       "children": [
+        {
+         "packing": [
+          [
+           1,
+           13
+          ],
+          [
+           3,
+           4
+          ],
+          [
+           0,
+           10
+          ],
+          [
+           6,
+           12
+          ],
+          [
+           8,
+           11
+          ]
+         ]
+        },
+        {
+         "edge": [
+          3,
+          5
+         ],
+         "children": [
+          {
+           "edge": [
+            0,
+            8
+           ],
+           "children": [
+            {
+             "edge": [
+              1,
+              5
+             ],
+             "children": [
+              {
+               "packing": [
+                [
+                 5,
+                 13
+                ],
+                [
+                 8,
+                 11
+                ]
+               ]
+              },
+              {
+               "packing": [
+                [
+                 1,
+                 13
+                ],
+                [
+                 8,
+                 11
+                ]
+               ]
+              }
+             ]
+            },
+            {
+             "edge": [
+              1,
+              5
+             ],
+             "children": [
+              {
+               "packing": [
+                [
+                 0,
+                 10
+                ],
+                [
+                 5,
+                 13
+                ]
+               ]
+              },
+              {
+               "packing": [
+                [
+                 0,
+                 10
+                ],
+                [
+                 1,
+                 13
+                ]
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "packing": [
+            [
+             0,
+             10
+            ],
+            [
+             8,
+             11
+            ],
+            [
+             1,
+             13
+            ],
+            [
+             3,
+             4
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "edge": [
+      0,
+      12
+     ],
+     "children": [
+      {
+       "edge": [
+        2,
+        13
+       ],
+       "children": [
+        {
+         "packing": [
+          [
+           3,
+           4
+          ],
+          [
+           1,
+           13
+          ],
+          [
+           9,
+           10
+          ],
+          [
+           6,
+           12
+          ],
+          [
+           8,
+           11
+          ]
+         ]
+        },
+        {
+         "packing": [
+          [
+           9,
+           10
+          ],
+          [
+           3,
+           4
+          ],
+          [
+           1,
+           2
+          ],
+          [
+           6,
+           12
+          ],
+          [
+           8,
+           11
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "edge": [
+        2,
+        13
+       ],
+       "children": [
+        {
+         "edge": [
+          0,
+          9
+         ],
+         "children": [
+          {
+           "packing": [
+            [
+             8,
+             11
+            ],
+            [
+             3,
+             4
+            ],
+            [
+             1,
+             13
+            ],
+            [
+             9,
+             10
+            ]
+           ]
+          },
+          {
+           "packing": [
+            [
+             0,
+             10
+            ],
+            [
+             8,
+             11
+            ],
+            [
+             1,
+             13
+            ],
+            [
+             3,
+             4
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "edge": [
+          0,
+          8
+         ],
+         "children": [
+          {
+           "packing": [
+            [
+             8,
+             11
+            ],
+            [
+             9,
+             10
+            ],
+            [
+             1,
+             2
+            ],
+            [
+             3,
+             4
+            ]
+           ]
+          },
+          {
+           "edge": [
+            0,
+            9
+           ],
+           "children": [
+            {
+             "packing": [
+              [
+               9,
+               10
+              ],
+              [
+               1,
+               2
+              ],
+              [
+               3,
+               4
+              ]
+             ]
+            },
+            {
+             "packing": [
+              [
+               0,
+               10
+              ],
+              [
+               1,
+               2
+              ],
+              [
+               3,
+               4
+              ]
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "tag": "cellular_iid_5000",
+  "space": "near",
+  "d": 1,
+  "objective": "J",
+  "upper_set": [
+   "CellOT",
+   "SCREEN",
+   "baseControl",
+   "baseMLP",
+   "baseReg",
+   "scGen",
+   "trainMean"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "cellular_iid_5000",
+  "space": "near",
+  "d": 1,
+  "objective": "I",
+  "upper_set": [
+   "CellOT",
+   "SCREEN",
+   "baseControl",
+   "baseMLP",
+   "baseReg",
+   "scGen",
+   "trainMean"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "cellular_iid_5000",
+  "space": "near",
+  "d": 2,
+  "objective": "J",
+  "upper_set": [
+   "CellOT",
+   "SCREEN",
+   "baseMLP",
+   "baseReg",
+   "scPRAM",
+   "scPreGAN",
+   "trVAE"
+  ],
+  "value": 2,
+  "forced": [
+   1,
+   3
+  ],
+  "proof": {
+   "packing": [
+    [
+     2,
+     9
+    ],
+    [
+     10,
+     13
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     0,
+     12
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     8,
+     11
+    ]
+   ]
+  }
+ },
+ {
+  "tag": "cellular_iid_5000",
+  "space": "near",
+  "d": 2,
+  "objective": "I",
+  "upper_set": [
+   "CellOT",
+   "SCREEN",
+   "baseControl",
+   "baseMLP",
+   "baseReg",
+   "inVAE",
+   "scGen"
+  ],
+  "value": 3,
+  "forced": [
+   1,
+   3
+  ],
+  "proof": {
+   "packing": [
+    [
+     2,
+     9
+    ],
+    [
+     10,
+     13
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     11,
+     12
+    ]
+   ]
+  }
+ },
+ {
+  "tag": "cellular_iid_5000",
+  "space": "simplex",
+  "d": 1,
+  "objective": "J",
+  "upper_set": [
+   "CellOT",
+   "SCREEN",
+   "baseControl",
+   "baseMLP",
+   "baseReg",
+   "scPRAM",
+   "trVAE"
+  ],
+  "value": 2,
+  "forced": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  "proof": {
+   "packing": []
+  }
+ },
+ {
+  "tag": "cellular_iid_5000",
+  "space": "simplex",
+  "d": 1,
+  "objective": "I",
+  "upper_set": [
+   "CellOT",
+   "SCREEN",
+   "baseControl",
+   "baseMLP",
+   "baseReg",
+   "scGen",
+   "scPRAM"
+  ],
+  "value": 7,
+  "forced": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   8,
+   9,
+   12
+  ],
+  "proof": {
+   "packing": []
+  }
+ },
+ {
+  "tag": "cellular_iid_5000",
+  "space": "simplex",
+  "d": 2,
+  "objective": "J",
+  "upper_set": [
+   "CellOT",
+   "SCREEN",
+   "baseControl",
+   "baseMLP",
+   "baseReg",
+   "scGen",
+   "scPRAM"
+  ],
+  "value": 4,
+  "forced": [],
+  "proof": {
+   "edge": [
+    1,
+    4
+   ],
+   "children": [
+    {
+     "edge": [
+      0,
+      4
+     ],
+     "children": [
+      {
+       "edge": [
+        3,
+        8
+       ],
+       "children": [
+        {
+         "packing": [
+          [
+           2,
+           9
+          ],
+          [
+           5,
+           8
+          ],
+          [
+           6,
+           11
+          ],
+          [
+           4,
+           12
+          ],
+          [
+           10,
+           13
+          ]
+         ]
+        },
+        {
+         "edge": [
+          4,
+          11
+         ],
+         "children": [
+          {
+           "edge": [
+            2,
+            3
+           ],
+           "children": [
+            {
+             "packing": [
+              [
+               6,
+               11
+              ],
+              [
+               3,
+               9
+              ],
+              [
+               10,
+               13
+              ]
+             ]
+            },
+            {
+             "packing": [
+              [
+               2,
+               9
+              ],
+              [
+               6,
+               11
+              ],
+              [
+               10,
+               13
+              ]
+             ]
+            }
+           ]
+          },
+          {
+           "edge": [
+            4,
+            13
+           ],
+           "children": [
+            {
+             "edge": [
+              2,
+              3
+             ],
+             "children": [
+              {
+               "packing": [
+                [
+                 3,
+                 9
+                ],
+                [
+                 10,
+                 13
+                ]
+               ]
+              },
+              {
+               "packing": [
+                [
+                 2,
+                 9
+                ],
+                [
+                 10,
+                 13
+                ]
+               ]
+              }
+             ]
+            },
+            {
+             "edge": [
+              2,
+              3
+             ],
+             "children": [
+              {
+               "packing": [
+                [
+                 3,
+                 9
+                ],
+                [
+                 4,
+                 6
+                ]
+               ]
+              },
+              {
+               "packing": [
+                [
+                 2,
+                 9
+                ],
+                [
+                 4,
+                 6
+                ]
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "edge": [
+        0,
+        8
+       ],
+       "children": [
+        {
+         "edge": [
+          3,
+          8
+         ],
+         "children": [
+          {
+           "packing": [
+            [
+             10,
+             13
+            ],
+            [
+             2,
+             9
+            ],
+            [
+             5,
+             8
+            ],
+            [
+             6,
+             11
+            ]
+           ]
+          },
+          {
+           "edge": [
+            2,
+            3
+           ],
+           "children": [
+            {
+             "packing": [
+              [
+               6,
+               11
+              ],
+              [
+               3,
+               9
+              ],
+              [
+               10,
+               13
+              ]
+             ]
+            },
+            {
+             "packing": [
+              [
+               2,
+               9
+              ],
+              [
+               6,
+               11
+              ],
+              [
+               10,
+               13
+              ]
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "edge": [
+          0,
+          2
+         ],
+         "children": [
+          {
+           "edge": [
+            2,
+            3
+           ],
+           "children": [
+            {
+             "packing": [
+              [
+               6,
+               11
+              ],
+              [
+               3,
+               9
+              ],
+              [
+               10,
+               13
+              ]
+             ]
+            },
+            {
+             "packing": [
+              [
+               2,
+               9
+              ],
+              [
+               6,
+               11
+              ],
+              [
+               10,
+               13
+              ]
+             ]
+            }
+           ]
+          },
+          {
+           "packing": [
+            [
+             10,
+             13
+            ],
+            [
+             3,
+             9
+            ],
+            [
+             0,
+             12
+            ],
+            [
+             6,
+             11
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "edge": [
+      1,
+      8
+     ],
+     "children": [
+      {
+       "edge": [
+        0,
+        8
+       ],
+       "children": [
+        {
+         "edge": [
+          3,
+          8
+         ],
+         "children": [
+          {
+           "packing": [
+            [
+             10,
+             13
+            ],
+            [
+             2,
+             9
+            ],
+            [
+             5,
+             8
+            ],
+            [
+             6,
+             11
+            ]
+           ]
+          },
+          {
+           "edge": [
+            2,
+            3
+           ],
+           "children": [
+            {
+             "packing": [
+              [
+               6,
+               11
+              ],
+              [
+               3,
+               9
+              ],
+              [
+               10,
+               13
+              ]
+             ]
+            },
+            {
+             "packing": [
+              [
+               2,
+               9
+              ],
+              [
+               6,
+               11
+              ],
+              [
+               10,
+               13
+              ]
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "edge": [
+          0,
+          2
+         ],
+         "children": [
+          {
+           "edge": [
+            2,
+            3
+           ],
+           "children": [
+            {
+             "packing": [
+              [
+               6,
+               11
+              ],
+              [
+               3,
+               9
+              ],
+              [
+               10,
+               13
+              ]
+             ]
+            },
+            {
+             "packing": [
+              [
+               2,
+               9
+              ],
+              [
+               6,
+               11
+              ],
+              [
+               10,
+               13
+              ]
+             ]
+            }
+           ]
+          },
+          {
+           "packing": [
+            [
+             10,
+             13
+            ],
+            [
+             3,
+             9
+            ],
+            [
+             0,
+             12
+            ],
+            [
+             6,
+             11
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "edge": [
+        1,
+        3
+       ],
+       "children": [
+        {
+         "edge": [
+          0,
+          2
+         ],
+         "children": [
+          {
+           "edge": [
+            2,
+            3
+           ],
+           "children": [
+            {
+             "packing": [
+              [
+               6,
+               11
+              ],
+              [
+               3,
+               9
+              ],
+              [
+               10,
+               13
+              ]
+             ]
+            },
+            {
+             "packing": [
+              [
+               2,
+               9
+              ],
+              [
+               6,
+               11
+              ],
+              [
+               10,
+               13
+              ]
+             ]
+            }
+           ]
+          },
+          {
+           "packing": [
+            [
+             10,
+             13
+            ],
+            [
+             3,
+             9
+            ],
+            [
+             0,
+             12
+            ],
+            [
+             6,
+             11
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "packing": [
+          [
+           10,
+           13
+          ],
+          [
+           0,
+           12
+          ],
+          [
+           2,
+           9
+          ],
+          [
+           1,
+           5
+          ],
+          [
+           6,
+           11
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "tag": "cellular_iid_5000",
+  "space": "simplex",
+  "d": 2,
+  "objective": "I",
+  "upper_set": [
+   "CellOT",
+   "SCREEN",
+   "baseControl",
+   "baseReg",
+   "scGen",
+   "scPRAM",
+   "scPreGAN"
+  ],
+  "value": 21,
+  "forced": [],
+  "proof": {
+   "edge": [
+    0,
+    4
+   ],
+   "children": [
+    {
+     "edge": [
+      4,
+      13
+     ],
+     "children": [
+      {
+       "edge": [
+        8,
+        9
+       ],
+       "children": [
+        {
+         "edge": [
+          9,
+          13
+         ],
+         "children": [
+          {
+           "edge": [
+            1,
+            13
+           ],
+           "children": [
+            {
+             "edge": [
+              2,
+              10
+             ],
+             "children": [
+              {
+               "packing": [
+                [
+                 6,
+                 11
+                ],
+                [
+                 10,
+                 13
+                ]
+               ]
+              },
+              {
+               "packing": [
+                [
+                 2,
+                 13
+                ],
+                [
+                 6,
+                 11
+                ]
+               ]
+              }
+             ]
+            },
+            {
+             "packing": [
+              [
+               1,
+               3
+              ],
+              [
+               2,
+               10
+              ],
+              [
+               6,
+               11
+              ]
+             ]
+            }
+           ]
+          },
+          {
+           "edge": [
+            1,
+            9
+           ],
+           "children": [
+            {
+             "packing": [
+              [
+               6,
+               11
+              ],
+              [
+               2,
+               10
+              ],
+              [
+               3,
+               9
+              ]
+             ]
+            },
+            {
+             "packing": [
+              [
+               1,
+               3
+              ],
+              [
+               2,
+               10
+              ],
+              [
+               6,
+               11
+              ]
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "edge": [
+          1,
+          13
+         ],
+         "children": [
+          {
+           "edge": [
+            6,
+            8
+           ],
+           "children": [
+            {
+             "edge": [
+              2,
+              10
+             ],
+             "children": [
+              {
+               "packing": [
+                [
+                 10,
+                 13
+                ],
+                [
+                 8,
+                 11
+                ]
+               ]
+              },
+              {
+               "packing": [
+                [
+                 2,
+                 13
+                ],
+                [
+                 8,
+                 11
+                ]
+               ]
+              }
+             ]
+            },
+            {
+             "edge": [
+              2,
+              10
+             ],
+             "children": [
+              {
+               "packing": [
+                [
+                 6,
+                 11
+                ],
+                [
+                 10,
+                 13
+                ]
+               ]
+              },
+              {
+               "packing": [
+                [
+                 2,
+                 13
+                ],
+                [
+                 6,
+                 11
+                ]
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "packing": [
+            [
+             1,
+             3
+            ],
+            [
+             2,
+             10
+            ],
+            [
+             6,
+             11
+            ],
+            [
+             8,
+             12
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "edge": [
+        8,
+        9
+       ],
+       "children": [
+        {
+         "edge": [
+          1,
+          4
+         ],
+         "children": [
+          {
+           "packing": [
+            [
+             2,
+             10
+            ],
+            [
+             3,
+             9
+            ],
+            [
+             6,
+             11
+            ],
+            [
+             4,
+             5
+            ]
+           ]
+          },
+          {
+           "edge": [
+            1,
+            9
+           ],
+           "children": [
+            {
+             "packing": [
+              [
+               6,
+               11
+              ],
+              [
+               2,
+               10
+              ],
+              [
+               3,
+               9
+              ]
+             ]
+            },
+            {
+             "packing": [
+              [
+               1,
+               3
+              ],
+              [
+               2,
+               10
+              ],
+              [
+               6,
+               11
+              ]
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "packing": [
+          [
+           2,
+           10
+          ],
+          [
+           1,
+           3
+          ],
+          [
+           4,
+           5
+          ],
+          [
+           6,
+           11
+          ],
+          [
+           8,
+           12
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "edge": [
+      0,
+      9
+     ],
+     "children": [
+      {
+       "edge": [
+        8,
+        9
+       ],
+       "children": [
+        {
+         "edge": [
+          9,
+          13
+         ],
+         "children": [
+          {
+           "edge": [
+            1,
+            13
+           ],
+           "children": [
+            {
+             "edge": [
+              2,
+              10
+             ],
+             "children": [
+              {
+               "packing": [
+                [
+                 6,
+                 11
+                ],
+                [
+                 10,
+                 13
+                ]
+               ]
+              },
+              {
+               "packing": [
+                [
+                 2,
+                 13
+                ],
+                [
+                 6,
+                 11
+                ]
+               ]
+              }
+             ]
+            },
+            {
+             "packing": [
+              [
+               1,
+               3
+              ],
+              [
+               2,
+               10
+              ],
+              [
+               6,
+               11
+              ]
+             ]
+            }
+           ]
+          },
+          {
+           "edge": [
+            1,
+            9
+           ],
+           "children": [
+            {
+             "packing": [
+              [
+               6,
+               11
+              ],
+              [
+               2,
+               10
+              ],
+              [
+               3,
+               9
+              ]
+             ]
+            },
+            {
+             "packing": [
+              [
+               1,
+               3
+              ],
+              [
+               2,
+               10
+              ],
+              [
+               6,
+               11
+              ]
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "edge": [
+          1,
+          13
+         ],
+         "children": [
+          {
+           "edge": [
+            6,
+            8
+           ],
+           "children": [
+            {
+             "edge": [
+              2,
+              10
+             ],
+             "children": [
+              {
+               "packing": [
+                [
+                 10,
+                 13
+                ],
+                [
+                 8,
+                 11
+                ]
+               ]
+              },
+              {
+               "packing": [
+                [
+                 2,
+                 13
+                ],
+                [
+                 8,
+                 11
+                ]
+               ]
+              }
+             ]
+            },
+            {
+             "edge": [
+              2,
+              10
+             ],
+             "children": [
+              {
+               "packing": [
+                [
+                 6,
+                 11
+                ],
+                [
+                 10,
+                 13
+                ]
+               ]
+              },
+              {
+               "packing": [
+                [
+                 2,
+                 13
+                ],
+                [
+                 6,
+                 11
+                ]
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "packing": [
+            [
+             1,
+             3
+            ],
+            [
+             2,
+             10
+            ],
+            [
+             6,
+             11
+            ],
+            [
+             8,
+             12
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "edge": [
+        0,
+        8
+       ],
+       "children": [
+        {
+         "edge": [
+          1,
+          13
+         ],
+         "children": [
+          {
+           "edge": [
+            6,
+            8
+           ],
+           "children": [
+            {
+             "edge": [
+              2,
+              10
+             ],
+             "children": [
+              {
+               "packing": [
+                [
+                 10,
+                 13
+                ],
+                [
+                 8,
+                 11
+                ]
+               ]
+              },
+              {
+               "packing": [
+                [
+                 2,
+                 13
+                ],
+                [
+                 8,
+                 11
+                ]
+               ]
+              }
+             ]
+            },
+            {
+             "edge": [
+              2,
+              10
+             ],
+             "children": [
+              {
+               "packing": [
+                [
+                 6,
+                 11
+                ],
+                [
+                 10,
+                 13
+                ]
+               ]
+              },
+              {
+               "packing": [
+                [
+                 2,
+                 13
+                ],
+                [
+                 6,
+                 11
+                ]
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "packing": [
+            [
+             1,
+             3
+            ],
+            [
+             2,
+             10
+            ],
+            [
+             6,
+             11
+            ],
+            [
+             8,
+             12
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "edge": [
+          0,
+          6
+         ],
+         "children": [
+          {
+           "edge": [
+            1,
+            13
+           ],
+           "children": [
+            {
+             "edge": [
+              2,
+              10
+             ],
+             "children": [
+              {
+               "packing": [
+                [
+                 6,
+                 11
+                ],
+                [
+                 10,
+                 13
+                ]
+               ]
+              },
+              {
+               "packing": [
+                [
+                 2,
+                 13
+                ],
+                [
+                 6,
+                 11
+                ]
+               ]
+              }
+             ]
+            },
+            {
+             "packing": [
+              [
+               1,
+               3
+              ],
+              [
+               2,
+               10
+              ],
+              [
+               6,
+               11
+              ]
+             ]
+            }
+           ]
+          },
+          {
+           "edge": [
+            1,
+            13
+           ],
+           "children": [
+            {
+             "edge": [
+              2,
+              10
+             ],
+             "children": [
+              {
+               "packing": [
+                [
+                 10,
+                 13
+                ],
+                [
+                 0,
+                 11
+                ]
+               ]
+              },
+              {
+               "packing": [
+                [
+                 2,
+                 13
+                ],
+                [
+                 0,
+                 11
+                ]
+               ]
+              }
+             ]
+            },
+            {
+             "packing": [
+              [
+               1,
+               3
+              ],
+              [
+               2,
+               10
+              ],
+              [
+               0,
+               11
+              ]
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "tag": "cellular_ood_100",
+  "space": "near",
+  "d": 1,
+  "objective": "J",
+  "upper_set": [
+   "CellOT",
+   "SCREEN",
+   "baseControl",
+   "baseMLP",
+   "baseReg",
+   "biolord",
+   "inVAE"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "cellular_ood_100",
+  "space": "near",
+  "d": 1,
+  "objective": "I",
+  "upper_set": [
+   "CellOT",
+   "SCREEN",
+   "baseControl",
+   "baseMLP",
+   "baseReg",
+   "biolord",
+   "inVAE"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "cellular_ood_100",
+  "space": "near",
+  "d": 2,
+  "objective": "J",
+  "upper_set": [
+   "CellOT",
+   "SCREEN",
+   "baseControl",
+   "baseMLP",
+   "baseReg",
+   "biolord",
+   "inVAE"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "cellular_ood_100",
+  "space": "near",
+  "d": 2,
+  "objective": "I",
+  "upper_set": [
+   "CellOT",
+   "SCREEN",
+   "baseControl",
+   "baseMLP",
+   "baseReg",
+   "biolord",
+   "inVAE"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "cellular_ood_100",
+  "space": "simplex",
+  "d": 1,
+  "objective": "J",
+  "upper_set": [
+   "CellOT",
+   "SCREEN",
+   "baseMLP",
+   "baseReg",
+   "biolord",
+   "scDisInFact",
+   "scPRAM"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "cellular_ood_100",
+  "space": "simplex",
+  "d": 1,
+  "objective": "I",
+  "upper_set": [
+   "CellOT",
+   "SCREEN",
+   "baseMLP",
+   "baseReg",
+   "biolord",
+   "scDisInFact",
+   "scPRAM"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "cellular_ood_100",
+  "space": "simplex",
+  "d": 2,
+  "objective": "J",
+  "upper_set": [
+   "SCREEN",
+   "baseMLP",
+   "baseReg",
+   "biolord",
+   "scPRAM",
+   "trVAE",
+   "trainMean"
+  ],
+  "value": 2,
+  "forced": [
+   1,
+   3,
+   4
+  ],
+  "proof": {
+   "packing": [
+    [
+     10,
+     13
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     7,
+     9
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     8,
+     11
+    ]
+   ]
+  }
+ },
+ {
+  "tag": "cellular_ood_100",
+  "space": "simplex",
+  "d": 2,
+  "objective": "I",
+  "upper_set": [
+   "CellOT",
+   "SCREEN",
+   "baseMLP",
+   "baseReg",
+   "biolord",
+   "trVAE",
+   "trainMean"
+  ],
+  "value": 11,
+  "forced": [
+   3
+  ],
+  "proof": {
+   "edge": [
+    4,
+    5
+   ],
+   "children": [
+    {
+     "packing": [
+      [
+       1,
+       2
+      ],
+      [
+       6,
+       12
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       0,
+       5
+      ],
+      [
+       7,
+       9
+      ],
+      [
+       10,
+       13
+      ]
+     ]
+    },
+    {
+     "packing": [
+      [
+       6,
+       12
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       7,
+       9
+      ],
+      [
+       10,
+       13
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "tag": "cellular_ood_5000",
+  "space": "near",
+  "d": 1,
+  "objective": "J",
+  "upper_set": [
+   "CellOT",
+   "SCREEN",
+   "baseControl",
+   "baseMLP",
+   "baseReg",
+   "biolord",
+   "inVAE"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "cellular_ood_5000",
+  "space": "near",
+  "d": 1,
+  "objective": "I",
+  "upper_set": [
+   "CellOT",
+   "SCREEN",
+   "baseControl",
+   "baseMLP",
+   "baseReg",
+   "biolord",
+   "inVAE"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "cellular_ood_5000",
+  "space": "near",
+  "d": 2,
+  "objective": "J",
+  "upper_set": [
+   "baseMLP",
+   "baseReg",
+   "inVAE",
+   "scDisInFact",
+   "scGen",
+   "scPRAM",
+   "scPreGAN"
+  ],
+  "value": 2,
+  "forced": [
+   3
+  ],
+  "proof": {
+   "edge": [
+    2,
+    9
+   ],
+   "children": [
+    {
+     "edge": [
+      6,
+      9
+     ],
+     "children": [
+      {
+       "edge": [
+        4,
+        7
+       ],
+       "children": [
+        {
+         "packing": [
+          [
+           1,
+           7
+          ],
+          [
+           10,
+           13
+          ],
+          [
+           8,
+           11
+          ],
+          [
+           9,
+           12
+          ]
+         ]
+        },
+        {
+         "packing": [
+          [
+           1,
+           4
+          ],
+          [
+           10,
+           13
+          ],
+          [
+           8,
+           11
+          ],
+          [
+           9,
+           12
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "edge": [
+        4,
+        7
+       ],
+       "children": [
+        {
+         "edge": [
+          6,
+          8
+         ],
+         "children": [
+          {
+           "packing": [
+            [
+             8,
+             11
+            ],
+            [
+             1,
+             7
+            ],
+            [
+             10,
+             13
+            ]
+           ]
+          },
+          {
+           "packing": [
+            [
+             6,
+             11
+            ],
+            [
+             1,
+             7
+            ],
+            [
+             10,
+             13
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "edge": [
+          4,
+          10
+         ],
+         "children": [
+          {
+           "edge": [
+            6,
+            8
+           ],
+           "children": [
+            {
+             "packing": [
+              [
+               8,
+               11
+              ],
+              [
+               10,
+               13
+              ]
+             ]
+            },
+            {
+             "packing": [
+              [
+               6,
+               11
+              ],
+              [
+               10,
+               13
+              ]
+             ]
+            }
+           ]
+          },
+          {
+           "edge": [
+            6,
+            8
+           ],
+           "children": [
+            {
+             "packing": [
+              [
+               1,
+               4
+              ],
+              [
+               8,
+               11
+              ]
+             ]
+            },
+            {
+             "packing": [
+              [
+               1,
+               4
+              ],
+              [
+               6,
+               11
+              ]
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "edge": [
+      2,
+      4
+     ],
+     "children": [
+      {
+       "edge": [
+        4,
+        7
+       ],
+       "children": [
+        {
+         "edge": [
+          6,
+          8
+         ],
+         "children": [
+          {
+           "packing": [
+            [
+             8,
+             11
+            ],
+            [
+             1,
+             7
+            ],
+            [
+             10,
+             13
+            ]
+           ]
+          },
+          {
+           "packing": [
+            [
+             6,
+             11
+            ],
+            [
+             1,
+             7
+            ],
+            [
+             10,
+             13
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "edge": [
+          4,
+          10
+         ],
+         "children": [
+          {
+           "edge": [
+            6,
+            8
+           ],
+           "children": [
+            {
+             "packing": [
+              [
+               8,
+               11
+              ],
+              [
+               10,
+               13
+              ]
+             ]
+            },
+            {
+             "packing": [
+              [
+               6,
+               11
+              ],
+              [
+               10,
+               13
+              ]
+             ]
+            }
+           ]
+          },
+          {
+           "edge": [
+            6,
+            8
+           ],
+           "children": [
+            {
+             "packing": [
+              [
+               1,
+               4
+              ],
+              [
+               8,
+               11
+              ]
+             ]
+            },
+            {
+             "packing": [
+              [
+               1,
+               4
+              ],
+              [
+               6,
+               11
+              ]
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "edge": [
+        2,
+        6
+       ],
+       "children": [
+        {
+         "edge": [
+          6,
+          8
+         ],
+         "children": [
+          {
+           "packing": [
+            [
+             8,
+             11
+            ],
+            [
+             1,
+             7
+            ],
+            [
+             10,
+             13
+            ]
+           ]
+          },
+          {
+           "packing": [
+            [
+             6,
+             11
+            ],
+            [
+             1,
+             7
+            ],
+            [
+             10,
+             13
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "packing": [
+          [
+           1,
+           7
+          ],
+          [
+           8,
+           11
+          ],
+          [
+           10,
+           13
+          ],
+          [
+           0,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "tag": "cellular_ood_5000",
+  "space": "near",
+  "d": 2,
+  "objective": "I",
+  "upper_set": [
+   "baseMLP",
+   "baseReg",
+   "inVAE",
+   "scDisInFact",
+   "scGen",
+   "scPRAM",
+   "scPreGAN"
+  ],
+  "value": 3,
+  "forced": [
+   3
+  ],
+  "proof": {
+   "edge": [
+    2,
+    4
+   ],
+   "children": [
+    {
+     "edge": [
+      6,
+      9
+     ],
+     "children": [
+      {
+       "edge": [
+        4,
+        7
+       ],
+       "children": [
+        {
+         "packing": [
+          [
+           1,
+           7
+          ],
+          [
+           10,
+           13
+          ],
+          [
+           8,
+           11
+          ],
+          [
+           9,
+           12
+          ]
+         ]
+        },
+        {
+         "packing": [
+          [
+           1,
+           4
+          ],
+          [
+           10,
+           13
+          ],
+          [
+           8,
+           11
+          ],
+          [
+           9,
+           12
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "edge": [
+        4,
+        7
+       ],
+       "children": [
+        {
+         "packing": [
+          [
+           1,
+           7
+          ],
+          [
+           10,
+           13
+          ],
+          [
+           6,
+           11
+          ],
+          [
+           8,
+           12
+          ]
+         ]
+        },
+        {
+         "packing": [
+          [
+           1,
+           4
+          ],
+          [
+           10,
+           13
+          ],
+          [
+           6,
+           11
+          ],
+          [
+           8,
+           12
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "edge": [
+      2,
+      6
+     ],
+     "children": [
+      {
+       "edge": [
+        6,
+        9
+       ],
+       "children": [
+        {
+         "packing": [
+          [
+           1,
+           7
+          ],
+          [
+           10,
+           13
+          ],
+          [
+           8,
+           11
+          ],
+          [
+           9,
+           12
+          ]
+         ]
+        },
+        {
+         "packing": [
+          [
+           1,
+           7
+          ],
+          [
+           10,
+           13
+          ],
+          [
+           6,
+           11
+          ],
+          [
+           8,
+           12
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "packing": [
+        [
+         1,
+         7
+        ],
+        [
+         10,
+         13
+        ],
+        [
+         0,
+         2
+        ],
+        [
+         8,
+         11
+        ],
+        [
+         9,
+         12
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "tag": "cellular_ood_5000",
+  "space": "simplex",
+  "d": 1,
+  "objective": "J",
+  "upper_set": [
+   "SCREEN",
+   "baseControl",
+   "baseMLP",
+   "baseReg",
+   "scDisInFact",
+   "scPRAM",
+   "scPreGAN"
+  ],
+  "value": 2,
+  "forced": [
+   1,
+   2,
+   3,
+   4,
+   7,
+   9,
+   10,
+   13
+  ],
+  "proof": {
+   "packing": []
+  }
+ },
+ {
+  "tag": "cellular_ood_5000",
+  "space": "simplex",
+  "d": 1,
+  "objective": "I",
+  "upper_set": [
+   "SCREEN",
+   "baseControl",
+   "baseMLP",
+   "baseReg",
+   "scDisInFact",
+   "scPRAM",
+   "scPreGAN"
+  ],
+  "value": 6,
+  "forced": [
+   1,
+   2,
+   3,
+   4,
+   7,
+   8,
+   9,
+   11
+  ],
+  "proof": {
+   "packing": []
+  }
+ },
+ {
+  "tag": "cellular_ood_5000",
+  "space": "simplex",
+  "d": 2,
+  "objective": "J",
+  "upper_set": [
+   "SCREEN",
+   "baseControl",
+   "baseMLP",
+   "baseReg",
+   "scGen",
+   "scPRAM",
+   "trainMean"
+  ],
+  "value": 3,
+  "forced": [
+   1,
+   3,
+   4
+  ],
+  "proof": {
+   "packing": [
+    [
+     2,
+     13
+    ],
+    [
+     7,
+     10
+    ],
+    [
+     9,
+     12
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     6,
+     8
+    ]
+   ]
+  }
+ },
+ {
+  "tag": "cellular_ood_5000",
+  "space": "simplex",
+  "d": 2,
+  "objective": "I",
+  "upper_set": [
+   "baseMLP",
+   "baseReg",
+   "inVAE",
+   "scGen",
+   "scPRAM",
+   "scVIDR",
+   "trainMean"
+  ],
+  "value": 15,
+  "forced": [],
+  "proof": {
+   "edge": [
+    4,
+    13
+   ],
+   "children": [
+    {
+     "edge": [
+      9,
+      13
+     ],
+     "children": [
+      {
+       "packing": [
+        [
+         1,
+         12
+        ],
+        [
+         3,
+         7
+        ],
+        [
+         2,
+         10
+        ],
+        [
+         0,
+         13
+        ],
+        [
+         5,
+         6
+        ],
+        [
+         8,
+         11
+        ]
+       ]
+      },
+      {
+       "packing": [
+        [
+         2,
+         10
+        ],
+        [
+         3,
+         7
+        ],
+        [
+         1,
+         12
+        ],
+        [
+         0,
+         6
+        ],
+        [
+         5,
+         8
+        ],
+        [
+         9,
+         11
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "edge": [
+      1,
+      4
+     ],
+     "children": [
+      {
+       "packing": [
+        [
+         2,
+         10
+        ],
+        [
+         3,
+         7
+        ],
+        [
+         4,
+         12
+        ],
+        [
+         0,
+         6
+        ],
+        [
+         5,
+         8
+        ],
+        [
+         9,
+         11
+        ]
+       ]
+      },
+      {
+       "packing": [
+        [
+         2,
+         10
+        ],
+        [
+         3,
+         7
+        ],
+        [
+         1,
+         12
+        ],
+        [
+         0,
+         6
+        ],
+        [
+         5,
+         8
+        ],
+        [
+         9,
+         11
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "tag": "chemical_combo_100",
+  "space": "near",
+  "d": 1,
+  "objective": "J",
+  "upper_set": [
+   "CPA",
+   "PRnet",
+   "baseControl"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "chemical_combo_100",
+  "space": "near",
+  "d": 1,
+  "objective": "I",
+  "upper_set": [
+   "CPA",
+   "PRnet",
+   "baseControl"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "chemical_combo_100",
+  "space": "near",
+  "d": 2,
+  "objective": "J",
+  "upper_set": [
+   "CPA",
+   "PRnet",
+   "baseControl"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "chemical_combo_100",
+  "space": "near",
+  "d": 2,
+  "objective": "I",
+  "upper_set": [
+   "CPA",
+   "PRnet",
+   "baseControl"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "chemical_combo_100",
+  "space": "simplex",
+  "d": 1,
+  "objective": "J",
+  "upper_set": [
+   "CPA",
+   "PRnet",
+   "baseMLP"
+  ],
+  "value": 1,
+  "forced": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "proof": {
+   "packing": []
+  }
+ },
+ {
+  "tag": "chemical_combo_100",
+  "space": "simplex",
+  "d": 1,
+  "objective": "I",
+  "upper_set": [
+   "CPA",
+   "PRnet",
+   "baseMLP"
+  ],
+  "value": 1,
+  "forced": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "proof": {
+   "packing": []
+  }
+ },
+ {
+  "tag": "chemical_combo_100",
+  "space": "simplex",
+  "d": 2,
+  "objective": "J",
+  "upper_set": [
+   "CPA",
+   "PRnet",
+   "baseReg"
+  ],
+  "value": 2,
+  "forced": [
+   1
+  ],
+  "proof": {
+   "edge": [
+    0,
+    3
+   ],
+   "children": [
+    {
+     "packing": [
+      [
+       2,
+       3
+      ],
+      [
+       4,
+       5
+      ]
+     ]
+    },
+    {
+     "edge": [
+      0,
+      4
+     ],
+     "children": [
+      {
+       "packing": [
+        [
+         4,
+         5
+        ]
+       ]
+      },
+      {
+       "packing": [
+        [
+         0,
+         5
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "tag": "chemical_combo_100",
+  "space": "simplex",
+  "d": 2,
+  "objective": "I",
+  "upper_set": [
+   "CPA",
+   "PRnet",
+   "baseReg"
+  ],
+  "value": 3,
+  "forced": [
+   1
+  ],
+  "proof": {
+   "edge": [
+    0,
+    3
+   ],
+   "children": [
+    {
+     "edge": [
+      3,
+      4
+     ],
+     "children": [
+      {
+       "packing": [
+        [
+         4,
+         5
+        ]
+       ]
+      },
+      {
+       "packing": [
+        [
+         3,
+         5
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "edge": [
+      0,
+      4
+     ],
+     "children": [
+      {
+       "packing": [
+        [
+         4,
+         5
+        ]
+       ]
+      },
+      {
+       "packing": [
+        [
+         0,
+         5
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "tag": "chemical_combo_5000",
+  "space": "near",
+  "d": 1,
+  "objective": "J",
+  "upper_set": [
+   "CPA",
+   "PRnet",
+   "trainMean"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "chemical_combo_5000",
+  "space": "near",
+  "d": 1,
+  "objective": "I",
+  "upper_set": [
+   "CPA",
+   "PRnet",
+   "trainMean"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "chemical_combo_5000",
+  "space": "near",
+  "d": 2,
+  "objective": "J",
+  "upper_set": [
+   "CPA",
+   "PRnet",
+   "trainMean"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "chemical_combo_5000",
+  "space": "near",
+  "d": 2,
+  "objective": "I",
+  "upper_set": [
+   "CPA",
+   "PRnet",
+   "trainMean"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "chemical_combo_5000",
+  "space": "simplex",
+  "d": 1,
+  "objective": "J",
+  "upper_set": [
+   "CPA",
+   "PRnet",
+   "baseMLP"
+  ],
+  "value": 1,
+  "forced": [
+   0,
+   1,
+   3,
+   5
+  ],
+  "proof": {
+   "packing": []
+  }
+ },
+ {
+  "tag": "chemical_combo_5000",
+  "space": "simplex",
+  "d": 1,
+  "objective": "I",
+  "upper_set": [
+   "CPA",
+   "PRnet",
+   "baseMLP"
+  ],
+  "value": 1,
+  "forced": [
+   0,
+   1,
+   3,
+   5
+  ],
+  "proof": {
+   "packing": []
+  }
+ },
+ {
+  "tag": "chemical_combo_5000",
+  "space": "simplex",
+  "d": 2,
+  "objective": "J",
+  "upper_set": [
+   "CPA",
+   "PRnet",
+   "baseMLP"
+  ],
+  "value": 1,
+  "forced": [
+   0,
+   1,
+   3,
+   5
+  ],
+  "proof": {
+   "packing": []
+  }
+ },
+ {
+  "tag": "chemical_combo_5000",
+  "space": "simplex",
+  "d": 2,
+  "objective": "I",
+  "upper_set": [
+   "CPA",
+   "PRnet",
+   "baseMLP"
+  ],
+  "value": 1,
+  "forced": [
+   0,
+   1,
+   3,
+   5
+  ],
+  "proof": {
+   "packing": []
+  }
+ },
+ {
+  "tag": "chemical_single_100",
+  "space": "near",
+  "d": 1,
+  "objective": "J",
+  "upper_set": [
+   "CPA",
+   "biolord",
+   "chemCPA",
+   "trainMean"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "chemical_single_100",
+  "space": "near",
+  "d": 1,
+  "objective": "I",
+  "upper_set": [
+   "CPA",
+   "biolord",
+   "chemCPA",
+   "trainMean"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "chemical_single_100",
+  "space": "near",
+  "d": 2,
+  "objective": "J",
+  "upper_set": [
+   "baseControl",
+   "biolord",
+   "chemCPA",
+   "trainMean"
+  ],
+  "value": 1,
+  "forced": [
+   5,
+   6,
+   8
+  ],
+  "proof": {
+   "packing": [
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     2
+    ]
+   ]
+  }
+ },
+ {
+  "tag": "chemical_single_100",
+  "space": "near",
+  "d": 2,
+  "objective": "I",
+  "upper_set": [
+   "baseControl",
+   "biolord",
+   "chemCPA",
+   "trainMean"
+  ],
+  "value": 1,
+  "forced": [
+   5,
+   6,
+   8
+  ],
+  "proof": {
+   "packing": [
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     2
+    ]
+   ]
+  }
+ },
+ {
+  "tag": "chemical_single_100",
+  "space": "simplex",
+  "d": 1,
+  "objective": "J",
+  "upper_set": [
+   "baseControl",
+   "biolord",
+   "chemCPA",
+   "cycleCDR"
+  ],
+  "value": 2,
+  "forced": [
+   0,
+   5,
+   6,
+   7,
+   8
+  ],
+  "proof": {
+   "packing": []
+  }
+ },
+ {
+  "tag": "chemical_single_100",
+  "space": "simplex",
+  "d": 1,
+  "objective": "I",
+  "upper_set": [
+   "baseControl",
+   "chemCPA",
+   "cycleCDR",
+   "trainMean"
+  ],
+  "value": 5,
+  "forced": [
+   2,
+   5,
+   6,
+   7,
+   8
+  ],
+  "proof": {
+   "packing": []
+  }
+ },
+ {
+  "tag": "chemical_single_100",
+  "space": "simplex",
+  "d": 2,
+  "objective": "J",
+  "upper_set": [
+   "baseControl",
+   "biolord",
+   "chemCPA",
+   "trainMean"
+  ],
+  "value": 3,
+  "forced": [
+   5,
+   6,
+   7
+  ],
+  "proof": {
+   "packing": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ]
+   ]
+  }
+ },
+ {
+  "tag": "chemical_single_100",
+  "space": "simplex",
+  "d": 2,
+  "objective": "I",
+  "upper_set": [
+   "PRnet",
+   "baseControl",
+   "chemCPA",
+   "trainMean"
+  ],
+  "value": 10,
+  "forced": [],
+  "proof": {
+   "edge": [
+    1,
+    8
+   ],
+   "children": [
+    {
+     "edge": [
+      2,
+      8
+     ],
+     "children": [
+      {
+       "packing": [
+        [
+         6,
+         7
+        ],
+        [
+         3,
+         4
+        ],
+        [
+         0,
+         8
+        ]
+       ]
+      },
+      {
+       "edge": [
+        2,
+        3
+       ],
+       "children": [
+        {
+         "packing": [
+          [
+           3,
+           4
+          ],
+          [
+           5,
+           6
+          ]
+         ]
+        },
+        {
+         "packing": [
+          [
+           2,
+           4
+          ],
+          [
+           5,
+           6
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "edge": [
+      1,
+      4
+     ],
+     "children": [
+      {
+       "edge": [
+        2,
+        3
+       ],
+       "children": [
+        {
+         "packing": [
+          [
+           3,
+           4
+          ],
+          [
+           5,
+           6
+          ]
+         ]
+        },
+        {
+         "packing": [
+          [
+           2,
+           4
+          ],
+          [
+           5,
+           6
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "packing": [
+        [
+         2,
+         3
+        ],
+        [
+         1,
+         5
+        ],
+        [
+         6,
+         7
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "tag": "chemical_single_5000",
+  "space": "near",
+  "d": 1,
+  "objective": "J",
+  "upper_set": [
+   "baseControl",
+   "biolord",
+   "chemCPA",
+   "trainMean"
+  ],
+  "value": 1,
+  "forced": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   8
+  ],
+  "proof": {
+   "packing": []
+  }
+ },
+ {
+  "tag": "chemical_single_5000",
+  "space": "near",
+  "d": 1,
+  "objective": "I",
+  "upper_set": [
+   "baseControl",
+   "biolord",
+   "chemCPA",
+   "trainMean"
+  ],
+  "value": 2,
+  "forced": [
+   2,
+   4,
+   5,
+   6,
+   8
+  ],
+  "proof": {
+   "packing": []
+  }
+ },
+ {
+  "tag": "chemical_single_5000",
+  "space": "near",
+  "d": 2,
+  "objective": "J",
+  "upper_set": [
+   "baseControl",
+   "biolord",
+   "chemCPA",
+   "trainMean"
+  ],
+  "value": 2,
+  "forced": [
+   2,
+   5,
+   6,
+   8
+  ],
+  "proof": {
+   "packing": [
+    [
+     1,
+     7
+    ]
+   ]
+  }
+ },
+ {
+  "tag": "chemical_single_5000",
+  "space": "near",
+  "d": 2,
+  "objective": "I",
+  "upper_set": [
+   "CPA",
+   "baseControl",
+   "biolord",
+   "trainMean"
+  ],
+  "value": 3,
+  "forced": [
+   2,
+   5,
+   8
+  ],
+  "proof": {
+   "packing": [
+    [
+     6,
+     7
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  }
+ },
+ {
+  "tag": "chemical_single_5000",
+  "space": "simplex",
+  "d": 1,
+  "objective": "J",
+  "upper_set": [
+   "baseControl",
+   "biolord",
+   "chemCPA",
+   "trainMean"
+  ],
+  "value": 2,
+  "forced": [
+   0,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8
+  ],
+  "proof": {
+   "packing": []
+  }
+ },
+ {
+  "tag": "chemical_single_5000",
+  "space": "simplex",
+  "d": 1,
+  "objective": "I",
+  "upper_set": [
+   "baseControl",
+   "biolord",
+   "chemCPA",
+   "trainMean"
+  ],
+  "value": 4,
+  "forced": [
+   2,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "proof": {
+   "packing": []
+  }
+ },
+ {
+  "tag": "chemical_single_5000",
+  "space": "simplex",
+  "d": 2,
+  "objective": "J",
+  "upper_set": [
+   "PRnet",
+   "baseReg",
+   "chemCPA",
+   "trainMean"
+  ],
+  "value": 2,
+  "forced": [
+   0,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8
+  ],
+  "proof": {
+   "packing": []
+  }
+ },
+ {
+  "tag": "chemical_single_5000",
+  "space": "simplex",
+  "d": 2,
+  "objective": "I",
+  "upper_set": [
+   "PRnet",
+   "baseControl",
+   "chemCPA",
+   "trainMean"
+  ],
+  "value": 8,
+  "forced": [
+   8
+  ],
+  "proof": {
+   "edge": [
+    0,
+    1
+   ],
+   "children": [
+    {
+     "packing": [
+      [
+       3,
+       4
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       2,
+       7
+      ]
+     ]
+    },
+    {
+     "packing": [
+      [
+       3,
+       4
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       2,
+       7
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "tag": "genetic_combo_100",
+  "space": "near",
+  "d": 1,
+  "objective": "J",
+  "upper_set": [
+   "AttentionPert",
+   "GEARS",
+   "GeneCompass",
+   "GenePert",
+   "baseControl",
+   "baseMLP",
+   "baseReg"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "genetic_combo_100",
+  "space": "near",
+  "d": 1,
+  "objective": "I",
+  "upper_set": [
+   "AttentionPert",
+   "GEARS",
+   "GeneCompass",
+   "GenePert",
+   "baseControl",
+   "baseMLP",
+   "baseReg"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "genetic_combo_100",
+  "space": "near",
+  "d": 2,
+  "objective": "J",
+  "upper_set": [
+   "AttentionPert",
+   "GEARS",
+   "GeneCompass",
+   "GenePert",
+   "baseControl",
+   "linearModel",
+   "scFoundation"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "genetic_combo_100",
+  "space": "near",
+  "d": 2,
+  "objective": "I",
+  "upper_set": [
+   "AttentionPert",
+   "GEARS",
+   "GeneCompass",
+   "GenePert",
+   "baseControl",
+   "linearModel",
+   "scFoundation"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "genetic_combo_100",
+  "space": "simplex",
+  "d": 1,
+  "objective": "J",
+  "upper_set": [
+   "AttentionPert",
+   "GEARS",
+   "baseControl",
+   "baseMLP",
+   "scFoundation",
+   "scGPT",
+   "scouter"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "genetic_combo_100",
+  "space": "simplex",
+  "d": 1,
+  "objective": "I",
+  "upper_set": [
+   "AttentionPert",
+   "GEARS",
+   "baseControl",
+   "baseMLP",
+   "scFoundation",
+   "scGPT",
+   "scouter"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "genetic_combo_100",
+  "space": "simplex",
+  "d": 2,
+  "objective": "J",
+  "upper_set": [
+   "GEARS",
+   "baseControl",
+   "baseMLP",
+   "baseReg",
+   "linearModel",
+   "scFoundation",
+   "scGPT"
+  ],
+  "value": 3,
+  "forced": [
+   4,
+   10
+  ],
+  "proof": {
+   "edge": [
+    6,
+    11
+   ],
+   "children": [
+    {
+     "packing": [
+      [
+       5,
+       7
+      ],
+      [
+       3,
+       13
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       9
+      ],
+      [
+       8,
+       11
+      ]
+     ]
+    },
+    {
+     "packing": [
+      [
+       5,
+       7
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       9
+      ],
+      [
+       3,
+       6
+      ],
+      [
+       8,
+       13
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "tag": "genetic_combo_100",
+  "space": "simplex",
+  "d": 2,
+  "objective": "I",
+  "upper_set": [
+   "GEARS",
+   "baseControl",
+   "baseMLP",
+   "baseReg",
+   "linearModel",
+   "scFoundation",
+   "scGPT"
+  ],
+  "value": 13,
+  "forced": [
+   4,
+   10
+  ],
+  "proof": {
+   "edge": [
+    1,
+    8
+   ],
+   "children": [
+    {
+     "packing": [
+      [
+       0,
+       11
+      ],
+      [
+       2,
+       9
+      ],
+      [
+       5,
+       7
+      ],
+      [
+       3,
+       6
+      ],
+      [
+       8,
+       13
+      ]
+     ]
+    },
+    {
+     "edge": [
+      1,
+      9
+     ],
+     "children": [
+      {
+       "packing": [
+        [
+         6,
+         13
+        ],
+        [
+         0,
+         11
+        ],
+        [
+         2,
+         9
+        ],
+        [
+         3,
+         5
+        ]
+       ]
+      },
+      {
+       "packing": [
+        [
+         6,
+         13
+        ],
+        [
+         0,
+         11
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         3,
+         5
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "tag": "genetic_combo_5000",
+  "space": "near",
+  "d": 1,
+  "objective": "J",
+  "upper_set": [
+   "AttentionPert",
+   "GEARS",
+   "GeneCompass",
+   "GenePert",
+   "baseMLP",
+   "scFoundation",
+   "scouter"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "genetic_combo_5000",
+  "space": "near",
+  "d": 1,
+  "objective": "I",
+  "upper_set": [
+   "AttentionPert",
+   "GEARS",
+   "GeneCompass",
+   "GenePert",
+   "baseMLP",
+   "scFoundation",
+   "scouter"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "genetic_combo_5000",
+  "space": "near",
+  "d": 2,
+  "objective": "J",
+  "upper_set": [
+   "AttentionPert",
+   "GenePert",
+   "baseMLP",
+   "baseReg",
+   "linearModel",
+   "scFoundation",
+   "trainMean"
+  ],
+  "value": 2,
+  "forced": [],
+  "proof": {
+   "edge": [
+    0,
+    10
+   ],
+   "children": [
+    {
+     "edge": [
+      1,
+      10
+     ],
+     "children": [
+      {
+       "packing": [
+        [
+         2,
+         9
+        ],
+        [
+         4,
+         10
+        ],
+        [
+         5,
+         12
+        ],
+        [
+         3,
+         7
+        ],
+        [
+         6,
+         8
+        ],
+        [
+         11,
+         13
+        ]
+       ]
+      },
+      {
+       "packing": [
+        [
+         2,
+         9
+        ],
+        [
+         1,
+         12
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         3,
+         7
+        ],
+        [
+         6,
+         8
+        ],
+        [
+         11,
+         13
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "edge": [
+      0,
+      1
+     ],
+     "children": [
+      {
+       "packing": [
+        [
+         2,
+         9
+        ],
+        [
+         1,
+         12
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         3,
+         7
+        ],
+        [
+         6,
+         8
+        ],
+        [
+         11,
+         13
+        ]
+       ]
+      },
+      {
+       "packing": [
+        [
+         2,
+         9
+        ],
+        [
+         0,
+         4
+        ],
+        [
+         5,
+         12
+        ],
+        [
+         3,
+         7
+        ],
+        [
+         6,
+         8
+        ],
+        [
+         11,
+         13
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "tag": "genetic_combo_5000",
+  "space": "near",
+  "d": 2,
+  "objective": "I",
+  "upper_set": [
+   "AttentionPert",
+   "baseReg",
+   "linearModel",
+   "scFoundation",
+   "scGPT",
+   "scouter",
+   "trainMean"
+  ],
+  "value": 4,
+  "forced": [],
+  "proof": {
+   "edge": [
+    0,
+    10
+   ],
+   "children": [
+    {
+     "edge": [
+      6,
+      8
+     ],
+     "children": [
+      {
+       "edge": [
+        10,
+        12
+       ],
+       "children": [
+        {
+         "edge": [
+          8,
+          11
+         ],
+         "children": [
+          {
+           "packing": [
+            [
+             4,
+             5
+            ],
+            [
+             1,
+             12
+            ],
+            [
+             3,
+             11
+            ],
+            [
+             7,
+             13
+            ]
+           ]
+          },
+          {
+           "packing": [
+            [
+             4,
+             5
+            ],
+            [
+             1,
+             12
+            ],
+            [
+             3,
+             8
+            ],
+            [
+             7,
+             13
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "edge": [
+          5,
+          10
+         ],
+         "children": [
+          {
+           "edge": [
+            8,
+            13
+           ],
+           "children": [
+            {
+             "packing": [
+              [
+               3,
+               11
+              ],
+              [
+               7,
+               13
+              ],
+              [
+               1,
+               10
+              ]
+             ]
+            },
+            {
+             "packing": [
+              [
+               3,
+               11
+              ],
+              [
+               7,
+               8
+              ],
+              [
+               1,
+               10
+              ]
+             ]
+            }
+           ]
+          },
+          {
+           "edge": [
+            8,
+            11
+           ],
+           "children": [
+            {
+             "packing": [
+              [
+               4,
+               5
+              ],
+              [
+               3,
+               11
+              ],
+              [
+               7,
+               13
+              ]
+             ]
+            },
+            {
+             "packing": [
+              [
+               4,
+               5
+              ],
+              [
+               3,
+               8
+              ],
+              [
+               7,
+               13
+              ]
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "edge": [
+        10,
+        12
+       ],
+       "children": [
+        {
+         "edge": [
+          6,
+          11
+         ],
+         "children": [
+          {
+           "packing": [
+            [
+             4,
+             5
+            ],
+            [
+             1,
+             12
+            ],
+            [
+             3,
+             11
+            ],
+            [
+             7,
+             13
+            ]
+           ]
+          },
+          {
+           "packing": [
+            [
+             4,
+             5
+            ],
+            [
+             1,
+             12
+            ],
+            [
+             3,
+             6
+            ],
+            [
+             7,
+             13
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "edge": [
+          6,
+          11
+         ],
+         "children": [
+          {
+           "packing": [
+            [
+             7,
+             13
+            ],
+            [
+             3,
+             11
+            ],
+            [
+             4,
+             5
+            ],
+            [
+             1,
+             10
+            ]
+           ]
+          },
+          {
+           "packing": [
+            [
+             3,
+             13
+            ],
+            [
+             6,
+             7
+            ],
+            [
+             4,
+             5
+            ],
+            [
+             1,
+             10
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "edge": [
+      6,
+      8
+     ],
+     "children": [
+      {
+       "edge": [
+        0,
+        12
+       ],
+       "children": [
+        {
+         "edge": [
+          8,
+          11
+         ],
+         "children": [
+          {
+           "packing": [
+            [
+             4,
+             5
+            ],
+            [
+             1,
+             12
+            ],
+            [
+             3,
+             11
+            ],
+            [
+             7,
+             13
+            ]
+           ]
+          },
+          {
+           "packing": [
+            [
+             4,
+             5
+            ],
+            [
+             1,
+             12
+            ],
+            [
+             3,
+             8
+            ],
+            [
+             7,
+             13
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "edge": [
+          8,
+          11
+         ],
+         "children": [
+          {
+           "packing": [
+            [
+             4,
+             5
+            ],
+            [
+             0,
+             1
+            ],
+            [
+             3,
+             11
+            ],
+            [
+             7,
+             13
+            ]
+           ]
+          },
+          {
+           "packing": [
+            [
+             4,
+             5
+            ],
+            [
+             0,
+             1
+            ],
+            [
+             3,
+             8
+            ],
+            [
+             7,
+             13
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "edge": [
+        0,
+        12
+       ],
+       "children": [
+        {
+         "edge": [
+          6,
+          11
+         ],
+         "children": [
+          {
+           "packing": [
+            [
+             4,
+             5
+            ],
+            [
+             1,
+             12
+            ],
+            [
+             3,
+             11
+            ],
+            [
+             7,
+             13
+            ]
+           ]
+          },
+          {
+           "packing": [
+            [
+             4,
+             5
+            ],
+            [
+             1,
+             12
+            ],
+            [
+             3,
+             6
+            ],
+            [
+             7,
+             13
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "edge": [
+          6,
+          11
+         ],
+         "children": [
+          {
+           "packing": [
+            [
+             4,
+             5
+            ],
+            [
+             0,
+             1
+            ],
+            [
+             3,
+             11
+            ],
+            [
+             7,
+             13
+            ]
+           ]
+          },
+          {
+           "packing": [
+            [
+             4,
+             5
+            ],
+            [
+             0,
+             1
+            ],
+            [
+             3,
+             6
+            ],
+            [
+             7,
+             13
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "tag": "genetic_combo_5000",
+  "space": "simplex",
+  "d": 1,
+  "objective": "J",
+  "upper_set": [
+   "AttentionPert",
+   "GenePert",
+   "baseMLP",
+   "baseReg",
+   "scFoundation",
+   "scGPT",
+   "scouter"
+  ],
+  "value": 1,
+  "forced": [
+   0,
+   3,
+   4,
+   5,
+   6,
+   8,
+   10,
+   11,
+   12,
+   13
+  ],
+  "proof": {
+   "packing": []
+  }
+ },
+ {
+  "tag": "genetic_combo_5000",
+  "space": "simplex",
+  "d": 1,
+  "objective": "I",
+  "upper_set": [
+   "AttentionPert",
+   "GenePert",
+   "baseMLP",
+   "baseReg",
+   "linearModel",
+   "scFoundation",
+   "scouter"
+  ],
+  "value": 4,
+  "forced": [
+   0,
+   3,
+   5,
+   6,
+   8,
+   10,
+   12,
+   13
+  ],
+  "proof": {
+   "packing": []
+  }
+ },
+ {
+  "tag": "genetic_combo_5000",
+  "space": "simplex",
+  "d": 2,
+  "objective": "J",
+  "upper_set": [
+   "AttentionPert",
+   "GenePert",
+   "baseControl",
+   "baseReg",
+   "linearModel",
+   "scFoundation",
+   "trainMean"
+  ],
+  "value": 4,
+  "forced": [],
+  "proof": {
+   "edge": [
+    0,
+    10
+   ],
+   "children": [
+    {
+     "edge": [
+      7,
+      10
+     ],
+     "children": [
+      {
+       "edge": [
+        1,
+        10
+       ],
+       "children": [
+        {
+         "packing": [
+          [
+           2,
+           9
+          ],
+          [
+           4,
+           5
+          ],
+          [
+           10,
+           12
+          ],
+          [
+           3,
+           11
+          ],
+          [
+           6,
+           8
+          ]
+         ]
+        },
+        {
+         "edge": [
+          3,
+          6
+         ],
+         "children": [
+          {
+           "packing": [
+            [
+             4,
+             5
+            ],
+            [
+             1,
+             2
+            ],
+            [
+             6,
+             11
+            ],
+            [
+             8,
+             13
+            ]
+           ]
+          },
+          {
+           "packing": [
+            [
+             4,
+             5
+            ],
+            [
+             1,
+             2
+            ],
+            [
+             3,
+             11
+            ],
+            [
+             8,
+             13
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "edge": [
+        3,
+        6
+       ],
+       "children": [
+        {
+         "edge": [
+          6,
+          7
+         ],
+         "children": [
+          {
+           "edge": [
+            1,
+            2
+           ],
+           "children": [
+            {
+             "packing": [
+              [
+               2,
+               9
+              ],
+              [
+               4,
+               5
+              ],
+              [
+               7,
+               8
+              ]
+             ]
+            },
+            {
+             "packing": [
+              [
+               1,
+               9
+              ],
+              [
+               4,
+               5
+              ],
+              [
+               7,
+               8
+              ]
+             ]
+            }
+           ]
+          },
+          {
+           "packing": [
+            [
+             4,
+             5
+            ],
+            [
+             1,
+             2
+            ],
+            [
+             6,
+             11
+            ],
+            [
+             8,
+             13
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "edge": [
+          3,
+          7
+         ],
+         "children": [
+          {
+           "edge": [
+            1,
+            2
+           ],
+           "children": [
+            {
+             "packing": [
+              [
+               2,
+               9
+              ],
+              [
+               4,
+               5
+              ],
+              [
+               7,
+               8
+              ]
+             ]
+            },
+            {
+             "packing": [
+              [
+               1,
+               9
+              ],
+              [
+               4,
+               5
+              ],
+              [
+               7,
+               8
+              ]
+             ]
+            }
+           ]
+          },
+          {
+           "packing": [
+            [
+             4,
+             5
+            ],
+            [
+             1,
+             2
+            ],
+            [
+             3,
+             11
+            ],
+            [
+             8,
+             13
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "edge": [
+      3,
+      6
+     ],
+     "children": [
+      {
+       "edge": [
+        0,
+        1
+       ],
+       "children": [
+        {
+         "edge": [
+          6,
+          7
+         ],
+         "children": [
+          {
+           "edge": [
+            1,
+            2
+           ],
+           "children": [
+            {
+             "packing": [
+              [
+               2,
+               9
+              ],
+              [
+               4,
+               5
+              ],
+              [
+               7,
+               8
+              ]
+             ]
+            },
+            {
+             "packing": [
+              [
+               1,
+               9
+              ],
+              [
+               4,
+               5
+              ],
+              [
+               7,
+               8
+              ]
+             ]
+            }
+           ]
+          },
+          {
+           "packing": [
+            [
+             4,
+             5
+            ],
+            [
+             1,
+             2
+            ],
+            [
+             6,
+             11
+            ],
+            [
+             8,
+             13
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "packing": [
+          [
+           2,
+           9
+          ],
+          [
+           4,
+           5
+          ],
+          [
+           0,
+           12
+          ],
+          [
+           6,
+           11
+          ],
+          [
+           7,
+           8
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "edge": [
+        0,
+        1
+       ],
+       "children": [
+        {
+         "edge": [
+          3,
+          7
+         ],
+         "children": [
+          {
+           "edge": [
+            1,
+            2
+           ],
+           "children": [
+            {
+             "packing": [
+              [
+               2,
+               9
+              ],
+              [
+               4,
+               5
+              ],
+              [
+               7,
+               8
+              ]
+             ]
+            },
+            {
+             "packing": [
+              [
+               1,
+               9
+              ],
+              [
+               4,
+               5
+              ],
+              [
+               7,
+               8
+              ]
+             ]
+            }
+           ]
+          },
+          {
+           "packing": [
+            [
+             4,
+             5
+            ],
+            [
+             1,
+             2
+            ],
+            [
+             3,
+             11
+            ],
+            [
+             8,
+             13
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "packing": [
+          [
+           2,
+           9
+          ],
+          [
+           4,
+           5
+          ],
+          [
+           0,
+           12
+          ],
+          [
+           3,
+           11
+          ],
+          [
+           7,
+           8
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "tag": "genetic_combo_5000",
+  "space": "simplex",
+  "d": 2,
+  "objective": "I",
+  "upper_set": [
+   "AttentionPert",
+   "baseControl",
+   "baseReg",
+   "linearModel",
+   "scELMo",
+   "scFoundation",
+   "trainMean"
+  ],
+  "value": 12,
+  "forced": [],
+  "proof": {
+   "edge": [
+    4,
+    10
+   ],
+   "children": [
+    {
+     "edge": [
+      0,
+      10
+     ],
+     "children": [
+      {
+       "edge": [
+        7,
+        10
+       ],
+       "children": [
+        {
+         "packing": [
+          [
+           3,
+           6
+          ],
+          [
+           8,
+           13
+          ],
+          [
+           5,
+           10
+          ],
+          [
+           1,
+           9
+          ],
+          [
+           2,
+           12
+          ]
+         ]
+        },
+        {
+         "edge": [
+          6,
+          8
+         ],
+         "children": [
+          {
+           "packing": [
+            [
+             1,
+             9
+            ],
+            [
+             2,
+             12
+            ],
+            [
+             3,
+             8
+            ],
+            [
+             7,
+             13
+            ]
+           ]
+          },
+          {
+           "packing": [
+            [
+             1,
+             9
+            ],
+            [
+             2,
+             12
+            ],
+            [
+             3,
+             6
+            ],
+            [
+             7,
+             13
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "edge": [
+        0,
+        9
+       ],
+       "children": [
+        {
+         "edge": [
+          6,
+          8
+         ],
+         "children": [
+          {
+           "packing": [
+            [
+             1,
+             9
+            ],
+            [
+             2,
+             12
+            ],
+            [
+             3,
+             8
+            ],
+            [
+             7,
+             13
+            ]
+           ]
+          },
+          {
+           "packing": [
+            [
+             1,
+             9
+            ],
+            [
+             2,
+             12
+            ],
+            [
+             3,
+             6
+            ],
+            [
+             7,
+             13
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "edge": [
+          6,
+          8
+         ],
+         "children": [
+          {
+           "packing": [
+            [
+             0,
+             5
+            ],
+            [
+             1,
+             12
+            ],
+            [
+             3,
+             8
+            ],
+            [
+             7,
+             13
+            ]
+           ]
+          },
+          {
+           "packing": [
+            [
+             0,
+             5
+            ],
+            [
+             1,
+             12
+            ],
+            [
+             3,
+             6
+            ],
+            [
+             7,
+             13
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "edge": [
+      4,
+      6
+     ],
+     "children": [
+      {
+       "edge": [
+        0,
+        9
+       ],
+       "children": [
+        {
+         "edge": [
+          6,
+          8
+         ],
+         "children": [
+          {
+           "packing": [
+            [
+             1,
+             9
+            ],
+            [
+             2,
+             12
+            ],
+            [
+             3,
+             8
+            ],
+            [
+             7,
+             13
+            ]
+           ]
+          },
+          {
+           "packing": [
+            [
+             1,
+             9
+            ],
+            [
+             2,
+             12
+            ],
+            [
+             3,
+             6
+            ],
+            [
+             7,
+             13
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "edge": [
+          6,
+          8
+         ],
+         "children": [
+          {
+           "packing": [
+            [
+             0,
+             5
+            ],
+            [
+             1,
+             12
+            ],
+            [
+             3,
+             8
+            ],
+            [
+             7,
+             13
+            ]
+           ]
+          },
+          {
+           "packing": [
+            [
+             0,
+             5
+            ],
+            [
+             1,
+             12
+            ],
+            [
+             3,
+             6
+            ],
+            [
+             7,
+             13
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "edge": [
+        0,
+        9
+       ],
+       "children": [
+        {
+         "packing": [
+          [
+           1,
+           9
+          ],
+          [
+           2,
+           12
+          ],
+          [
+           4,
+           5
+          ],
+          [
+           3,
+           8
+          ],
+          [
+           7,
+           13
+          ]
+         ]
+        },
+        {
+         "packing": [
+          [
+           1,
+           12
+          ],
+          [
+           0,
+           2
+          ],
+          [
+           4,
+           5
+          ],
+          [
+           3,
+           8
+          ],
+          [
+           7,
+           13
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "tag": "genetic_single_100",
+  "space": "near",
+  "d": 1,
+  "objective": "J",
+  "upper_set": [
+   "AttentionPert",
+   "GEARS",
+   "GeneCompass",
+   "GenePert",
+   "baseControl",
+   "baseMLP",
+   "baseReg"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "genetic_single_100",
+  "space": "near",
+  "d": 1,
+  "objective": "I",
+  "upper_set": [
+   "AttentionPert",
+   "GEARS",
+   "GeneCompass",
+   "GenePert",
+   "baseControl",
+   "baseMLP",
+   "baseReg"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "genetic_single_100",
+  "space": "near",
+  "d": 2,
+  "objective": "J",
+  "upper_set": [
+   "AttentionPert",
+   "GEARS",
+   "GeneCompass",
+   "GenePert",
+   "baseControl",
+   "baseMLP",
+   "baseReg"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "genetic_single_100",
+  "space": "near",
+  "d": 2,
+  "objective": "I",
+  "upper_set": [
+   "AttentionPert",
+   "GEARS",
+   "GeneCompass",
+   "GenePert",
+   "baseControl",
+   "baseMLP",
+   "baseReg"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "genetic_single_100",
+  "space": "simplex",
+  "d": 1,
+  "objective": "J",
+  "upper_set": [
+   "AttentionPert",
+   "GEARS",
+   "GeneCompass",
+   "GenePert",
+   "baseControl",
+   "baseMLP",
+   "scouter"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "genetic_single_100",
+  "space": "simplex",
+  "d": 1,
+  "objective": "I",
+  "upper_set": [
+   "AttentionPert",
+   "GEARS",
+   "GeneCompass",
+   "GenePert",
+   "baseControl",
+   "baseMLP",
+   "scouter"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "genetic_single_100",
+  "space": "simplex",
+  "d": 2,
+  "objective": "J",
+  "upper_set": [
+   "AttentionPert",
+   "GEARS",
+   "GeneCompass",
+   "GenePert",
+   "baseControl",
+   "baseMLP",
+   "trainMean"
+  ],
+  "value": 3,
+  "forced": [
+   5
+  ],
+  "proof": {
+   "edge": [
+    0,
+    12
+   ],
+   "children": [
+    {
+     "edge": [
+      1,
+      12
+     ],
+     "children": [
+      {
+       "edge": [
+        2,
+        12
+       ],
+       "children": [
+        {
+         "packing": [
+          [
+           3,
+           8
+          ],
+          [
+           9,
+           11
+          ],
+          [
+           4,
+           12
+          ],
+          [
+           6,
+           13
+          ]
+         ]
+        },
+        {
+         "packing": [
+          [
+           2,
+           9
+          ],
+          [
+           3,
+           11
+          ],
+          [
+           4,
+           6
+          ],
+          [
+           8,
+           13
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "edge": [
+        1,
+        11
+       ],
+       "children": [
+        {
+         "packing": [
+          [
+           2,
+           9
+          ],
+          [
+           3,
+           11
+          ],
+          [
+           4,
+           6
+          ],
+          [
+           8,
+           13
+          ]
+         ]
+        },
+        {
+         "edge": [
+          4,
+          13
+         ],
+         "children": [
+          {
+           "packing": [
+            [
+             3,
+             8
+            ],
+            [
+             6,
+             13
+            ],
+            [
+             1,
+             2
+            ]
+           ]
+          },
+          {
+           "packing": [
+            [
+             3,
+             8
+            ],
+            [
+             4,
+             6
+            ],
+            [
+             1,
+             2
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "edge": [
+      0,
+      11
+     ],
+     "children": [
+      {
+       "edge": [
+        1,
+        11
+       ],
+       "children": [
+        {
+         "packing": [
+          [
+           2,
+           9
+          ],
+          [
+           3,
+           11
+          ],
+          [
+           4,
+           6
+          ],
+          [
+           8,
+           13
+          ]
+         ]
+        },
+        {
+         "edge": [
+          4,
+          13
+         ],
+         "children": [
+          {
+           "packing": [
+            [
+             3,
+             8
+            ],
+            [
+             6,
+             13
+            ],
+            [
+             1,
+             2
+            ]
+           ]
+          },
+          {
+           "packing": [
+            [
+             3,
+             8
+            ],
+            [
+             4,
+             6
+            ],
+            [
+             1,
+             2
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "edge": [
+        0,
+        1
+       ],
+       "children": [
+        {
+         "edge": [
+          4,
+          13
+         ],
+         "children": [
+          {
+           "packing": [
+            [
+             3,
+             8
+            ],
+            [
+             6,
+             13
+            ],
+            [
+             1,
+             2
+            ]
+           ]
+          },
+          {
+           "packing": [
+            [
+             3,
+             8
+            ],
+            [
+             4,
+             6
+            ],
+            [
+             1,
+             2
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "edge": [
+          4,
+          13
+         ],
+         "children": [
+          {
+           "packing": [
+            [
+             3,
+             8
+            ],
+            [
+             6,
+             13
+            ],
+            [
+             0,
+             2
+            ]
+           ]
+          },
+          {
+           "packing": [
+            [
+             3,
+             8
+            ],
+            [
+             4,
+             6
+            ],
+            [
+             0,
+             2
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "tag": "genetic_single_100",
+  "space": "simplex",
+  "d": 2,
+  "objective": "I",
+  "upper_set": [
+   "AttentionPert",
+   "GEARS",
+   "GenePert",
+   "baseControl",
+   "baseMLP",
+   "scELMo",
+   "scGPT"
+  ],
+  "value": 10,
+  "forced": [
+   5
+  ],
+  "proof": {
+   "edge": [
+    0,
+    1
+   ],
+   "children": [
+    {
+     "edge": [
+      3,
+      13
+     ],
+     "children": [
+      {
+       "edge": [
+        1,
+        2
+       ],
+       "children": [
+        {
+         "edge": [
+          2,
+          9
+         ],
+         "children": [
+          {
+           "packing": [
+            [
+             9,
+             12
+            ],
+            [
+             4,
+             6
+            ],
+            [
+             8,
+             13
+            ]
+           ]
+          },
+          {
+           "packing": [
+            [
+             2,
+             12
+            ],
+            [
+             4,
+             6
+            ],
+            [
+             8,
+             13
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "edge": [
+          1,
+          9
+         ],
+         "children": [
+          {
+           "packing": [
+            [
+             9,
+             12
+            ],
+            [
+             4,
+             6
+            ],
+            [
+             8,
+             13
+            ]
+           ]
+          },
+          {
+           "packing": [
+            [
+             1,
+             12
+            ],
+            [
+             4,
+             6
+            ],
+            [
+             8,
+             13
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "edge": [
+        1,
+        2
+       ],
+       "children": [
+        {
+         "edge": [
+          3,
+          6
+         ],
+         "children": [
+          {
+           "edge": [
+            2,
+            9
+           ],
+           "children": [
+            {
+             "packing": [
+              [
+               4,
+               6
+              ],
+              [
+               9,
+               12
+              ]
+             ]
+            },
+            {
+             "packing": [
+              [
+               2,
+               12
+              ],
+              [
+               4,
+               6
+              ]
+             ]
+            }
+           ]
+          },
+          {
+           "edge": [
+            2,
+            9
+           ],
+           "children": [
+            {
+             "packing": [
+              [
+               9,
+               12
+              ],
+              [
+               3,
+               7
+              ]
+             ]
+            },
+            {
+             "packing": [
+              [
+               2,
+               12
+              ],
+              [
+               3,
+               7
+              ]
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "edge": [
+          3,
+          6
+         ],
+         "children": [
+          {
+           "edge": [
+            1,
+            9
+           ],
+           "children": [
+            {
+             "packing": [
+              [
+               4,
+               6
+              ],
+              [
+               9,
+               12
+              ]
+             ]
+            },
+            {
+             "packing": [
+              [
+               1,
+               12
+              ],
+              [
+               4,
+               6
+              ]
+             ]
+            }
+           ]
+          },
+          {
+           "edge": [
+            1,
+            9
+           ],
+           "children": [
+            {
+             "packing": [
+              [
+               9,
+               12
+              ],
+              [
+               3,
+               7
+              ]
+             ]
+            },
+            {
+             "packing": [
+              [
+               1,
+               12
+              ],
+              [
+               3,
+               7
+              ]
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "edge": [
+      3,
+      13
+     ],
+     "children": [
+      {
+       "edge": [
+        0,
+        2
+       ],
+       "children": [
+        {
+         "edge": [
+          2,
+          9
+         ],
+         "children": [
+          {
+           "packing": [
+            [
+             9,
+             12
+            ],
+            [
+             4,
+             6
+            ],
+            [
+             8,
+             13
+            ]
+           ]
+          },
+          {
+           "packing": [
+            [
+             2,
+             12
+            ],
+            [
+             4,
+             6
+            ],
+            [
+             8,
+             13
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "edge": [
+          0,
+          9
+         ],
+         "children": [
+          {
+           "packing": [
+            [
+             9,
+             12
+            ],
+            [
+             4,
+             6
+            ],
+            [
+             8,
+             13
+            ]
+           ]
+          },
+          {
+           "packing": [
+            [
+             0,
+             12
+            ],
+            [
+             4,
+             6
+            ],
+            [
+             8,
+             13
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "edge": [
+        0,
+        2
+       ],
+       "children": [
+        {
+         "edge": [
+          3,
+          6
+         ],
+         "children": [
+          {
+           "edge": [
+            2,
+            9
+           ],
+           "children": [
+            {
+             "packing": [
+              [
+               4,
+               6
+              ],
+              [
+               9,
+               12
+              ]
+             ]
+            },
+            {
+             "packing": [
+              [
+               2,
+               12
+              ],
+              [
+               4,
+               6
+              ]
+             ]
+            }
+           ]
+          },
+          {
+           "edge": [
+            2,
+            9
+           ],
+           "children": [
+            {
+             "packing": [
+              [
+               9,
+               12
+              ],
+              [
+               3,
+               7
+              ]
+             ]
+            },
+            {
+             "packing": [
+              [
+               2,
+               12
+              ],
+              [
+               3,
+               7
+              ]
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "edge": [
+          3,
+          6
+         ],
+         "children": [
+          {
+           "edge": [
+            0,
+            9
+           ],
+           "children": [
+            {
+             "packing": [
+              [
+               4,
+               6
+              ],
+              [
+               9,
+               12
+              ]
+             ]
+            },
+            {
+             "packing": [
+              [
+               0,
+               12
+              ],
+              [
+               4,
+               6
+              ]
+             ]
+            }
+           ]
+          },
+          {
+           "edge": [
+            0,
+            9
+           ],
+           "children": [
+            {
+             "packing": [
+              [
+               9,
+               12
+              ],
+              [
+               3,
+               7
+              ]
+             ]
+            },
+            {
+             "packing": [
+              [
+               0,
+               12
+              ],
+              [
+               3,
+               7
+              ]
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "tag": "genetic_single_5000",
+  "space": "near",
+  "d": 1,
+  "objective": "J",
+  "upper_set": [
+   "AttentionPert",
+   "GEARS",
+   "GeneCompass",
+   "GenePert",
+   "baseControl",
+   "baseMLP",
+   "baseReg"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "genetic_single_5000",
+  "space": "near",
+  "d": 1,
+  "objective": "I",
+  "upper_set": [
+   "AttentionPert",
+   "GEARS",
+   "GeneCompass",
+   "GenePert",
+   "baseControl",
+   "baseMLP",
+   "baseReg"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "genetic_single_5000",
+  "space": "near",
+  "d": 2,
+  "objective": "J",
+  "upper_set": [
+   "AttentionPert",
+   "GenePert",
+   "baseMLP",
+   "baseReg",
+   "linearModel",
+   "scouter",
+   "trainMean"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "genetic_single_5000",
+  "space": "near",
+  "d": 2,
+  "objective": "I",
+  "upper_set": [
+   "AttentionPert",
+   "GenePert",
+   "baseMLP",
+   "baseReg",
+   "linearModel",
+   "scouter",
+   "trainMean"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "genetic_single_5000",
+  "space": "simplex",
+  "d": 1,
+  "objective": "J",
+  "upper_set": [
+   "AttentionPert",
+   "GenePert",
+   "baseMLP",
+   "baseReg",
+   "linearModel",
+   "scouter",
+   "trainMean"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "genetic_single_5000",
+  "space": "simplex",
+  "d": 1,
+  "objective": "I",
+  "upper_set": [
+   "AttentionPert",
+   "GenePert",
+   "baseMLP",
+   "baseReg",
+   "linearModel",
+   "scouter",
+   "trainMean"
+  ],
+  "value": 0
+ },
+ {
+  "tag": "genetic_single_5000",
+  "space": "simplex",
+  "d": 2,
+  "objective": "J",
+  "upper_set": [
+   "GenePert",
+   "baseMLP",
+   "baseReg",
+   "biolord",
+   "linearModel",
+   "scouter",
+   "trainMean"
+  ],
+  "value": 2,
+  "forced": [
+   3,
+   5,
+   8,
+   12
+  ],
+  "proof": {
+   "edge": [
+    4,
+    6
+   ],
+   "children": [
+    {
+     "packing": [
+      [
+       7,
+       11
+      ],
+      [
+       10,
+       13
+      ],
+      [
+       0,
+       6
+      ]
+     ]
+    },
+    {
+     "edge": [
+      4,
+      13
+     ],
+     "children": [
+      {
+       "packing": [
+        [
+         7,
+         11
+        ],
+        [
+         10,
+         13
+        ]
+       ]
+      },
+      {
+       "edge": [
+        4,
+        7
+       ],
+       "children": [
+        {
+         "packing": [
+          [
+           7,
+           11
+          ]
+         ]
+        },
+        {
+         "packing": [
+          [
+           4,
+           11
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "tag": "genetic_single_5000",
+  "space": "simplex",
+  "d": 2,
+  "objective": "I",
+  "upper_set": [
+   "GenePert",
+   "baseMLP",
+   "baseReg",
+   "biolord",
+   "linearModel",
+   "scELMo",
+   "trainMean"
+  ],
+  "value": 7,
+  "forced": [
+   5
+  ],
+  "proof": {
+   "edge": [
+    3,
+    8
+   ],
+   "children": [
+    {
+     "edge": [
+      4,
+      6
+     ],
+     "children": [
+      {
+       "packing": [
+        [
+         1,
+         2
+        ],
+        [
+         0,
+         6
+        ],
+        [
+         10,
+         12
+        ],
+        [
+         7,
+         8
+        ],
+        [
+         11,
+         13
+        ]
+       ]
+      },
+      {
+       "edge": [
+        8,
+        13
+       ],
+       "children": [
+        {
+         "packing": [
+          [
+           10,
+           12
+          ],
+          [
+           1,
+           2
+          ],
+          [
+           4,
+           7
+          ],
+          [
+           11,
+           13
+          ]
+         ]
+        },
+        {
+         "packing": [
+          [
+           10,
+           12
+          ],
+          [
+           1,
+           2
+          ],
+          [
+           4,
+           7
+          ],
+          [
+           8,
+           11
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "edge": [
+      4,
+      6
+     ],
+     "children": [
+      {
+       "packing": [
+        [
+         1,
+         2
+        ],
+        [
+         0,
+         6
+        ],
+        [
+         10,
+         12
+        ],
+        [
+         3,
+         7
+        ],
+        [
+         11,
+         13
+        ]
+       ]
+      },
+      {
+       "edge": [
+        3,
+        13
+       ],
+       "children": [
+        {
+         "packing": [
+          [
+           10,
+           12
+          ],
+          [
+           1,
+           2
+          ],
+          [
+           4,
+           7
+          ],
+          [
+           11,
+           13
+          ]
+         ]
+        },
+        {
+         "packing": [
+          [
+           10,
+           12
+          ],
+          [
+           1,
+           2
+          ],
+          [
+           3,
+           11
+          ],
+          [
+           4,
+           7
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+]

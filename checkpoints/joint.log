@@ -1,0 +1,15 @@
+cellular_iid_100: checked 210 joint scenarios and four shared rows
+cellular_iid_5000: checked 210 joint scenarios and four shared rows
+cellular_ood_100: checked 210 joint scenarios and four shared rows
+cellular_ood_5000: checked 210 joint scenarios and four shared rows
+chemical_combo_100: checked 42 joint scenarios and four shared rows
+chemical_combo_5000: checked 42 joint scenarios and four shared rows
+chemical_single_100: checked 90 joint scenarios and four shared rows
+chemical_single_5000: checked 90 joint scenarios and four shared rows
+genetic_combo_100: checked 210 joint scenarios and four shared rows
+genetic_combo_5000: checked 210 joint scenarios and four shared rows
+genetic_single_100: checked 210 joint scenarios and four shared rows
+genetic_single_5000: checked 210 joint scenarios and four shared rows
+Joint: 1944 checked, 1073 solved by MILP.
+Correction: 12 checked, 4 solved by MILP.
+Shared: 48 checked.

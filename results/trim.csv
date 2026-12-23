@@ -1,0 +1,13 @@
+tag,family,m,at_risk,pairs,opt
+cellular_iid_100,uniform,12,1,63,1
+cellular_iid_100,simplex,12,95,111,10
+cellular_iid_100,near,12,32,75,8
+cellular_iid_5000,uniform,12,4,63,2
+cellular_iid_5000,simplex,12,100,114,11
+cellular_iid_5000,near,12,39,76,8
+cellular_ood_100,uniform,12,2,52,2
+cellular_ood_100,simplex,12,122,129,10
+cellular_ood_100,near,12,33,75,6
+cellular_ood_5000,uniform,12,6,59,3
+cellular_ood_5000,simplex,12,101,116,11
+cellular_ood_5000,near,12,44,79,9

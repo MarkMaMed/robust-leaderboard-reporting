@@ -1,0 +1,402 @@
+[
+  {
+    "tag": "cellular_iid_100",
+    "space": "near",
+    "drop": [
+      "scGen",
+      "scVIDR"
+    ],
+    "directions": [
+      [
+        "CellOT",
+        "scPRAM"
+      ],
+      [
+        "trVAE",
+        "scPreGAN"
+      ]
+    ],
+    "generator_coefficients": [
+      36338,
+      119717,
+      0,
+      1130213,
+      0,
+      0
+    ],
+    "criterion_weights": [
+      4076832,
+      4577106,
+      3858804,
+      10640082,
+      3858804,
+      3858804
+    ],
+    "invalid_direct_gaps_before": [
+      "-1973/434",
+      "-649/217"
+    ],
+    "invalid_direct_gaps_after": [
+      "-577537841/139560078",
+      "-778756343/279120156"
+    ]
+  },
+  {
+    "tag": "cellular_iid_5000",
+    "space": "near",
+    "drop": [
+      "SCREEN",
+      "trainMean"
+    ],
+    "directions": [
+      [
+        "baseControl",
+        "scDisInFact"
+      ],
+      [
+        "baseReg",
+        "baseControl"
+      ]
+    ],
+    "generator_coefficients": [
+      0,
+      459306,
+      212545,
+      915569
+    ],
+    "criterion_weights": [
+      4762260,
+      6599484,
+      5612440,
+      8424536
+    ],
+    "invalid_direct_gaps_before": [
+      "-47/28",
+      "269/434"
+    ],
+    "invalid_direct_gaps_after": [
+      "-86076293/49210020",
+      "537267/1913723"
+    ]
+  },
+  {
+    "tag": "cellular_ood_100",
+    "space": "near",
+    "drop": [
+      "SCREEN",
+      "baseMLP"
+    ],
+    "directions": [
+      [
+        "scPRAM",
+        "CellOT"
+      ],
+      [
+        "scPRAM",
+        "scGen"
+      ]
+    ],
+    "generator_coefficients": [
+      0,
+      0,
+      0,
+      119,
+      0,
+      67
+    ],
+    "criterion_weights": [
+      558,
+      558,
+      558,
+      1272,
+      558,
+      960
+    ],
+    "invalid_direct_gaps_before": [
+      "461/430",
+      "11531/7998"
+    ],
+    "invalid_direct_gaps_after": [
+      "5243/13330",
+      "8757/13330"
+    ]
+  },
+  {
+    "tag": "cellular_ood_5000",
+    "space": "near",
+    "drop": [
+      "baseReg",
+      "scPreGAN"
+    ],
+    "directions": [
+      [
+        "CellOT",
+        "baseControl"
+      ],
+      [
+        "CellOT",
+        "scPRAM"
+      ]
+    ],
+    "generator_coefficients": [
+      1572185,
+      1806256,
+      609575,
+      0
+    ],
+    "criterion_weights": [
+      18252788,
+      19189072,
+      14402348,
+      11964048
+    ],
+    "invalid_direct_gaps_before": [
+      "16/217",
+      "-1061/868"
+    ],
+    "invalid_direct_gaps_after": [
+      "-88782571/432699736",
+      "-528470785/432699736"
+    ]
+  },
+  {
+    "tag": "chemical_single_100",
+    "space": "near",
+    "drop": [
+      "PRnet",
+      "chemCPA"
+    ],
+    "directions": [
+      [
+        "baseControl",
+        "biolord"
+      ],
+      [
+        "baseReg",
+        "biolord"
+      ]
+    ],
+    "generator_coefficients": [
+      0,
+      1984127,
+      133005,
+      454450,
+      0,
+      0
+    ],
+    "criterion_weights": [
+      7714746,
+      19619508,
+      8512776,
+      10441446,
+      7714746,
+      7714746
+    ],
+    "invalid_direct_gaps_before": [
+      "3467/1008",
+      "195542837/61717968"
+    ],
+    "invalid_direct_gaps_after": [
+      "811/336",
+      "5747558165/2592154656"
+    ]
+  },
+  {
+    "tag": "chemical_single_5000",
+    "space": "near",
+    "drop": [
+      "CPA",
+      "chemCPA"
+    ],
+    "directions": [
+      [
+        "baseControl",
+        "biolord"
+      ],
+      [
+        "baseMLP",
+        "biolord"
+      ]
+    ],
+    "generator_coefficients": [
+      12605,
+      8841,
+      0,
+      0
+    ],
+    "criterion_weights": [
+      114758,
+      99702,
+      64338,
+      64338
+    ],
+    "invalid_direct_gaps_before": [
+      "-673/672",
+      "-338011/1544112"
+    ],
+    "invalid_direct_gaps_after": [
+      "-10407587/10808784",
+      "-8202199/21617568"
+    ]
+  },
+  {
+    "tag": "genetic_combo_100",
+    "space": "near",
+    "drop": [
+      "baseControl",
+      "scFoundation"
+    ],
+    "directions": [
+      [
+        "AttentionPert",
+        "scGPT"
+      ],
+      [
+        "GenePert",
+        "scGPT"
+      ]
+    ],
+    "generator_coefficients": [
+      0,
+      4473,
+      0,
+      0,
+      0,
+      6353
+    ],
+    "criterion_weights": [
+      32478,
+      59316,
+      32478,
+      32478,
+      32478,
+      70596
+    ],
+    "invalid_direct_gaps_before": [
+      "1949/1308",
+      "9253147/3540102"
+    ],
+    "invalid_direct_gaps_after": [
+      "1972639/2360068",
+      "989780/590017"
+    ]
+  },
+  {
+    "tag": "genetic_combo_5000",
+    "space": "near",
+    "drop": [
+      "baseControl",
+      "scFoundation"
+    ],
+    "directions": [
+      [
+        "AttentionPert",
+        "scouter"
+      ],
+      [
+        "GeneCompass",
+        "scGPT"
+      ]
+    ],
+    "generator_coefficients": [
+      0,
+      44873,
+      0,
+      795
+    ],
+    "criterion_weights": [
+      137004,
+      316496,
+      137004,
+      140184
+    ],
+    "invalid_direct_gaps_before": [
+      "10206727/2133348",
+      "6151/872"
+    ],
+    "invalid_direct_gaps_after": [
+      "4726571/1244453",
+      "169254563/29866872"
+    ]
+  },
+  {
+    "tag": "genetic_single_100",
+    "space": "near",
+    "drop": [
+      "baseControl",
+      "baseMLP"
+    ],
+    "directions": [
+      [
+        "AttentionPert",
+        "scGPT"
+      ],
+      [
+        "GeneCompass",
+        "scouter"
+      ]
+    ],
+    "generator_coefficients": [
+      0,
+      1383,
+      0,
+      0,
+      1229,
+      0
+    ],
+    "criterion_weights": [
+      7836,
+      16134,
+      7836,
+      7836,
+      15210,
+      7836
+    ],
+    "invalid_direct_gaps_before": [
+      "7283/4362",
+      "2033654/1424193"
+    ],
+    "invalid_direct_gaps_after": [
+      "1425970/1424193",
+      "4524803/5696772"
+    ]
+  },
+  {
+    "tag": "genetic_single_5000",
+    "space": "near",
+    "drop": [
+      "baseMLP",
+      "scFoundation"
+    ],
+    "directions": [
+      [
+        "AttentionPert",
+        "scGPT"
+      ],
+      [
+        "GEARS",
+        "baseControl"
+      ]
+    ],
+    "generator_coefficients": [
+      429463885,
+      694034167,
+      49365444,
+      0
+    ],
+    "criterion_weights": [
+      5236446028,
+      6294727156,
+      3716052264,
+      3518590488
+    ],
+    "invalid_direct_gaps_before": [
+      "7073/2908",
+      "1891/1454"
+    ],
+    "invalid_direct_gaps_after": [
+      "807208866671/426335880796",
+      "394712482933/426335880796"
+    ]
+  }
+]

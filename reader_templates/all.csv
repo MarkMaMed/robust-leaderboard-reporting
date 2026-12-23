@@ -1,0 +1,13 @@
+view,entrant,eligible,profiles,fixed_edges,fixed_length,exception_edges,exception_length,fixed_common,exception_common
+cellular_iid_100,,152,2198,825,34,1410,34,86,80
+cellular_iid_5000,,150,2198,1254,39,2136,39,82,77
+cellular_ood_100,,171,2198,1135,21,1813,21,65,60
+cellular_ood_5000,,150,2198,930,41,2032,41,75,72
+chemical_combo_100,,26,36,37,11,37,11,15,15
+chemical_combo_5000,,22,36,18,14,18,14,17,17
+chemical_single_100,,64,225,341,13,697,13,28,26
+chemical_single_5000,,58,225,229,22,475,22,38,34
+genetic_combo_100,,166,742,1510,26,4079,26,71,64
+genetic_combo_5000,,142,742,811,41,2976,39,73,63
+genetic_single_100,,149,1652,857,31,2660,31,63,56
+genetic_single_5000,,130,1652,540,52,1473,51,80,75

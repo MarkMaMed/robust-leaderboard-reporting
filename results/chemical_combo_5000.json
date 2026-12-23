@@ -1,0 +1,218 @@
+{
+ "summary": {
+  "tag": "chemical_combo_5000",
+  "n": 59,
+  "g": 4,
+  "m": 6,
+  "pairs": 22,
+  "fail": 7,
+  "one": 5,
+  "strict": 7,
+  "witness_strict": 7,
+  "forced": 4,
+  "opt": 4,
+  "ties": 1,
+  "greedy": 4,
+  "top_fail": 2,
+  "random_ok": 0.06666666666666667,
+  "rows": 19,
+  "vertices": 102,
+  "total_bad": 24,
+  "t_cert": 0.0007952188607305288,
+  "t_brute": 8.957902900874615e-05,
+  "axes": 0,
+  "axes_fail": 0,
+  "axes_total": 22,
+  "axes_miss": 7,
+  "near": 2,
+  "near_fail": 2,
+  "near_total": 15,
+  "near_miss": 4,
+  "uniform": 0,
+  "uniform_fail": 0,
+  "uniform_total": 15,
+  "uniform_miss": 7,
+  "1/10": 5,
+  "1/10_fail": 9,
+  "1/10_total": 22,
+  "1/10_miss": 0,
+  "1/2": 2,
+  "1/2_fail": 5,
+  "1/2_total": 19,
+  "1/2_miss": 5,
+  "1": 0,
+  "1_fail": 0,
+  "1_total": 16,
+  "1_miss": 7,
+  "2": 0,
+  "2_fail": 0,
+  "2_total": 13,
+  "2_miss": 7,
+  "mid": 4,
+  "mid_fail": 7,
+  "mid_total": 22,
+  "mid_miss": 0
+ },
+ "names": [
+  "CPA",
+  "PRnet",
+  "baseControl",
+  "baseMLP",
+  "baseReg",
+  "trainMean"
+ ],
+ "criteria": [
+  "Rank_pcc",
+  "Rank_edistance",
+  "Rank_mse",
+  "Rank_sym"
+ ],
+ "forced": [
+  "CPA",
+  "PRnet",
+  "baseMLP",
+  "trainMean"
+ ],
+ "anchor": [
+  "CPA",
+  "PRnet",
+  "baseMLP",
+  "trainMean"
+ ],
+ "greedy": [
+  "CPA",
+  "PRnet",
+  "baseMLP",
+  "trainMean"
+ ],
+ "top": [
+  "baseControl",
+  "baseMLP",
+  "baseReg",
+  "trainMean"
+ ],
+ "witnesses": [
+  {
+   "a": "PRnet",
+   "b": "baseControl",
+   "d": 1,
+   "drop": [
+    "CPA"
+   ],
+   "weight": [
+    747,
+    257,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.0904855155648592
+  },
+  {
+   "a": "baseControl",
+   "b": "CPA",
+   "d": 2,
+   "drop": [
+    "PRnet",
+    "baseMLP"
+   ],
+   "weight": [
+    869,
+    291,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.11607247223845704
+  },
+  {
+   "a": "baseControl",
+   "b": "PRnet",
+   "d": 1,
+   "drop": [
+    "baseMLP"
+   ],
+   "weight": [
+    629,
+    375,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.047538658923627526
+  },
+  {
+   "a": "baseControl",
+   "b": "baseMLP",
+   "d": 1,
+   "drop": [
+    "trainMean"
+   ],
+   "weight": [
+    349,
+    631,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.1152542372881356
+  },
+  {
+   "a": "baseMLP",
+   "b": "baseControl",
+   "d": 1,
+   "drop": [
+    "CPA"
+   ],
+   "weight": [
+    467,
+    513,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.0649948114839156
+  },
+  {
+   "a": "baseReg",
+   "b": "baseControl",
+   "d": 3,
+   "drop": [
+    "baseMLP",
+    "CPA",
+    "PRnet"
+   ],
+   "weight": [
+    119,
+    0,
+    0,
+    737
+   ],
+   "before": 0.25,
+   "after": -0.013899889117693649
+  },
+  {
+   "a": "trainMean",
+   "b": "baseControl",
+   "d": 1,
+   "drop": [
+    "baseMLP"
+   ],
+   "weight": [
+    159,
+    701,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.005951911706740244
+  }
+ ],
+ "meta": {
+  "tag": "chemical_combo_5000",
+  "rows": 354,
+  "dropped": 0,
+  "err": 0.0,
+  "rank_diff": 0
+ }
+}

@@ -1,0 +1,14 @@
+view,eligible,groups,k2_upper,k3_upper
+cellular_iid_100,152,53,34,40
+cellular_iid_5000,150,51,36,41
+cellular_ood_100,171,71,19,25
+cellular_ood_5000,150,56,37,43
+chemical_combo_100,26,2,10,12
+chemical_combo_5000,22,9,12,14
+chemical_single_100,64,28,11,14
+chemical_single_5000,58,29,19,23
+genetic_combo_100,166,56,22,27
+genetic_combo_5000,142,47,40,46
+genetic_single_100,149,54,28,33
+genetic_single_5000,130,40,52,58
+total,1380,496,320,376

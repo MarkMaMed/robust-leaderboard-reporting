@@ -1,0 +1,13 @@
+tau,rule,reference,views,eligible_removed,risky_removed,shared_edges_removed,all_readers_edges_removed,release_feasible_directions_removed,release_shared_pairs_removed,release_all_readers_pairs_removed,shared_optimum_change,all_readers_optimum_change
+0.25,ties_fail,0.25 ties_fail,12,0,0,0,0,0,0,0,0,0
+0.25,strict_reversal,0.25 ties_fail,12,0,0,0,0,0,0,0,0,0
+0.25,strict_reversal,same tau ties_fail,12,0,0,0,0,0,0,0,0,0
+0.26,ties_fail,0.25 ties_fail,12,3,21,384,1595,748,1518,8063,15,24
+0.26,strict_reversal,0.25 ties_fail,12,3,21,384,1595,748,1518,8063,15,24
+0.26,strict_reversal,same tau ties_fail,12,0,0,0,0,0,0,0,0,0
+0.30,ties_fail,0.25 ties_fail,12,8,111,1537,6583,3165,5872,29989,89,106
+0.30,strict_reversal,0.25 ties_fail,12,8,111,1537,6583,3165,5872,29989,89,106
+0.30,strict_reversal,same tau ties_fail,12,0,0,0,0,0,0,0,0,0
+0.50,ties_fail,0.25 ties_fail,12,54,535,3456,15154,7708,11445,57227,308,444
+0.50,strict_reversal,0.25 ties_fail,12,54,535,3456,15154,7708,11445,57227,308,444
+0.50,strict_reversal,same tau ties_fail,12,0,0,0,0,0,0,0,0,0

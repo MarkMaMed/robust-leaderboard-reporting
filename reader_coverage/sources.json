@@ -1,0 +1,50 @@
+{
+  "inputs/cellular_iid_performance_top100.csv": {
+    "url": "https://raw.githubusercontent.com/bm2-lab/scPerturBench/63fd9b95071b894c4f39c8f7eb2bd42ca9a70a77/Results/Cellular_context_iid/cellular_iid_performance_top100.csv",
+    "sha256": "189f6667dcbddacf636669a3e40d4994494deeaa7c5211d3133626f156e543fc"
+  },
+  "inputs/cellular_iid_performance_top5000.csv": {
+    "url": "https://raw.githubusercontent.com/bm2-lab/scPerturBench/63fd9b95071b894c4f39c8f7eb2bd42ca9a70a77/Results/Cellular_context_iid/cellular_iid_performance_top5000.csv",
+    "sha256": "fc052100bd60e75bcc6a5f4d9b10d575c291d51955b88b19aa78a4c922bc4a4f"
+  },
+  "inputs/cellular_ood_performance_top100.csv": {
+    "url": "https://raw.githubusercontent.com/bm2-lab/scPerturBench/63fd9b95071b894c4f39c8f7eb2bd42ca9a70a77/Results/Cellular_context_ood/cellular_ood_performance_top100.csv",
+    "sha256": "9e612498d94e664d5c33a373f4fd110ed2052615e3bbebcbd5dd49fe37439cc9"
+  },
+  "inputs/cellular_ood_performance_top5000.csv": {
+    "url": "https://raw.githubusercontent.com/bm2-lab/scPerturBench/63fd9b95071b894c4f39c8f7eb2bd42ca9a70a77/Results/Cellular_context_ood/cellular_ood_performance_top5000.csv",
+    "sha256": "0f823413267049336398fcbb339d9625da82d1d7bd07ddc2431400fc7123a073"
+  },
+  "inputs/chemical_combo_performance_top100.csv": {
+    "url": "https://raw.githubusercontent.com/bm2-lab/scPerturBench/63fd9b95071b894c4f39c8f7eb2bd42ca9a70a77/Results/Chemical_perturbation/chemical_combo_performance_top100.csv",
+    "sha256": "d0507fc054a2ddee1d0635f399c1355eae9b2d066873732ef0a4435ad4a5d382"
+  },
+  "inputs/chemical_combo_performance_top5000.csv": {
+    "url": "https://raw.githubusercontent.com/bm2-lab/scPerturBench/63fd9b95071b894c4f39c8f7eb2bd42ca9a70a77/Results/Chemical_perturbation/chemical_combo_performance_top5000.csv",
+    "sha256": "420e896a78c3daecbc97038a71ca5b9f7f836f088b17b291fd7bbaa6ec404fa6"
+  },
+  "inputs/chemical_single_performance_top100.csv": {
+    "url": "https://raw.githubusercontent.com/bm2-lab/scPerturBench/63fd9b95071b894c4f39c8f7eb2bd42ca9a70a77/Results/Chemical_perturbation/chemical_single_performance_top100.csv",
+    "sha256": "d912ab80f053a619b3e6d3447744de89fdbcfbddbdb0b9fda26cc31b6f6d8d86"
+  },
+  "inputs/chemical_single_performance_top5000.csv": {
+    "url": "https://raw.githubusercontent.com/bm2-lab/scPerturBench/63fd9b95071b894c4f39c8f7eb2bd42ca9a70a77/Results/Chemical_perturbation/chemical_single_performance_top5000.csv",
+    "sha256": "698f4a785130d5b43745a4fbaab11c31ccd141f0f81100597cdc83b173201545"
+  },
+  "inputs/genetic_combo_performance_top100.csv": {
+    "url": "https://raw.githubusercontent.com/bm2-lab/scPerturBench/63fd9b95071b894c4f39c8f7eb2bd42ca9a70a77/Results/Genetic_perturbation/genetic_combo_performance_top100.csv",
+    "sha256": "36db8b048e3a2811968cae4e8175c2e1a768225bb6767e0a1d1f543e21210e57"
+  },
+  "inputs/genetic_combo_performance_top5000.csv": {
+    "url": "https://raw.githubusercontent.com/bm2-lab/scPerturBench/63fd9b95071b894c4f39c8f7eb2bd42ca9a70a77/Results/Genetic_perturbation/genetic_combo_performance_top5000.csv",
+    "sha256": "a1dab97940da610456f6b5c3b9dfa5ee3ba9235f1002d58737c596ec526ad87e"
+  },
+  "inputs/genetic_single_performance_top100.csv": {
+    "url": "https://raw.githubusercontent.com/bm2-lab/scPerturBench/63fd9b95071b894c4f39c8f7eb2bd42ca9a70a77/Results/Genetic_perturbation/genetic_single_performance_top100.csv",
+    "sha256": "6f945be13393e03e61446957ef159dee0d02981a85ff118f4ff467b898742cb5"
+  },
+  "inputs/genetic_single_performance_top5000.csv": {
+    "url": "https://raw.githubusercontent.com/bm2-lab/scPerturBench/63fd9b95071b894c4f39c8f7eb2bd42ca9a70a77/Results/Genetic_perturbation/genetic_single_performance_top5000.csv",
+    "sha256": "d35ee687ed8e06fa6916e7e3516dbc988b4fabc96d0f5c206dd168992e3ae224"
+  }
+}

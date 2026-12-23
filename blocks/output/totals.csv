@@ -1,0 +1,2 @@
+view,cases,datasets,profiles,eligible,fixed_edges,exception_edges,unrestricted_edges,separate_edges,fixed_max,exception_max,exception_upper,unrestricted_max,separate_max,fixed_list_lost,exception_list_added,new_conflicts_on_fixed_list,exception_common_unrestricted,search_nodes
+totals,8670,82,14102,1380,3165,6188,33355,37862,693,639,639,404,364,123,69,273,344,29

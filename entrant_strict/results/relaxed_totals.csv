@@ -1,0 +1,5 @@
+space,policy,eligible,zero,exact_edges,relaxed_edges,extra_edges,exact_one,relaxed_one,greedy,upper_nodes
+simplex,addition,1380,204,33355,37861,4506,404,364,357,1463
+simplex,both,1380,193,39410,41087,1677,365,333,330,2054
+near,addition,958,507,4065,4894,829,616,591,590,223
+near,both,958,480,5306,5896,590,580,561,560,314

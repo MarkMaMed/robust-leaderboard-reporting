@@ -1,0 +1,9 @@
+space,update,mode,length,coverage,longest
+simplex,addition,common,404,288,286
+simplex,addition,across,228,208,208
+simplex,both,common,365,183,173
+simplex,both,across,218,126,125
+near,addition,common,616,569,565
+near,addition,across,534,534,534
+near,both,common,580,427,423
+near,both,across,513,390,390

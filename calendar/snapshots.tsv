@@ -1,0 +1,12 @@
+24383f9b5c3217cef64f1194fefb14e1a268815d	2026-11-30T21:06:57.000Z	v0.1.9.25: closed-source APIs as their own entrant choice, next to the systems
+6b4319fa25d448f470bb1151980ca65a3adfa46f	2026-12-01T13:29:23.000Z	v0.1.9.26: TabPFN-4-Thinking (xhigh) and TabPFN-4-Plus (Prior Labs), verified, on TabArena; TabPFN-4-Plus on BeyondArena
+3fe962e9f62a49619fdec6fdbd3a4819eb3d814f	2026-12-01T14:34:36.000Z	v0.1.9.26: link the TabPFN-4 entries to autogluon/tabarena#767
+cd744eb79a3de9fb44b947a651cd3c29c5ea6957	2026-12-02T13:47:03.000Z	v0.1.9.27: TabPFN-4-Thinking (max), verified, on BeyondArena
+cb8287009893551ed5f6656b43910216625990e6	2026-12-02T17:56:20.000Z	v0.1.9.28: leaderboard redesign; API methods marked by the outline alone
+9590be099b52349a538541bb31eb9f50df01a7b0	2026-12-02T18:19:08.000Z	v0.1.9.29: Summary rows of equal height; verified after non-commercial
+1babafb164afb7fb208124ba313a63a4e189ccb2	2026-12-03T09:02:06.000Z	v0.1.9.30: Elo bars from the 1000 baseline; aligned imputed numbers; tighter marks
+5a85148e789418167101c8df9c222f376c756f01	2026-12-08T13:11:27.000Z	v0.1.9.31: LightPFN-2, FirePFN, TabSil 1.5, LightGBM-Prep-FTE; iLTM on BeyondArena; FirePFN + LightPFN logos
+7b402dbd9e32a23e3f1cf463e7aef5a350469bf1	2026-12-09T01:08:55.000Z	v0.1.9.32: LightPFN-2 on lightpfn 2.0.1 (untimed warm-up), both arenas
+bafe50c95afbd3f260cb4f81cca01470cdd6c10b	2026-12-17T22:40:11.000Z	v0.1.9.33: BeyondArena group feature `last` fixed, four core2k tasks rerun for every method (#800, #801)
+76f6d82621dffc714630345ab160e078d917d7ad	2026-12-18T03:12:46.000Z	v0.1.9.34: EXAONE-Tabular-1.5 on TabArena and BeyondArena (#798)
+4a2be1c43c316f8d5ea87bb3fb8a983abad0adbf	2026-12-18T06:39:11.000Z	v0.1.9.35: add Hyperbox (best, standard, fast)

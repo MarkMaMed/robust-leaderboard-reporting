@@ -1,0 +1,8 @@
+zero: 34 verified 50-row worlds, 775 possible individual reversals, 11724 separately eligible joint events, 6871 common positives reranked, 4853 impossible
+zero: 11640/11724 separately eligible events have a recorded common full-roster world for two independent positions
+zero: active restored teams 25, largest common graph 390; no replacement 2 individual, 0 joint
+zero: no-replacement individual events (restored, after winner, before winner; one-based public places) [(2, 19, 20), (25, 19, 20)]
+last: 24 verified 50-row worlds, 764 possible individual reversals, 11393 separately eligible joint events, 6679 common positives reranked, 4714 impossible
+last: 11356/11393 separately eligible events have a recorded common full-roster world for two independent positions
+last: active restored teams 25, largest common graph 376; no replacement 2 individual, 0 joint
+last: no-replacement individual events (restored, after winner, before winner; one-based public places) [(2, 19, 20), (25, 19, 20)]

@@ -1,0 +1,4 @@
+tag,a,b,original,clean
+genetic_combo_100,baseReg,trainMean,0.008409785932721712,-0.0022935779816513763
+genetic_single_100,GeneCompass,scouter,0.057389576646798106,-0.09491059147180192
+genetic_single_100,scouter,trainMean,-0.10851291456518417,0.04011921137093077

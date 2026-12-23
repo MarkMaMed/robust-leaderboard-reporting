@@ -1,0 +1,5 @@
+space,update,eligible,equal_eligible,common_edges,across_edges,disjoint_edges,overlap_edges,common_length,common_coverage,common_conditional,disjoint_only_length,disjoint_only_coverage,disjoint_only_conditional,overlap_only_length,overlap_only_coverage,overlap_only_conditional,across_length,across_coverage,across_conditional
+simplex,both,1380,750,39410,72270,10390,22470,365,183,173,302,183,168,239,126,117,218,126,125
+simplex,addition,1380,750,33355,71156,10165,27636,404,288,286,332,288,272,249,208,200,228,208,208
+near,both,958,750,5306,11047,1397,4344,580,427,423,563,427,426,521,390,381,513,390,390
+near,addition,958,750,4065,9887,1346,4476,616,569,565,590,569,568,545,534,524,534,534,534

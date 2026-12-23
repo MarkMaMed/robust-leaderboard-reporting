@@ -1,0 +1,43 @@
+archive scope (8670.0, 142.0)
+external (725.0, 28.0, 76.0, 5.0, 0.0)
+verification masks 132736
+1/10 (1406.0, 1175.0, 141.0)
+1/2 (1326.0, 937.0, 94.0)
+1 (1228.0, 608.0, 55.0)
+2 (1057.0, 178.0, 21.0)
+mid (1388.0, 1121.0, 125.0)
+strict (1108.0,)
+full protection greedy (127.0,)
+coverage uniform (750.0, 741.0, 741.3, 748.0, 749.0)
+coverage near (958.0, 768.0, 763.5, 850.0, 889.0)
+coverage simplex (1380.0, 655.0, 640.8, 809.0, 854.0)
+greedy matches optimum 5
+coverage extension (1354.0, 637.0, 622.4, 788.0, 833.0)
+forced residual, h2h, additions (475.0, 659.0, 20.0, 1176.0, 48.0)
+rho or relative 1 (46.0,)
+rho or relative 5 (64.0,)
+rho or relative 10 (80.0,)
+rho or relative 50 (109.0,)
+rho or relative 75 (121.0,)
+rho or relative -2 (128.0,)
+rho or relative -5 (86.0,)
+rho or relative -10 (50.0,)
+both and one-way (1106.0, 1053.0, 274.0, 56.0)
+slices (82, 11571.0, 9514.0)
+trim (4, 470.0, 418.0)
+trimmed m and anchors (48.0, 42.0)
+transfer (502.0, 333.0, 269.0, 276.0)
+path cases 115
+paths slack 0 (54.0,)
+paths tables with positive release 10
+path: all saved simplex maxloss values at most 9
+maintenance (3, 0.109)
+submargin strictly ordered 80
+submargin strict reversals 31
+departure range (0.00517, 0.309)
+simulation simplex (49152.0, 3057.0, 35038444.0, 4077.0)
+simulation near (49152.0, 3006.0)
+simulation cases (49152.0, 78.0)
+frontier range (0.307, 1.007)
+scGPT over linearModel exact minimum 288257/5452500 0.05286694176983035
+scGPT over baseMLP example (0.25, -0.415)

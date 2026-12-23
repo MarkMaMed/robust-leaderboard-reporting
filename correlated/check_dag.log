@@ -1,0 +1,16 @@
+Python 3.12.3
+Integer radii, exact 49-coordinate boundary and disconnected sink checked
+locked cases n=2, exact optimum=1/4, convex optimum=-1/24, gap=7/24, old bound=7/48, D=7/6
+locked cases n=3, exact optimum=1/4, convex optimum=-1/24, gap=7/24, old bound=7/72, D=7/4
+locked cases n=8, exact optimum=1/4, convex optimum=-1/24, gap=7/24, old bound=7/192, D=14/3
+reordered case assignments and unequal path lengths match brute paths
+product of exact criterion marginals creates a false tied loss
+locally dominated cut lies on the only strictly feasible complete path
+overlapping directions correctly give a strict joint loss
+four free coordinates necessary, strict=False, n=4
+four free coordinates necessary, strict=True, n=75
+7-case blocks a=1, n=12, exact optimum=1/4, convex optimum=-1/24, D=7, tight gap=7/24
+7-case blocks a=5, n=61, exact optimum=3/61, convex optimum=-1/122, D=7, tight gap=7/122
+7-case blocks a=9, n=110, exact optimum=3/110, convex optimum=-1/220, D=7, tight gap=7/220
+Original 240 draws: 233 reachable, 7 disconnected inputs explicitly rejected
+240 random DAGs, 480 feasibility decisions: 56 tie-loss and 56 strict-loss positives; 240 adjacency bounds matched brute paths

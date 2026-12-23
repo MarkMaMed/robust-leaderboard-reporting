@@ -1,0 +1,5 @@
+analysis_date,analysis_type,policy,objective,trials,some,every,uniform_expected_count,uniform_expected_decimal,longest_total,equal_secondary_score_total
+2026-12-20,exploratory,fixed,length,142,24,0,45975192919/11392192350,4.035675619452,3890,
+2026-12-20,exploratory,fixed,equal,142,18,0,2444180963/599033600,4.080206791405,3890,3468
+2026-12-20,exploratory,exception,length,142,6,0,10685750406905716/13750762516385895,0.777102389353,3853,
+2026-12-20,exploratory,exception,equal,142,4,0,1065681/816200,1.305661602548,3853,3248

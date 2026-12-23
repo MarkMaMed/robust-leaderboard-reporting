@@ -1,0 +1,145 @@
+tag,tau,rule,reference,eligible_removed,risky_removed,shared_edges_removed,all_readers_edges_removed,release_feasible_directions_removed,release_shared_pairs_removed,release_all_readers_pairs_removed,shared_optimum_change,all_readers_optimum_change
+cellular_iid_100,0.25,ties_fail,0.25 ties_fail,0,0,0,0,0,0,0,0,0
+cellular_iid_100,0.25,strict_reversal,0.25 ties_fail,0,0,0,0,0,0,0,0,0
+cellular_iid_100,0.25,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+cellular_iid_100,0.26,ties_fail,0.25 ties_fail,0,1,64,236,101,190,1068,5,1
+cellular_iid_100,0.26,strict_reversal,0.25 ties_fail,0,1,64,236,101,190,1068,5,1
+cellular_iid_100,0.26,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+cellular_iid_100,0.30,ties_fail,0.25 ties_fail,0,12,237,1243,464,599,4316,18,13
+cellular_iid_100,0.30,strict_reversal,0.25 ties_fail,0,12,237,1243,464,599,4316,18,13
+cellular_iid_100,0.30,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+cellular_iid_100,0.50,ties_fail,0.25 ties_fail,2,83,412,2591,1012,949,6999,50,77
+cellular_iid_100,0.50,strict_reversal,0.25 ties_fail,2,83,412,2591,1012,949,6999,50,77
+cellular_iid_100,0.50,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+cellular_iid_5000,0.25,ties_fail,0.25 ties_fail,0,0,0,0,0,0,0,0,0
+cellular_iid_5000,0.25,strict_reversal,0.25 ties_fail,0,0,0,0,0,0,0,0,0
+cellular_iid_5000,0.25,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+cellular_iid_5000,0.26,ties_fail,0.25 ties_fail,0,1,52,248,105,231,1603,2,3
+cellular_iid_5000,0.26,strict_reversal,0.25 ties_fail,0,1,52,248,105,231,1603,2,3
+cellular_iid_5000,0.26,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+cellular_iid_5000,0.30,ties_fail,0.25 ties_fail,0,7,253,1124,427,991,6102,13,11
+cellular_iid_5000,0.30,strict_reversal,0.25 ties_fail,0,7,253,1124,427,991,6102,13,11
+cellular_iid_5000,0.30,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+cellular_iid_5000,0.50,ties_fail,0.25 ties_fail,3,63,603,3332,1303,1966,13551,50,60
+cellular_iid_5000,0.50,strict_reversal,0.25 ties_fail,3,63,603,3332,1303,1966,13551,50,60
+cellular_iid_5000,0.50,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+cellular_ood_100,0.25,ties_fail,0.25 ties_fail,0,0,0,0,0,0,0,0,0
+cellular_ood_100,0.25,strict_reversal,0.25 ties_fail,0,0,0,0,0,0,0,0,0
+cellular_ood_100,0.25,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+cellular_ood_100,0.26,ties_fail,0.25 ties_fail,0,8,67,390,115,188,1226,3,8
+cellular_ood_100,0.26,strict_reversal,0.25 ties_fail,0,8,67,390,115,188,1226,3,8
+cellular_ood_100,0.26,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+cellular_ood_100,0.30,ties_fail,0.25 ties_fail,1,24,239,1177,431,787,4065,10,24
+cellular_ood_100,0.30,strict_reversal,0.25 ties_fail,1,24,239,1177,431,787,4065,10,24
+cellular_ood_100,0.30,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+cellular_ood_100,0.50,ties_fail,0.25 ties_fail,6,90,489,2246,903,1279,6481,44,74
+cellular_ood_100,0.50,strict_reversal,0.25 ties_fail,6,90,489,2246,903,1279,6481,44,74
+cellular_ood_100,0.50,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+cellular_ood_5000,0.25,ties_fail,0.25 ties_fail,0,0,0,0,0,0,0,0,0
+cellular_ood_5000,0.25,strict_reversal,0.25 ties_fail,0,0,0,0,0,0,0,0,0
+cellular_ood_5000,0.25,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+cellular_ood_5000,0.26,ties_fail,0.25 ties_fail,0,2,52,166,86,190,1020,1,2
+cellular_ood_5000,0.26,strict_reversal,0.25 ties_fail,0,2,52,166,86,190,1020,1,2
+cellular_ood_5000,0.26,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+cellular_ood_5000,0.30,ties_fail,0.25 ties_fail,0,8,198,784,387,719,4163,12,10
+cellular_ood_5000,0.30,strict_reversal,0.25 ties_fail,0,8,198,784,387,719,4163,12,10
+cellular_ood_5000,0.30,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+cellular_ood_5000,0.50,ties_fail,0.25 ties_fail,4,50,441,2071,1086,1344,8606,37,43
+cellular_ood_5000,0.50,strict_reversal,0.25 ties_fail,4,50,441,2071,1086,1344,8606,37,43
+cellular_ood_5000,0.50,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+chemical_combo_100,0.25,ties_fail,0.25 ties_fail,0,0,0,0,0,0,0,0,0
+chemical_combo_100,0.25,strict_reversal,0.25 ties_fail,0,0,0,0,0,0,0,0,0
+chemical_combo_100,0.25,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+chemical_combo_100,0.26,ties_fail,0.25 ties_fail,0,1,0,2,4,0,3,0,2
+chemical_combo_100,0.26,strict_reversal,0.25 ties_fail,0,1,0,2,4,0,3,0,2
+chemical_combo_100,0.26,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+chemical_combo_100,0.30,ties_fail,0.25 ties_fail,0,2,1,16,13,1,23,1,2
+chemical_combo_100,0.30,strict_reversal,0.25 ties_fail,0,2,1,16,13,1,23,1,2
+chemical_combo_100,0.30,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+chemical_combo_100,0.50,ties_fail,0.25 ties_fail,1,8,7,37,39,10,48,2,7
+chemical_combo_100,0.50,strict_reversal,0.25 ties_fail,1,8,7,37,39,10,48,2,7
+chemical_combo_100,0.50,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+chemical_combo_5000,0.25,ties_fail,0.25 ties_fail,0,0,0,0,0,0,0,0,0
+chemical_combo_5000,0.25,strict_reversal,0.25 ties_fail,0,0,0,0,0,0,0,0,0
+chemical_combo_5000,0.25,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+chemical_combo_5000,0.26,ties_fail,0.25 ties_fail,2,0,0,1,1,0,1,-2,-1
+chemical_combo_5000,0.26,strict_reversal,0.25 ties_fail,2,0,0,1,1,0,1,-2,-1
+chemical_combo_5000,0.26,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+chemical_combo_5000,0.30,ties_fail,0.25 ties_fail,2,0,0,1,2,1,2,-2,-1
+chemical_combo_5000,0.30,strict_reversal,0.25 ties_fail,2,0,0,1,2,1,2,-2,-1
+chemical_combo_5000,0.30,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+chemical_combo_5000,0.50,ties_fail,0.25 ties_fail,3,3,1,4,14,2,5,-2,0
+chemical_combo_5000,0.50,strict_reversal,0.25 ties_fail,3,3,1,4,14,2,5,-2,0
+chemical_combo_5000,0.50,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+chemical_single_100,0.25,ties_fail,0.25 ties_fail,0,0,0,0,0,0,0,0,0
+chemical_single_100,0.25,strict_reversal,0.25 ties_fail,0,0,0,0,0,0,0,0,0
+chemical_single_100,0.25,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+chemical_single_100,0.26,ties_fail,0.25 ties_fail,0,0,11,50,18,30,129,0,1
+chemical_single_100,0.26,strict_reversal,0.25 ties_fail,0,0,11,50,18,30,129,0,1
+chemical_single_100,0.26,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+chemical_single_100,0.30,ties_fail,0.25 ties_fail,0,4,71,166,80,165,488,4,4
+chemical_single_100,0.30,strict_reversal,0.25 ties_fail,0,4,71,166,80,165,488,4,4
+chemical_single_100,0.30,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+chemical_single_100,0.50,ties_fail,0.25 ties_fail,4,23,156,511,271,333,1182,16,22
+chemical_single_100,0.50,strict_reversal,0.25 ties_fail,4,23,156,511,271,333,1182,16,22
+chemical_single_100,0.50,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+chemical_single_5000,0.25,ties_fail,0.25 ties_fail,0,0,0,0,0,0,0,0,0
+chemical_single_5000,0.25,strict_reversal,0.25 ties_fail,0,0,0,0,0,0,0,0,0
+chemical_single_5000,0.25,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+chemical_single_5000,0.26,ties_fail,0.25 ties_fail,0,2,8,44,16,18,98,1,2
+chemical_single_5000,0.26,strict_reversal,0.25 ties_fail,0,2,8,44,16,18,98,1,2
+chemical_single_5000,0.26,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+chemical_single_5000,0.30,ties_fail,0.25 ties_fail,0,7,20,128,66,59,343,4,6
+chemical_single_5000,0.30,strict_reversal,0.25 ties_fail,0,7,20,128,66,59,343,4,6
+chemical_single_5000,0.30,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+chemical_single_5000,0.50,ties_fail,0.25 ties_fail,3,18,48,271,210,142,762,6,14
+chemical_single_5000,0.50,strict_reversal,0.25 ties_fail,3,18,48,271,210,142,762,6,14
+chemical_single_5000,0.50,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+genetic_combo_100,0.25,ties_fail,0.25 ties_fail,0,0,0,0,0,0,0,0,0
+genetic_combo_100,0.25,strict_reversal,0.25 ties_fail,0,0,0,0,0,0,0,0,0
+genetic_combo_100,0.25,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+genetic_combo_100,0.26,ties_fail,0.25 ties_fail,0,2,31,159,104,186,1134,4,3
+genetic_combo_100,0.26,strict_reversal,0.25 ties_fail,0,2,31,159,104,186,1134,4,3
+genetic_combo_100,0.26,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+genetic_combo_100,0.30,ties_fail,0.25 ties_fail,0,12,114,661,427,730,4258,11,10
+genetic_combo_100,0.30,strict_reversal,0.25 ties_fail,0,12,114,661,427,730,4258,11,10
+genetic_combo_100,0.30,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+genetic_combo_100,0.50,ties_fail,0.25 ties_fail,7,69,351,1548,958,1355,7760,38,54
+genetic_combo_100,0.50,strict_reversal,0.25 ties_fail,7,69,351,1548,958,1355,7760,38,54
+genetic_combo_100,0.50,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+genetic_combo_5000,0.25,ties_fail,0.25 ties_fail,0,0,0,0,0,0,0,0,0
+genetic_combo_5000,0.25,strict_reversal,0.25 ties_fail,0,0,0,0,0,0,0,0,0
+genetic_combo_5000,0.25,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+genetic_combo_5000,0.26,ties_fail,0.25 ties_fail,0,1,52,127,67,237,750,1,1
+genetic_combo_5000,0.26,strict_reversal,0.25 ties_fail,0,1,52,127,67,237,750,1,1
+genetic_combo_5000,0.26,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+genetic_combo_5000,0.30,ties_fail,0.25 ties_fail,1,9,229,535,327,903,2859,8,9
+genetic_combo_5000,0.30,strict_reversal,0.25 ties_fail,1,9,229,535,327,903,2859,8,9
+genetic_combo_5000,0.30,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+genetic_combo_5000,0.50,ties_fail,0.25 ties_fail,5,47,468,1228,816,1752,5802,33,38
+genetic_combo_5000,0.50,strict_reversal,0.25 ties_fail,5,47,468,1228,816,1752,5802,33,38
+genetic_combo_5000,0.50,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+genetic_single_100,0.25,ties_fail,0.25 ties_fail,0,0,0,0,0,0,0,0,0
+genetic_single_100,0.25,strict_reversal,0.25 ties_fail,0,0,0,0,0,0,0,0,0
+genetic_single_100,0.25,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+genetic_single_100,0.26,ties_fail,0.25 ties_fail,1,3,31,145,77,142,661,-1,2
+genetic_single_100,0.26,strict_reversal,0.25 ties_fail,1,3,31,145,77,142,661,-1,2
+genetic_single_100,0.26,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+genetic_single_100,0.30,ties_fail,0.25 ties_fail,2,23,110,616,322,528,2158,7,19
+genetic_single_100,0.30,strict_reversal,0.25 ties_fail,2,23,110,616,322,528,2158,7,19
+genetic_single_100,0.30,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+genetic_single_100,0.50,ties_fail,0.25 ties_fail,7,51,272,864,582,1084,3312,22,38
+genetic_single_100,0.50,strict_reversal,0.25 ties_fail,7,51,272,864,582,1084,3312,22,38
+genetic_single_100,0.50,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+genetic_single_5000,0.25,ties_fail,0.25 ties_fail,0,0,0,0,0,0,0,0,0
+genetic_single_5000,0.25,strict_reversal,0.25 ties_fail,0,0,0,0,0,0,0,0,0
+genetic_single_5000,0.25,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+genetic_single_5000,0.26,ties_fail,0.25 ties_fail,0,0,16,27,54,106,370,1,0
+genetic_single_5000,0.26,strict_reversal,0.25 ties_fail,0,0,16,27,54,106,370,1,0
+genetic_single_5000,0.26,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+genetic_single_5000,0.30,ties_fail,0.25 ties_fail,2,3,65,132,219,389,1212,3,-1
+genetic_single_5000,0.30,strict_reversal,0.25 ties_fail,2,3,65,132,219,389,1212,3,-1
+genetic_single_5000,0.30,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0
+genetic_single_5000,0.50,ties_fail,0.25 ties_fail,9,30,208,451,514,1229,2719,12,17
+genetic_single_5000,0.50,strict_reversal,0.25 ties_fail,9,30,208,451,514,1229,2719,12,17
+genetic_single_5000,0.50,strict_reversal,same tau ties_fail,0,0,0,0,0,0,0,0,0

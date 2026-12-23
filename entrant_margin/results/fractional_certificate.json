@@ -1,0 +1,206 @@
+[
+  {
+    "tag": "cellular_ood_100",
+    "margin": "1/2",
+    "directions": [
+      [
+        "CellOT",
+        "scPreGAN"
+      ],
+      [
+        "SCREEN",
+        "baseControl"
+      ]
+    ],
+    "fractional_witness": {
+      "withdrawn": "scDisInFact",
+      "weight": [
+        2059133,
+        2059722,
+        0,
+        1020545,
+        0,
+        0
+      ]
+    },
+    "continuously_infeasible_releases": [
+      {
+        "withdrawn": null,
+        "proof": "integer_separation"
+      },
+      {
+        "withdrawn": "baseMLP",
+        "proof": "integer_separation"
+      },
+      {
+        "withdrawn": "baseReg",
+        "proof": "integer_separation"
+      },
+      {
+        "withdrawn": "biolord",
+        "proof": "integer_separation"
+      },
+      {
+        "withdrawn": "inVAE",
+        "proof": "integer_separation"
+      },
+      {
+        "withdrawn": "scGen",
+        "proof": "integer_separation"
+      },
+      {
+        "withdrawn": "scPRAM",
+        "proof": "integer_separation"
+      },
+      {
+        "withdrawn": "scVIDR",
+        "proof": "integer_separation"
+      },
+      {
+        "withdrawn": "trVAE",
+        "proof": "integer_separation"
+      },
+      {
+        "withdrawn": "trainMean",
+        "proof": "integer_separation"
+      }
+    ],
+    "integer_grid_certificates": [
+      {
+        "withdrawn": "scDisInFact",
+        "forms": [
+          [
+            737,
+            327,
+            1227,
+            -2147,
+            1915,
+            1265
+          ],
+          [
+            1457,
+            -2123,
+            -515,
+            1345,
+            1361,
+            -1581
+          ],
+          [
+            -402,
+            -168,
+            -664,
+            1168,
+            -1024,
+            -656
+          ],
+          [
+            -679,
+            1131,
+            277,
+            -755,
+            -709,
+            805
+          ],
+          [
+            -1103,
+            916,
+            -410,
+            377,
+            -1744,
+            125
+          ]
+        ],
+        "left_first": [
+          402,
+          168,
+          664,
+          -1168,
+          1024,
+          656
+        ],
+        "left_second": [
+          701,
+          -1084,
+          -254,
+          791,
+          720,
+          -781
+        ],
+        "caps": [
+          22,
+          47,
+          23,
+          36,
+          11,
+          24
+        ],
+        "reference": [
+          "2/5",
+          "2/5",
+          "0",
+          "1/5",
+          "0",
+          "0"
+        ],
+        "lower": "5451981/1585085",
+        "upper": "818965201/227362430",
+        "scale": 5,
+        "allowed_reference_numerators": [
+          18
+        ],
+        "checked_partial_integer_vectors": 55,
+        "minimum_first_post_entry_gap_sum": "434111/22736243",
+        "vertices": [
+          [
+            "55728881/139288750",
+            "111641241/278577500",
+            "0",
+            "27682469/139288750",
+            "113559/278577500",
+            "0"
+          ],
+          [
+            "3764719/9407256",
+            "22599781/56443536",
+            "37853/56443536",
+            "934799/4703628",
+            "0",
+            "0"
+          ],
+          [
+            "36403841/90944972",
+            "9095783/22736243",
+            "0",
+            "18082293/90944972",
+            "0",
+            "37853/45472486"
+          ],
+          [
+            "2059133/5139400",
+            "147123/367100",
+            "0",
+            "204109/1027880",
+            "0",
+            "0"
+          ],
+          [
+            "2089931/5215996",
+            "522573/1303999",
+            "0",
+            "1035773/5215996",
+            "0",
+            "0"
+          ],
+          [
+            "2032391/5072272",
+            "254103/634034",
+            "0",
+            "1007057/5072272",
+            "0",
+            "0"
+          ]
+        ]
+      }
+    ]
+  }
+]

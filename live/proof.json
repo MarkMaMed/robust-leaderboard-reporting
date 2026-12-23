@@ -1,0 +1,588 @@
+{
+  "summary": {
+    "configurations": 24,
+    "releases": 1968,
+    "conflict_edges": 3931,
+    "policy_view_rows": 240,
+    "upper_bounds": 216,
+    "proof_nodes": 35195
+  },
+  "records": [
+    {
+      "tag": "cellular_iid_100",
+      "space": "near",
+      "releases": 106,
+      "edges": 2,
+      "policies": 10,
+      "proof_nodes": {
+        "robust_exact": {
+          "worst_valid": 5,
+          "qualified": 2,
+          "listed": 2
+        },
+        "qualification_exact": {
+          "qualified": 2,
+          "worst_valid": 5,
+          "listed": 2
+        },
+        "size_matched_exact": {
+          "listed": 2,
+          "worst_valid": 5,
+          "qualified": 2
+        }
+      }
+    },
+    {
+      "tag": "cellular_iid_100",
+      "space": "simplex",
+      "releases": 106,
+      "edges": 421,
+      "policies": 10,
+      "proof_nodes": {
+        "robust_exact": {
+          "worst_valid": 87,
+          "qualified": 60,
+          "listed": 323
+        },
+        "qualification_exact": {
+          "qualified": 60,
+          "worst_valid": 87,
+          "listed": 323
+        },
+        "size_matched_exact": {
+          "listed": 2500,
+          "worst_valid": 3176,
+          "qualified": 4706
+        }
+      }
+    },
+    {
+      "tag": "cellular_iid_5000",
+      "space": "near",
+      "releases": 106,
+      "edges": 24,
+      "policies": 10,
+      "proof_nodes": {
+        "robust_exact": {
+          "worst_valid": 2,
+          "qualified": 2,
+          "listed": 10
+        },
+        "qualification_exact": {
+          "qualified": 2,
+          "worst_valid": 2,
+          "listed": 10
+        },
+        "size_matched_exact": {
+          "listed": 10,
+          "worst_valid": 2,
+          "qualified": 2
+        }
+      }
+    },
+    {
+      "tag": "cellular_iid_5000",
+      "space": "simplex",
+      "releases": 106,
+      "edges": 649,
+      "policies": 10,
+      "proof_nodes": {
+        "robust_exact": {
+          "worst_valid": 39,
+          "qualified": 49,
+          "listed": 666
+        },
+        "qualification_exact": {
+          "qualified": 49,
+          "worst_valid": 39,
+          "listed": 666
+        },
+        "size_matched_exact": {
+          "listed": 218,
+          "worst_valid": 2406,
+          "qualified": 2421
+        }
+      }
+    },
+    {
+      "tag": "cellular_ood_100",
+      "space": "near",
+      "releases": 106,
+      "edges": 1,
+      "policies": 10,
+      "proof_nodes": {
+        "robust_exact": {
+          "worst_valid": 1,
+          "qualified": 1,
+          "listed": 2
+        },
+        "qualification_exact": {
+          "qualified": 1,
+          "worst_valid": 1,
+          "listed": 2
+        },
+        "size_matched_exact": {
+          "listed": 2,
+          "worst_valid": 1,
+          "qualified": 1
+        }
+      }
+    },
+    {
+      "tag": "cellular_ood_100",
+      "space": "simplex",
+      "releases": 106,
+      "edges": 494,
+      "policies": 10,
+      "proof_nodes": {
+        "robust_exact": {
+          "worst_valid": 3016,
+          "qualified": 67,
+          "listed": 449
+        },
+        "qualification_exact": {
+          "qualified": 67,
+          "worst_valid": 3016,
+          "listed": 449
+        },
+        "size_matched_exact": {
+          "listed": 6,
+          "worst_valid": 110,
+          "qualified": 449
+        }
+      }
+    },
+    {
+      "tag": "cellular_ood_5000",
+      "space": "near",
+      "releases": 106,
+      "edges": 37,
+      "policies": 10,
+      "proof_nodes": {
+        "robust_exact": {
+          "worst_valid": 2,
+          "qualified": 2,
+          "listed": 23
+        },
+        "qualification_exact": {
+          "qualified": 2,
+          "worst_valid": 2,
+          "listed": 23
+        },
+        "size_matched_exact": {
+          "listed": 2,
+          "worst_valid": 2,
+          "qualified": 23
+        }
+      }
+    },
+    {
+      "tag": "cellular_ood_5000",
+      "space": "simplex",
+      "releases": 106,
+      "edges": 463,
+      "policies": 10,
+      "proof_nodes": {
+        "robust_exact": {
+          "worst_valid": 29,
+          "qualified": 51,
+          "listed": 152
+        },
+        "qualification_exact": {
+          "qualified": 51,
+          "worst_valid": 29,
+          "listed": 152
+        },
+        "size_matched_exact": {
+          "listed": 212,
+          "worst_valid": 1762,
+          "qualified": 1232
+        }
+      }
+    },
+    {
+      "tag": "chemical_combo_100",
+      "space": "near",
+      "releases": 22,
+      "edges": 0,
+      "policies": 10,
+      "proof_nodes": {
+        "robust_exact": {
+          "worst_valid": 1,
+          "qualified": 1,
+          "listed": 1
+        },
+        "qualification_exact": {
+          "qualified": 1,
+          "worst_valid": 1,
+          "listed": 1
+        },
+        "size_matched_exact": {
+          "listed": 1,
+          "worst_valid": 1,
+          "qualified": 1
+        }
+      }
+    },
+    {
+      "tag": "chemical_combo_100",
+      "space": "simplex",
+      "releases": 22,
+      "edges": 9,
+      "policies": 10,
+      "proof_nodes": {
+        "robust_exact": {
+          "worst_valid": 2,
+          "qualified": 2,
+          "listed": 2
+        },
+        "qualification_exact": {
+          "qualified": 2,
+          "worst_valid": 2,
+          "listed": 2
+        },
+        "size_matched_exact": {
+          "listed": 2,
+          "worst_valid": 2,
+          "qualified": 2
+        }
+      }
+    },
+    {
+      "tag": "chemical_combo_5000",
+      "space": "near",
+      "releases": 22,
+      "edges": 0,
+      "policies": 10,
+      "proof_nodes": {
+        "robust_exact": {
+          "worst_valid": 1,
+          "qualified": 1,
+          "listed": 1
+        },
+        "qualification_exact": {
+          "qualified": 1,
+          "worst_valid": 1,
+          "listed": 1
+        },
+        "size_matched_exact": {
+          "listed": 1,
+          "worst_valid": 1,
+          "qualified": 1
+        }
+      }
+    },
+    {
+      "tag": "chemical_combo_5000",
+      "space": "simplex",
+      "releases": 22,
+      "edges": 1,
+      "policies": 10,
+      "proof_nodes": {
+        "robust_exact": {
+          "worst_valid": 2,
+          "qualified": 2,
+          "listed": 2
+        },
+        "qualification_exact": {
+          "qualified": 2,
+          "worst_valid": 2,
+          "listed": 2
+        },
+        "size_matched_exact": {
+          "listed": 2,
+          "worst_valid": 2,
+          "qualified": 2
+        }
+      }
+    },
+    {
+      "tag": "chemical_single_100",
+      "space": "near",
+      "releases": 46,
+      "edges": 5,
+      "policies": 10,
+      "proof_nodes": {
+        "robust_exact": {
+          "worst_valid": 2,
+          "qualified": 2,
+          "listed": 2
+        },
+        "qualification_exact": {
+          "qualified": 2,
+          "worst_valid": 2,
+          "listed": 2
+        },
+        "size_matched_exact": {
+          "listed": 2,
+          "worst_valid": 2,
+          "qualified": 2
+        }
+      }
+    },
+    {
+      "tag": "chemical_single_100",
+      "space": "simplex",
+      "releases": 46,
+      "edges": 167,
+      "policies": 10,
+      "proof_nodes": {
+        "robust_exact": {
+          "worst_valid": 2,
+          "qualified": 6,
+          "listed": 37
+        },
+        "qualification_exact": {
+          "qualified": 7,
+          "worst_valid": 2,
+          "listed": 37
+        },
+        "size_matched_exact": {
+          "listed": 52,
+          "worst_valid": 90,
+          "qualified": 80
+        }
+      }
+    },
+    {
+      "tag": "chemical_single_5000",
+      "space": "near",
+      "releases": 46,
+      "edges": 14,
+      "policies": 10,
+      "proof_nodes": {
+        "robust_exact": {
+          "worst_valid": 2,
+          "qualified": 2,
+          "listed": 2
+        },
+        "qualification_exact": {
+          "qualified": 2,
+          "worst_valid": 2,
+          "listed": 2
+        },
+        "size_matched_exact": {
+          "listed": 2,
+          "worst_valid": 2,
+          "qualified": 2
+        }
+      }
+    },
+    {
+      "tag": "chemical_single_5000",
+      "space": "simplex",
+      "releases": 46,
+      "edges": 60,
+      "policies": 10,
+      "proof_nodes": {
+        "robust_exact": {
+          "worst_valid": 2,
+          "qualified": 2,
+          "listed": 2
+        },
+        "qualification_exact": {
+          "qualified": 2,
+          "worst_valid": 2,
+          "listed": 2
+        },
+        "size_matched_exact": {
+          "listed": 2,
+          "worst_valid": 2,
+          "qualified": 2
+        }
+      }
+    },
+    {
+      "tag": "genetic_combo_100",
+      "space": "near",
+      "releases": 106,
+      "edges": 15,
+      "policies": 10,
+      "proof_nodes": {
+        "robust_exact": {
+          "worst_valid": 2,
+          "qualified": 2,
+          "listed": 2
+        },
+        "qualification_exact": {
+          "qualified": 2,
+          "worst_valid": 2,
+          "listed": 2
+        },
+        "size_matched_exact": {
+          "listed": 2,
+          "worst_valid": 2,
+          "qualified": 2
+        }
+      }
+    },
+    {
+      "tag": "genetic_combo_100",
+      "space": "simplex",
+      "releases": 106,
+      "edges": 374,
+      "policies": 10,
+      "proof_nodes": {
+        "robust_exact": {
+          "worst_valid": 5,
+          "qualified": 19,
+          "listed": 1195
+        },
+        "qualification_exact": {
+          "qualified": 15,
+          "worst_valid": 5,
+          "listed": 1195
+        },
+        "size_matched_exact": {
+          "listed": 187,
+          "worst_valid": 1223,
+          "qualified": 13
+        }
+      }
+    },
+    {
+      "tag": "genetic_combo_5000",
+      "space": "near",
+      "releases": 106,
+      "edges": 54,
+      "policies": 10,
+      "proof_nodes": {
+        "robust_exact": {
+          "worst_valid": 2,
+          "qualified": 2,
+          "listed": 213
+        },
+        "qualification_exact": {
+          "qualified": 2,
+          "worst_valid": 2,
+          "listed": 213
+        },
+        "size_matched_exact": {
+          "listed": 8,
+          "worst_valid": 2,
+          "qualified": 2
+        }
+      }
+    },
+    {
+      "tag": "genetic_combo_5000",
+      "space": "simplex",
+      "releases": 106,
+      "edges": 507,
+      "policies": 10,
+      "proof_nodes": {
+        "robust_exact": {
+          "worst_valid": 2,
+          "qualified": 2,
+          "listed": 90
+        },
+        "qualification_exact": {
+          "qualified": 2,
+          "worst_valid": 2,
+          "listed": 90
+        },
+        "size_matched_exact": {
+          "listed": 68,
+          "worst_valid": 156,
+          "qualified": 161
+        }
+      }
+    },
+    {
+      "tag": "genetic_single_100",
+      "space": "near",
+      "releases": 106,
+      "edges": 26,
+      "policies": 10,
+      "proof_nodes": {
+        "robust_exact": {
+          "worst_valid": 2,
+          "qualified": 2,
+          "listed": 2
+        },
+        "qualification_exact": {
+          "qualified": 2,
+          "worst_valid": 2,
+          "listed": 2
+        },
+        "size_matched_exact": {
+          "listed": 2,
+          "worst_valid": 2,
+          "qualified": 2
+        }
+      }
+    },
+    {
+      "tag": "genetic_single_100",
+      "space": "simplex",
+      "releases": 106,
+      "edges": 290,
+      "policies": 10,
+      "proof_nodes": {
+        "robust_exact": {
+          "worst_valid": 2,
+          "qualified": 2,
+          "listed": 60
+        },
+        "qualification_exact": {
+          "qualified": 2,
+          "worst_valid": 2,
+          "listed": 60
+        },
+        "size_matched_exact": {
+          "listed": 2,
+          "worst_valid": 59,
+          "qualified": 59
+        }
+      }
+    },
+    {
+      "tag": "genetic_single_5000",
+      "space": "near",
+      "releases": 106,
+      "edges": 68,
+      "policies": 10,
+      "proof_nodes": {
+        "robust_exact": {
+          "worst_valid": 2,
+          "qualified": 2,
+          "listed": 2
+        },
+        "qualification_exact": {
+          "qualified": 2,
+          "worst_valid": 2,
+          "listed": 2
+        },
+        "size_matched_exact": {
+          "listed": 2,
+          "worst_valid": 2,
+          "qualified": 2
+        }
+      }
+    },
+    {
+      "tag": "genetic_single_5000",
+      "space": "simplex",
+      "releases": 106,
+      "edges": 250,
+      "policies": 10,
+      "proof_nodes": {
+        "robust_exact": {
+          "worst_valid": 2,
+          "qualified": 2,
+          "listed": 61
+        },
+        "qualification_exact": {
+          "qualified": 2,
+          "worst_valid": 2,
+          "listed": 61
+        },
+        "size_matched_exact": {
+          "listed": 2,
+          "worst_valid": 61,
+          "qualified": 67
+        }
+      }
+    }
+  ]
+}

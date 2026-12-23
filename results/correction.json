@@ -1,0 +1,512 @@
+[
+ {
+  "tag": "genetic_combo_100",
+  "space": "uniform",
+  "d": 1,
+  "drop": "CPA",
+  "individual": 0,
+  "joint": 0,
+  "nodes": 1,
+  "weights": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "broken": [],
+  "directions": []
+ },
+ {
+  "tag": "genetic_combo_100",
+  "space": "near",
+  "d": 1,
+  "drop": "CPA",
+  "individual": 0,
+  "joint": 0,
+  "nodes": 1,
+  "weights": [
+   3,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "broken": [],
+  "directions": []
+ },
+ {
+  "tag": "genetic_combo_100",
+  "space": "simplex",
+  "d": 1,
+  "drop": "CPA",
+  "individual": 0,
+  "joint": 0,
+  "nodes": 1,
+  "weights": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "broken": [],
+  "directions": []
+ },
+ {
+  "tag": "genetic_combo_5000",
+  "space": "uniform",
+  "d": 1,
+  "drop": "CPA",
+  "individual": 0,
+  "joint": 0,
+  "nodes": 1,
+  "weights": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "broken": [],
+  "directions": []
+ },
+ {
+  "tag": "genetic_combo_5000",
+  "space": "near",
+  "d": 1,
+  "drop": "CPA",
+  "individual": 0,
+  "joint": 0,
+  "nodes": 1,
+  "weights": [
+   7,
+   3,
+   3,
+   3
+  ],
+  "broken": [],
+  "directions": []
+ },
+ {
+  "tag": "genetic_combo_5000",
+  "space": "simplex",
+  "d": 1,
+  "drop": "CPA",
+  "individual": 2,
+  "joint": 1,
+  "nodes": 2,
+  "weights": [
+   0,
+   15261,
+   0,
+   8479
+  ],
+  "broken": [
+   [
+    "AttentionPert",
+    "scGPT"
+   ]
+  ],
+  "directions": [
+   [
+    "AttentionPert",
+    "scGPT"
+   ],
+   [
+    "baseMLP",
+    "scouter"
+   ]
+  ]
+ },
+ {
+  "tag": "genetic_single_100",
+  "space": "uniform",
+  "d": 1,
+  "drop": "CPA",
+  "individual": 0,
+  "joint": 0,
+  "nodes": 1,
+  "weights": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "broken": [],
+  "directions": []
+ },
+ {
+  "tag": "genetic_single_100",
+  "space": "near",
+  "d": 1,
+  "drop": "CPA",
+  "individual": 1,
+  "joint": 1,
+  "nodes": 2,
+  "weights": [
+   5117,
+   8230,
+   5117,
+   5117,
+   5117,
+   12238
+  ],
+  "broken": [
+   [
+    "baseReg",
+    "scouter"
+   ]
+  ],
+  "directions": [
+   [
+    "baseReg",
+    "scouter"
+   ]
+  ]
+ },
+ {
+  "tag": "genetic_single_100",
+  "space": "simplex",
+  "d": 1,
+  "drop": "CPA",
+  "individual": 21,
+  "joint": 7,
+  "nodes": 54,
+  "weights": [
+   179878682521,
+   0,
+   0,
+   74155497923,
+   63088067635,
+   744978760509
+  ],
+  "broken": [
+   [
+    "GEARS",
+    "scGPT"
+   ],
+   [
+    "GEARS",
+    "scouter"
+   ],
+   [
+    "GeneCompass",
+    "scouter"
+   ],
+   [
+    "baseReg",
+    "scGPT"
+   ],
+   [
+    "baseReg",
+    "scouter"
+   ],
+   [
+    "scELMo",
+    "scGPT"
+   ],
+   [
+    "scELMo",
+    "scouter"
+   ]
+  ],
+  "directions": [
+   [
+    "GenePert",
+    "scouter"
+   ],
+   [
+    "biolord",
+    "scGPT"
+   ],
+   [
+    "linearModel",
+    "scGPT"
+   ],
+   [
+    "trainMean",
+    "scGPT"
+   ],
+   [
+    "AttentionPert",
+    "scGPT"
+   ],
+   [
+    "biolord",
+    "scouter"
+   ],
+   [
+    "linearModel",
+    "scouter"
+   ],
+   [
+    "trainMean",
+    "scouter"
+   ],
+   [
+    "AttentionPert",
+    "scouter"
+   ],
+   [
+    "GEARS",
+    "scGPT"
+   ],
+   [
+    "GEARS",
+    "scouter"
+   ],
+   [
+    "GeneCompass",
+    "scGPT"
+   ],
+   [
+    "GeneCompass",
+    "scouter"
+   ],
+   [
+    "scELMo",
+    "scGPT"
+   ],
+   [
+    "scELMo",
+    "scouter"
+   ],
+   [
+    "baseReg",
+    "scGPT"
+   ],
+   [
+    "baseReg",
+    "scouter"
+   ],
+   [
+    "baseControl",
+    "scGPT"
+   ],
+   [
+    "baseControl",
+    "scouter"
+   ],
+   [
+    "baseMLP",
+    "scGPT"
+   ],
+   [
+    "baseMLP",
+    "scouter"
+   ]
+  ]
+ },
+ {
+  "tag": "genetic_single_5000",
+  "space": "uniform",
+  "d": 1,
+  "drop": "CPA",
+  "individual": 0,
+  "joint": 0,
+  "nodes": 1,
+  "weights": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "broken": [],
+  "directions": []
+ },
+ {
+  "tag": "genetic_single_5000",
+  "space": "near",
+  "d": 1,
+  "drop": "CPA",
+  "individual": 11,
+  "joint": 3,
+  "nodes": 15,
+  "weights": [
+   67091,
+   65399,
+   39747,
+   39747
+  ],
+  "broken": [
+   [
+    "AttentionPert",
+    "scGPT"
+   ],
+   [
+    "GeneCompass",
+    "scGPT"
+   ],
+   [
+    "baseControl",
+    "scouter"
+   ]
+  ],
+  "directions": [
+   [
+    "AttentionPert",
+    "scGPT"
+   ],
+   [
+    "GEARS",
+    "scGPT"
+   ],
+   [
+    "GeneCompass",
+    "scGPT"
+   ],
+   [
+    "baseReg",
+    "scouter"
+   ],
+   [
+    "scELMo",
+    "scGPT"
+   ],
+   [
+    "scELMo",
+    "scouter"
+   ],
+   [
+    "AttentionPert",
+    "scouter"
+   ],
+   [
+    "GEARS",
+    "scouter"
+   ],
+   [
+    "GeneCompass",
+    "scouter"
+   ],
+   [
+    "baseControl",
+    "scGPT"
+   ],
+   [
+    "baseControl",
+    "scouter"
+   ]
+  ]
+ },
+ {
+  "tag": "genetic_single_5000",
+  "space": "simplex",
+  "d": 1,
+  "drop": "CPA",
+  "individual": 14,
+  "joint": 10,
+  "nodes": 29,
+  "weights": [
+   0,
+   3561,
+   0,
+   63095
+  ],
+  "broken": [
+   [
+    "AttentionPert",
+    "scGPT"
+   ],
+   [
+    "AttentionPert",
+    "scouter"
+   ],
+   [
+    "GEARS",
+    "scGPT"
+   ],
+   [
+    "GEARS",
+    "scouter"
+   ],
+   [
+    "GeneCompass",
+    "scGPT"
+   ],
+   [
+    "GeneCompass",
+    "scouter"
+   ],
+   [
+    "baseMLP",
+    "scGPT"
+   ],
+   [
+    "baseMLP",
+    "scouter"
+   ],
+   [
+    "scELMo",
+    "scGPT"
+   ],
+   [
+    "scELMo",
+    "scouter"
+   ]
+  ],
+  "directions": [
+   [
+    "AttentionPert",
+    "scouter"
+   ],
+   [
+    "AttentionPert",
+    "scGPT"
+   ],
+   [
+    "GEARS",
+    "scGPT"
+   ],
+   [
+    "GEARS",
+    "scouter"
+   ],
+   [
+    "GeneCompass",
+    "scGPT"
+   ],
+   [
+    "GeneCompass",
+    "scouter"
+   ],
+   [
+    "baseControl",
+    "scouter"
+   ],
+   [
+    "baseMLP",
+    "scGPT"
+   ],
+   [
+    "baseMLP",
+    "scouter"
+   ],
+   [
+    "scELMo",
+    "scGPT"
+   ],
+   [
+    "scELMo",
+    "scouter"
+   ],
+   [
+    "baseControl",
+    "scGPT"
+   ],
+   [
+    "baseReg",
+    "scGPT"
+   ],
+   [
+    "baseReg",
+    "scouter"
+   ]
+  ]
+ }
+]

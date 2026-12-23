@@ -1,0 +1,3741 @@
+[
+  {
+    "before": [
+      "24383f9b5c3217cef64f1194fefb14e1a268815d",
+      "2026-11-30T21:06:57.000Z",
+      "v0.1.9.25: closed-source APIs as their own entrant choice, next to the systems"
+    ],
+    "after": [
+      "6b4319fa25d448f470bb1151980ca65a3adfa46f",
+      "2026-12-01T13:29:23.000Z",
+      "v0.1.9.26: TabPFN-4-Thinking (xhigh) and TabPFN-4-Plus (Prior Labs), verified, on TabArena; TabPFN-4-Plus on BeyondArena"
+    ],
+    "dataset_counts": {
+      "models": [
+        51,
+        51
+      ],
+      "open": [
+        51,
+        51
+      ]
+    },
+    "page_pack_sha256s": [
+      "285350d72681bfae879b267fb890eabcee71b4b20b7c3f0fc96a5021b322b69d",
+      "be0341a9de3a5dfcdab5d01f42d8186f60d44897f0512631ef23f3713a2804e8"
+    ],
+    "views": [
+      {
+        "view": "models",
+        "eligible_before": 103,
+        "eligible_after": 103,
+        "common": 103,
+        "pair_opportunities": 5253,
+        "added": [],
+        "removed": [],
+        "same_pages_blob": false,
+        "changed_csv_fields": {
+          "Verified": 1
+        },
+        "published_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "published_prior_eligible_pairs": {
+          "1/4": [
+            5227,
+            5227
+          ],
+          "1/10": [
+            5239,
+            5239
+          ],
+          "0": [
+            5253,
+            5253
+          ]
+        },
+        "published_elo_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "published_method_losses": {
+          "1/4": 0,
+          "1/10": 0,
+          "0": 0,
+          "ties": 103,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "rank_evidence": "rounding bounds; score/split controls unavailable",
+        "rounding_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "bound_prior_eligible_pairs": {
+          "1/4": [
+            5226,
+            5229
+          ],
+          "1/10": [
+            5239,
+            5239
+          ],
+          "0": [
+            5253,
+            5253
+          ]
+        },
+        "assured_examples": []
+      },
+      {
+        "view": "open",
+        "eligible_before": 109,
+        "eligible_after": 109,
+        "common": 109,
+        "pair_opportunities": 5886,
+        "added": [],
+        "removed": [],
+        "same_pages_blob": false,
+        "changed_csv_fields": {
+          "Verified": 1
+        },
+        "published_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "published_prior_eligible_pairs": {
+          "1/4": [
+            5853,
+            5853
+          ],
+          "1/10": [
+            5871,
+            5871
+          ],
+          "0": [
+            5882,
+            5882
+          ]
+        },
+        "published_elo_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "published_method_losses": {
+          "1/4": 0,
+          "1/10": 0,
+          "0": 0,
+          "ties": 109,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "rank_evidence": "rounding bounds; score/split controls unavailable",
+        "rounding_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            4,
+            4,
+            4
+          ]
+        },
+        "bound_prior_eligible_pairs": {
+          "1/4": [
+            5851,
+            5853
+          ],
+          "1/10": [
+            5869,
+            5872
+          ],
+          "0": [
+            5882,
+            5886
+          ]
+        },
+        "assured_examples": []
+      }
+    ]
+  },
+  {
+    "before": [
+      "6b4319fa25d448f470bb1151980ca65a3adfa46f",
+      "2026-12-01T13:29:23.000Z",
+      "v0.1.9.26: TabPFN-4-Thinking (xhigh) and TabPFN-4-Plus (Prior Labs), verified, on TabArena; TabPFN-4-Plus on BeyondArena"
+    ],
+    "after": [
+      "3fe962e9f62a49619fdec6fdbd3a4819eb3d814f",
+      "2026-12-01T14:34:36.000Z",
+      "v0.1.9.26: link the TabPFN-4 entries to autogluon/tabarena#767"
+    ],
+    "dataset_counts": {
+      "models": [
+        51,
+        51
+      ],
+      "open": [
+        51,
+        51
+      ]
+    },
+    "page_pack_sha256s": [
+      "be0341a9de3a5dfcdab5d01f42d8186f60d44897f0512631ef23f3713a2804e8",
+      "be0341a9de3a5dfcdab5d01f42d8186f60d44897f0512631ef23f3713a2804e8"
+    ],
+    "views": [
+      {
+        "view": "models",
+        "eligible_before": 103,
+        "eligible_after": 103,
+        "common": 103,
+        "pair_opportunities": 5253,
+        "added": [],
+        "removed": [],
+        "same_pages_blob": true,
+        "changed_csv_fields": {},
+        "published_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "published_prior_eligible_pairs": {
+          "1/4": [
+            5227,
+            5227
+          ],
+          "1/10": [
+            5239,
+            5239
+          ],
+          "0": [
+            5253,
+            5253
+          ]
+        },
+        "published_elo_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "published_method_losses": {
+          "1/4": 0,
+          "1/10": 0,
+          "0": 0,
+          "ties": 103,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "rank_evidence": "same pinned page pack",
+        "audited_incumbents": 103,
+        "exact_audited_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "audited_prior_eligible_pairs": {
+          "1/4": [
+            5226,
+            5229
+          ],
+          "1/10": [
+            5239,
+            5239
+          ],
+          "0": [
+            5253,
+            5253
+          ]
+        }
+      },
+      {
+        "view": "open",
+        "eligible_before": 109,
+        "eligible_after": 109,
+        "common": 109,
+        "pair_opportunities": 5886,
+        "added": [],
+        "removed": [],
+        "same_pages_blob": true,
+        "changed_csv_fields": {},
+        "published_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "published_prior_eligible_pairs": {
+          "1/4": [
+            5853,
+            5853
+          ],
+          "1/10": [
+            5871,
+            5871
+          ],
+          "0": [
+            5882,
+            5882
+          ]
+        },
+        "published_elo_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "published_method_losses": {
+          "1/4": 0,
+          "1/10": 0,
+          "0": 0,
+          "ties": 109,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "rank_evidence": "same pinned page pack",
+        "audited_incumbents": 109,
+        "exact_audited_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "audited_prior_eligible_pairs": {
+          "1/4": [
+            5851,
+            5853
+          ],
+          "1/10": [
+            5869,
+            5872
+          ],
+          "0": [
+            5882,
+            5886
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "before": [
+      "3fe962e9f62a49619fdec6fdbd3a4819eb3d814f",
+      "2026-12-01T14:34:36.000Z",
+      "v0.1.9.26: link the TabPFN-4 entries to autogluon/tabarena#767"
+    ],
+    "after": [
+      "cd744eb79a3de9fb44b947a651cd3c29c5ea6957",
+      "2026-12-02T13:47:03.000Z",
+      "v0.1.9.27: TabPFN-4-Thinking (max), verified, on BeyondArena"
+    ],
+    "dataset_counts": {
+      "models": [
+        51,
+        51
+      ],
+      "open": [
+        51,
+        51
+      ]
+    },
+    "page_pack_sha256s": [
+      "be0341a9de3a5dfcdab5d01f42d8186f60d44897f0512631ef23f3713a2804e8",
+      "be0341a9de3a5dfcdab5d01f42d8186f60d44897f0512631ef23f3713a2804e8"
+    ],
+    "views": [
+      {
+        "view": "models",
+        "eligible_before": 103,
+        "eligible_after": 103,
+        "common": 103,
+        "pair_opportunities": 5253,
+        "added": [],
+        "removed": [],
+        "same_pages_blob": true,
+        "changed_csv_fields": {},
+        "published_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "published_prior_eligible_pairs": {
+          "1/4": [
+            5227,
+            5227
+          ],
+          "1/10": [
+            5239,
+            5239
+          ],
+          "0": [
+            5253,
+            5253
+          ]
+        },
+        "published_elo_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "published_method_losses": {
+          "1/4": 0,
+          "1/10": 0,
+          "0": 0,
+          "ties": 103,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "rank_evidence": "same pinned page pack",
+        "audited_incumbents": 103,
+        "exact_audited_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "audited_prior_eligible_pairs": {
+          "1/4": [
+            5226,
+            5229
+          ],
+          "1/10": [
+            5239,
+            5239
+          ],
+          "0": [
+            5253,
+            5253
+          ]
+        }
+      },
+      {
+        "view": "open",
+        "eligible_before": 109,
+        "eligible_after": 109,
+        "common": 109,
+        "pair_opportunities": 5886,
+        "added": [],
+        "removed": [],
+        "same_pages_blob": true,
+        "changed_csv_fields": {},
+        "published_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "published_prior_eligible_pairs": {
+          "1/4": [
+            5853,
+            5853
+          ],
+          "1/10": [
+            5871,
+            5871
+          ],
+          "0": [
+            5882,
+            5882
+          ]
+        },
+        "published_elo_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "published_method_losses": {
+          "1/4": 0,
+          "1/10": 0,
+          "0": 0,
+          "ties": 109,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "rank_evidence": "same pinned page pack",
+        "audited_incumbents": 109,
+        "exact_audited_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "audited_prior_eligible_pairs": {
+          "1/4": [
+            5851,
+            5853
+          ],
+          "1/10": [
+            5869,
+            5872
+          ],
+          "0": [
+            5882,
+            5886
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "before": [
+      "cd744eb79a3de9fb44b947a651cd3c29c5ea6957",
+      "2026-12-02T13:47:03.000Z",
+      "v0.1.9.27: TabPFN-4-Thinking (max), verified, on BeyondArena"
+    ],
+    "after": [
+      "cb8287009893551ed5f6656b43910216625990e6",
+      "2026-12-02T17:56:20.000Z",
+      "v0.1.9.28: leaderboard redesign; API methods marked by the outline alone"
+    ],
+    "dataset_counts": {
+      "models": [
+        51,
+        51
+      ],
+      "open": [
+        51,
+        51
+      ]
+    },
+    "page_pack_sha256s": [
+      "be0341a9de3a5dfcdab5d01f42d8186f60d44897f0512631ef23f3713a2804e8",
+      "c80c356c6566306c9d5173408502a5457911d7815b52ef87c687e8743743f415"
+    ],
+    "views": [
+      {
+        "view": "models",
+        "eligible_before": 103,
+        "eligible_after": 103,
+        "common": 103,
+        "pair_opportunities": 5253,
+        "added": [],
+        "removed": [],
+        "same_pages_blob": false,
+        "changed_csv_fields": {},
+        "published_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "published_prior_eligible_pairs": {
+          "1/4": [
+            5227,
+            5227
+          ],
+          "1/10": [
+            5239,
+            5239
+          ],
+          "0": [
+            5253,
+            5253
+          ]
+        },
+        "published_elo_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "published_method_losses": {
+          "1/4": 0,
+          "1/10": 0,
+          "0": 0,
+          "ties": 103,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "rank_evidence": "rounding bounds; score/split controls unavailable",
+        "rounding_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "bound_prior_eligible_pairs": {
+          "1/4": [
+            5226,
+            5229
+          ],
+          "1/10": [
+            5239,
+            5239
+          ],
+          "0": [
+            5253,
+            5253
+          ]
+        },
+        "assured_examples": []
+      },
+      {
+        "view": "open",
+        "eligible_before": 109,
+        "eligible_after": 109,
+        "common": 109,
+        "pair_opportunities": 5886,
+        "added": [],
+        "removed": [],
+        "same_pages_blob": false,
+        "changed_csv_fields": {},
+        "published_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "published_prior_eligible_pairs": {
+          "1/4": [
+            5853,
+            5853
+          ],
+          "1/10": [
+            5871,
+            5871
+          ],
+          "0": [
+            5882,
+            5882
+          ]
+        },
+        "published_elo_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "published_method_losses": {
+          "1/4": 0,
+          "1/10": 0,
+          "0": 0,
+          "ties": 109,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "rank_evidence": "rounding bounds; score/split controls unavailable",
+        "rounding_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            4,
+            4,
+            4
+          ]
+        },
+        "bound_prior_eligible_pairs": {
+          "1/4": [
+            5851,
+            5853
+          ],
+          "1/10": [
+            5869,
+            5872
+          ],
+          "0": [
+            5882,
+            5886
+          ]
+        },
+        "assured_examples": []
+      }
+    ]
+  },
+  {
+    "before": [
+      "cb8287009893551ed5f6656b43910216625990e6",
+      "2026-12-02T17:56:20.000Z",
+      "v0.1.9.28: leaderboard redesign; API methods marked by the outline alone"
+    ],
+    "after": [
+      "9590be099b52349a538541bb31eb9f50df01a7b0",
+      "2026-12-02T18:19:08.000Z",
+      "v0.1.9.29: Summary rows of equal height; verified after non-commercial"
+    ],
+    "dataset_counts": {
+      "models": [
+        51,
+        51
+      ],
+      "open": [
+        51,
+        51
+      ]
+    },
+    "page_pack_sha256s": [
+      "c80c356c6566306c9d5173408502a5457911d7815b52ef87c687e8743743f415",
+      "c80c356c6566306c9d5173408502a5457911d7815b52ef87c687e8743743f415"
+    ],
+    "views": [
+      {
+        "view": "models",
+        "eligible_before": 103,
+        "eligible_after": 103,
+        "common": 103,
+        "pair_opportunities": 5253,
+        "added": [],
+        "removed": [],
+        "same_pages_blob": true,
+        "changed_csv_fields": {},
+        "published_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "published_prior_eligible_pairs": {
+          "1/4": [
+            5227,
+            5227
+          ],
+          "1/10": [
+            5239,
+            5239
+          ],
+          "0": [
+            5253,
+            5253
+          ]
+        },
+        "published_elo_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "published_method_losses": {
+          "1/4": 0,
+          "1/10": 0,
+          "0": 0,
+          "ties": 103,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "rank_evidence": "same pinned page pack",
+        "audited_incumbents": 103,
+        "exact_audited_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "audited_prior_eligible_pairs": {
+          "1/4": [
+            5226,
+            5229
+          ],
+          "1/10": [
+            5239,
+            5239
+          ],
+          "0": [
+            5253,
+            5253
+          ]
+        }
+      },
+      {
+        "view": "open",
+        "eligible_before": 109,
+        "eligible_after": 109,
+        "common": 109,
+        "pair_opportunities": 5886,
+        "added": [],
+        "removed": [],
+        "same_pages_blob": true,
+        "changed_csv_fields": {},
+        "published_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "published_prior_eligible_pairs": {
+          "1/4": [
+            5853,
+            5853
+          ],
+          "1/10": [
+            5871,
+            5871
+          ],
+          "0": [
+            5882,
+            5882
+          ]
+        },
+        "published_elo_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "published_method_losses": {
+          "1/4": 0,
+          "1/10": 0,
+          "0": 0,
+          "ties": 109,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "rank_evidence": "same pinned page pack",
+        "audited_incumbents": 109,
+        "exact_audited_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "audited_prior_eligible_pairs": {
+          "1/4": [
+            5851,
+            5853
+          ],
+          "1/10": [
+            5869,
+            5872
+          ],
+          "0": [
+            5882,
+            5886
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "before": [
+      "9590be099b52349a538541bb31eb9f50df01a7b0",
+      "2026-12-02T18:19:08.000Z",
+      "v0.1.9.29: Summary rows of equal height; verified after non-commercial"
+    ],
+    "after": [
+      "1babafb164afb7fb208124ba313a63a4e189ccb2",
+      "2026-12-03T09:02:06.000Z",
+      "v0.1.9.30: Elo bars from the 1000 baseline; aligned imputed numbers; tighter marks"
+    ],
+    "dataset_counts": {
+      "models": [
+        51,
+        51
+      ],
+      "open": [
+        51,
+        51
+      ]
+    },
+    "page_pack_sha256s": [
+      "c80c356c6566306c9d5173408502a5457911d7815b52ef87c687e8743743f415",
+      "c80c356c6566306c9d5173408502a5457911d7815b52ef87c687e8743743f415"
+    ],
+    "views": [
+      {
+        "view": "models",
+        "eligible_before": 103,
+        "eligible_after": 103,
+        "common": 103,
+        "pair_opportunities": 5253,
+        "added": [],
+        "removed": [],
+        "same_pages_blob": true,
+        "changed_csv_fields": {},
+        "published_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "published_prior_eligible_pairs": {
+          "1/4": [
+            5227,
+            5227
+          ],
+          "1/10": [
+            5239,
+            5239
+          ],
+          "0": [
+            5253,
+            5253
+          ]
+        },
+        "published_elo_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "published_method_losses": {
+          "1/4": 0,
+          "1/10": 0,
+          "0": 0,
+          "ties": 103,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "rank_evidence": "same pinned page pack",
+        "audited_incumbents": 103,
+        "exact_audited_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "audited_prior_eligible_pairs": {
+          "1/4": [
+            5226,
+            5229
+          ],
+          "1/10": [
+            5239,
+            5239
+          ],
+          "0": [
+            5253,
+            5253
+          ]
+        }
+      },
+      {
+        "view": "open",
+        "eligible_before": 109,
+        "eligible_after": 109,
+        "common": 109,
+        "pair_opportunities": 5886,
+        "added": [],
+        "removed": [],
+        "same_pages_blob": true,
+        "changed_csv_fields": {},
+        "published_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "published_prior_eligible_pairs": {
+          "1/4": [
+            5853,
+            5853
+          ],
+          "1/10": [
+            5871,
+            5871
+          ],
+          "0": [
+            5882,
+            5882
+          ]
+        },
+        "published_elo_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "published_method_losses": {
+          "1/4": 0,
+          "1/10": 0,
+          "0": 0,
+          "ties": 109,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "rank_evidence": "same pinned page pack",
+        "audited_incumbents": 109,
+        "exact_audited_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "audited_prior_eligible_pairs": {
+          "1/4": [
+            5851,
+            5853
+          ],
+          "1/10": [
+            5869,
+            5872
+          ],
+          "0": [
+            5882,
+            5886
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "before": [
+      "1babafb164afb7fb208124ba313a63a4e189ccb2",
+      "2026-12-03T09:02:06.000Z",
+      "v0.1.9.30: Elo bars from the 1000 baseline; aligned imputed numbers; tighter marks"
+    ],
+    "after": [
+      "5a85148e789418167101c8df9c222f376c756f01",
+      "2026-12-08T13:11:27.000Z",
+      "v0.1.9.31: LightPFN-2, FirePFN, TabSil 1.5, LightGBM-Prep-FTE; iLTM on BeyondArena; FirePFN + LightPFN logos"
+    ],
+    "dataset_counts": {
+      "models": [
+        51,
+        51
+      ],
+      "open": [
+        51,
+        51
+      ]
+    },
+    "page_pack_sha256s": [
+      "c80c356c6566306c9d5173408502a5457911d7815b52ef87c687e8743743f415",
+      "df438399dd5c2881ffddfcbeae55f874851f2be3fa21e70dc0b6409438f6c23b"
+    ],
+    "views": [
+      {
+        "view": "models",
+        "eligible_before": 103,
+        "eligible_after": 105,
+        "common": 103,
+        "pair_opportunities": 5253,
+        "added": [
+          "LightPFN-2 (default)",
+          "TabSil 1.5 (default)"
+        ],
+        "removed": [],
+        "same_pages_blob": false,
+        "changed_csv_fields": {
+          "Elo [\u2b06\ufe0f]": 49,
+          "Elo 95% CI": 85,
+          "Score [\u2b06\ufe0f]": 89,
+          "Rank [\u2b07\ufe0f]": 103,
+          "Harmonic Rank [\u2b07\ufe0f]": 103,
+          "Improvability (%) [\u2b07\ufe0f]": 103
+        },
+        "published_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            4,
+            2,
+            2,
+            4,
+            2,
+            2
+          ]
+        },
+        "published_prior_eligible_pairs": {
+          "1/4": [
+            5227,
+            5227
+          ],
+          "1/10": [
+            5239,
+            5239
+          ],
+          "0": [
+            5253,
+            5253
+          ]
+        },
+        "published_elo_counts": {
+          "1/4": [
+            5,
+            1,
+            4,
+            5,
+            1,
+            4
+          ],
+          "1/10": [
+            5,
+            1,
+            4,
+            5,
+            1,
+            4
+          ],
+          "0": [
+            5,
+            1,
+            4,
+            5,
+            1,
+            4
+          ]
+        },
+        "published_method_losses": {
+          "1/4": 103,
+          "1/10": 103,
+          "0": 103,
+          "ties": 0,
+          "min": 0.31,
+          "max": 2.0
+        },
+        "rank_evidence": "rounding bounds; score/split controls unavailable",
+        "rounding_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            0
+          ]
+        },
+        "bound_prior_eligible_pairs": {
+          "1/4": [
+            5226,
+            5229
+          ],
+          "1/10": [
+            5239,
+            5239
+          ],
+          "0": [
+            5253,
+            5253
+          ]
+        },
+        "assured_examples": [
+          [
+            "Lattice (default)",
+            "TabFM (default)",
+            "2/25",
+            "-593/9180",
+            0.08,
+            -0.064597
+          ],
+          [
+            "iLTM (tuned + ensemble)",
+            "TabDPT (tuned)",
+            "1/100",
+            "-1283/9180",
+            0.01,
+            -0.13976
+          ]
+        ]
+      },
+      {
+        "view": "open",
+        "eligible_before": 109,
+        "eligible_after": 112,
+        "common": 109,
+        "pair_opportunities": 5886,
+        "added": [
+          "LightGBM-Prep-FTE200",
+          "LightPFN-2 (default)",
+          "TabSil 1.5 (default)"
+        ],
+        "removed": [],
+        "same_pages_blob": false,
+        "changed_csv_fields": {
+          "Elo [\u2b06\ufe0f]": 54,
+          "Elo 95% CI": 93,
+          "Score [\u2b06\ufe0f]": 96,
+          "Rank [\u2b07\ufe0f]": 109,
+          "Harmonic Rank [\u2b07\ufe0f]": 109,
+          "Improvability (%) [\u2b07\ufe0f]": 109
+        },
+        "published_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            2,
+            1,
+            1,
+            2,
+            1,
+            1
+          ],
+          "0": [
+            9,
+            8,
+            1,
+            9,
+            8,
+            1
+          ]
+        },
+        "published_prior_eligible_pairs": {
+          "1/4": [
+            5853,
+            5853
+          ],
+          "1/10": [
+            5871,
+            5871
+          ],
+          "0": [
+            5882,
+            5882
+          ]
+        },
+        "published_elo_counts": {
+          "1/4": [
+            8,
+            1,
+            7,
+            8,
+            1,
+            7
+          ],
+          "1/10": [
+            8,
+            1,
+            7,
+            8,
+            1,
+            7
+          ],
+          "0": [
+            8,
+            1,
+            7,
+            8,
+            1,
+            7
+          ]
+        },
+        "published_method_losses": {
+          "1/4": 109,
+          "1/10": 109,
+          "0": 109,
+          "ties": 0,
+          "min": 0.39,
+          "max": 2.99
+        },
+        "rank_evidence": "rounding bounds; score/split controls unavailable",
+        "rounding_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "0": [
+            8,
+            8,
+            0,
+            12,
+            12,
+            0
+          ]
+        },
+        "bound_prior_eligible_pairs": {
+          "1/4": [
+            5851,
+            5853
+          ],
+          "1/10": [
+            5869,
+            5872
+          ],
+          "0": [
+            5882,
+            5886
+          ]
+        },
+        "assured_examples": [
+          [
+            "Causilo (default)",
+            "AutoGluon 1.6 (noncommercial, 4h)",
+            "1/25",
+            "-47/9180",
+            0.04,
+            -0.00512
+          ],
+          [
+            "Causilo (default)",
+            "TabPFN-3.5-Fast (default)",
+            "1/25",
+            "-223/9180",
+            0.04,
+            -0.024292
+          ],
+          [
+            "LightGBM (default)",
+            "ExtraTrees (tuned)",
+            "7/100",
+            "-151/9180",
+            0.07,
+            -0.016449
+          ],
+          [
+            "MLP-A (tuned + ensemble)",
+            "LightPFN (default)",
+            "1/25",
+            "-263/3060",
+            0.04,
+            -0.085948
+          ],
+          [
+            "TabM (tuned + ensemble)",
+            "LightPFN (default)",
+            "3/100",
+            "-176/2295",
+            0.03,
+            -0.076688
+          ],
+          [
+            "XGBoost (tuned + ensemble)",
+            "LimiX (default)",
+            "1/5",
+            "-1517/9180",
+            0.2,
+            -0.165251
+          ],
+          [
+            "MLP-A (tuned + ensemble)",
+            "TabM (tuned + ensemble)",
+            "1/100",
+            "-1/108",
+            0.01,
+            -0.009259
+          ],
+          [
+            "TabH2O (default)",
+            "TabICLv2 (default)",
+            "1/20",
+            "-37/1836",
+            0.05,
+            -0.020153
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "before": [
+      "5a85148e789418167101c8df9c222f376c756f01",
+      "2026-12-08T13:11:27.000Z",
+      "v0.1.9.31: LightPFN-2, FirePFN, TabSil 1.5, LightGBM-Prep-FTE; iLTM on BeyondArena; FirePFN + LightPFN logos"
+    ],
+    "after": [
+      "7b402dbd9e32a23e3f1cf463e7aef5a350469bf1",
+      "2026-12-09T01:08:55.000Z",
+      "v0.1.9.32: LightPFN-2 on lightpfn 2.0.1 (untimed warm-up), both arenas"
+    ],
+    "dataset_counts": {
+      "models": [
+        51,
+        51
+      ],
+      "open": [
+        51,
+        51
+      ]
+    },
+    "page_pack_sha256s": [
+      "df438399dd5c2881ffddfcbeae55f874851f2be3fa21e70dc0b6409438f6c23b",
+      "fa1fa64835da87c45e0c2fed292590f13de13adb3180e2734aa26b0b41809e8d"
+    ],
+    "views": [
+      {
+        "view": "models",
+        "eligible_before": 105,
+        "eligible_after": 105,
+        "common": 105,
+        "pair_opportunities": 5460,
+        "added": [],
+        "removed": [],
+        "same_pages_blob": false,
+        "changed_csv_fields": {
+          "Median Train Time (s/1K) [\u2b07\ufe0f]": 1,
+          "Median Predict Time (s/1K) [\u2b07\ufe0f]": 1
+        },
+        "published_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "published_prior_eligible_pairs": {
+          "1/4": [
+            5434,
+            5434
+          ],
+          "1/10": [
+            5448,
+            5448
+          ],
+          "0": [
+            5458,
+            5458
+          ]
+        },
+        "published_elo_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "published_method_losses": {
+          "1/4": 0,
+          "1/10": 0,
+          "0": 0,
+          "ties": 105,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "rank_evidence": "exact half-midrank reconstruction",
+        "exact_all_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "exact_audited_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "exact_audited_examples": [],
+        "audited_prior_eligible_pairs": {
+          "1/4": [
+            5329,
+            5329
+          ],
+          "1/10": [
+            5342,
+            5342
+          ],
+          "0": [
+            5356,
+            5356
+          ]
+        },
+        "exact_method_losses": {
+          "1/4": 0,
+          "1/10": 0,
+          "0": 1,
+          "ties": 103,
+          "min": -0.002178649237472767,
+          "max": 0.002178649237472767
+        },
+        "dataset_count": 51,
+        "split_count": 816,
+        "changed_split_counts": [],
+        "common_explorer_points": 5355,
+        "changed_explorer_fields": {
+          "e": 8,
+          "s": 0,
+          "t": 51,
+          "it": 51,
+          "r": 2,
+          "i": 5,
+          "b": 0
+        },
+        "changed_published_score_incumbents": [
+          "LightPFN-2 (default)"
+        ],
+        "audited_incumbents": 104
+      },
+      {
+        "view": "open",
+        "eligible_before": 112,
+        "eligible_after": 112,
+        "common": 112,
+        "pair_opportunities": 6216,
+        "added": [],
+        "removed": [],
+        "same_pages_blob": false,
+        "changed_csv_fields": {
+          "Median Train Time (s/1K) [\u2b07\ufe0f]": 1,
+          "Median Predict Time (s/1K) [\u2b07\ufe0f]": 1
+        },
+        "published_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "published_prior_eligible_pairs": {
+          "1/4": [
+            6179,
+            6179
+          ],
+          "1/10": [
+            6195,
+            6195
+          ],
+          "0": [
+            6215,
+            6215
+          ]
+        },
+        "published_elo_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "published_method_losses": {
+          "1/4": 0,
+          "1/10": 0,
+          "0": 0,
+          "ties": 112,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "rank_evidence": "exact half-midrank reconstruction",
+        "exact_all_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "exact_audited_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "exact_audited_examples": [],
+        "audited_prior_eligible_pairs": {
+          "1/4": [
+            6068,
+            6068
+          ],
+          "1/10": [
+            6084,
+            6084
+          ],
+          "0": [
+            6105,
+            6105
+          ]
+        },
+        "exact_method_losses": {
+          "1/4": 0,
+          "1/10": 0,
+          "0": 1,
+          "ties": 110,
+          "min": -0.002178649237472767,
+          "max": 0.002178649237472767
+        },
+        "dataset_count": 51,
+        "split_count": 816,
+        "changed_split_counts": [],
+        "common_explorer_points": 5712,
+        "changed_explorer_fields": {
+          "e": 8,
+          "s": 0,
+          "t": 51,
+          "it": 51,
+          "r": 2,
+          "i": 7,
+          "b": 0
+        },
+        "changed_published_score_incumbents": [
+          "LightPFN-2 (default)"
+        ],
+        "audited_incumbents": 111
+      }
+    ]
+  },
+  {
+    "before": [
+      "7b402dbd9e32a23e3f1cf463e7aef5a350469bf1",
+      "2026-12-09T01:08:55.000Z",
+      "v0.1.9.32: LightPFN-2 on lightpfn 2.0.1 (untimed warm-up), both arenas"
+    ],
+    "after": [
+      "bafe50c95afbd3f260cb4f81cca01470cdd6c10b",
+      "2026-12-17T22:40:11.000Z",
+      "v0.1.9.33: BeyondArena group feature `last` fixed, four core2k tasks rerun for every method (#800, #801)"
+    ],
+    "dataset_counts": {
+      "models": [
+        51,
+        51
+      ],
+      "open": [
+        51,
+        51
+      ]
+    },
+    "page_pack_sha256s": [
+      "fa1fa64835da87c45e0c2fed292590f13de13adb3180e2734aa26b0b41809e8d",
+      "fa1fa64835da87c45e0c2fed292590f13de13adb3180e2734aa26b0b41809e8d"
+    ],
+    "views": [
+      {
+        "view": "models",
+        "eligible_before": 105,
+        "eligible_after": 105,
+        "common": 105,
+        "pair_opportunities": 5460,
+        "added": [],
+        "removed": [],
+        "same_pages_blob": true,
+        "changed_csv_fields": {},
+        "published_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "published_prior_eligible_pairs": {
+          "1/4": [
+            5434,
+            5434
+          ],
+          "1/10": [
+            5448,
+            5448
+          ],
+          "0": [
+            5458,
+            5458
+          ]
+        },
+        "published_elo_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "published_method_losses": {
+          "1/4": 0,
+          "1/10": 0,
+          "0": 0,
+          "ties": 105,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "rank_evidence": "exact half-midrank reconstruction",
+        "exact_all_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "exact_audited_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "exact_audited_examples": [],
+        "audited_prior_eligible_pairs": {
+          "1/4": [
+            5433,
+            5433
+          ],
+          "1/10": [
+            5446,
+            5446
+          ],
+          "0": [
+            5460,
+            5460
+          ]
+        },
+        "exact_method_losses": {
+          "1/4": 0,
+          "1/10": 0,
+          "0": 0,
+          "ties": 105,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dataset_count": 51,
+        "split_count": 816,
+        "changed_split_counts": [],
+        "common_explorer_points": 5355,
+        "changed_explorer_fields": {
+          "e": 0,
+          "s": 0,
+          "t": 0,
+          "it": 0,
+          "r": 0,
+          "i": 0,
+          "b": 0
+        },
+        "changed_published_score_incumbents": [],
+        "audited_incumbents": 105
+      },
+      {
+        "view": "open",
+        "eligible_before": 112,
+        "eligible_after": 112,
+        "common": 112,
+        "pair_opportunities": 6216,
+        "added": [],
+        "removed": [],
+        "same_pages_blob": true,
+        "changed_csv_fields": {},
+        "published_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "published_prior_eligible_pairs": {
+          "1/4": [
+            6179,
+            6179
+          ],
+          "1/10": [
+            6195,
+            6195
+          ],
+          "0": [
+            6215,
+            6215
+          ]
+        },
+        "published_elo_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "published_method_losses": {
+          "1/4": 0,
+          "1/10": 0,
+          "0": 0,
+          "ties": 112,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "rank_evidence": "exact half-midrank reconstruction",
+        "exact_all_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "exact_audited_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "exact_audited_examples": [],
+        "audited_prior_eligible_pairs": {
+          "1/4": [
+            6179,
+            6179
+          ],
+          "1/10": [
+            6195,
+            6195
+          ],
+          "0": [
+            6216,
+            6216
+          ]
+        },
+        "exact_method_losses": {
+          "1/4": 0,
+          "1/10": 0,
+          "0": 0,
+          "ties": 112,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dataset_count": 51,
+        "split_count": 816,
+        "changed_split_counts": [],
+        "common_explorer_points": 5712,
+        "changed_explorer_fields": {
+          "e": 0,
+          "s": 0,
+          "t": 0,
+          "it": 0,
+          "r": 0,
+          "i": 0,
+          "b": 0
+        },
+        "changed_published_score_incumbents": [],
+        "audited_incumbents": 112
+      }
+    ]
+  },
+  {
+    "before": [
+      "bafe50c95afbd3f260cb4f81cca01470cdd6c10b",
+      "2026-12-17T22:40:11.000Z",
+      "v0.1.9.33: BeyondArena group feature `last` fixed, four core2k tasks rerun for every method (#800, #801)"
+    ],
+    "after": [
+      "76f6d82621dffc714630345ab160e078d917d7ad",
+      "2026-12-18T03:12:46.000Z",
+      "v0.1.9.34: EXAONE-Tabular-1.5 on TabArena and BeyondArena (#798)"
+    ],
+    "dataset_counts": {
+      "models": [
+        51,
+        51
+      ],
+      "open": [
+        51,
+        51
+      ]
+    },
+    "page_pack_sha256s": [
+      "fa1fa64835da87c45e0c2fed292590f13de13adb3180e2734aa26b0b41809e8d",
+      "f43c3c3614395b5fb1e7e5219d0cce665dac21b3bd08f40f36689011ade68ffc"
+    ],
+    "views": [
+      {
+        "view": "models",
+        "eligible_before": 105,
+        "eligible_after": 106,
+        "common": 105,
+        "pair_opportunities": 5460,
+        "added": [
+          "EXAONE-Tabular-1.5 (default)"
+        ],
+        "removed": [],
+        "same_pages_blob": false,
+        "changed_csv_fields": {
+          "Elo [\u2b06\ufe0f]": 28,
+          "Elo 95% CI": 84,
+          "Score [\u2b06\ufe0f]": 81,
+          "Rank [\u2b07\ufe0f]": 105,
+          "Harmonic Rank [\u2b07\ufe0f]": 105,
+          "Improvability (%) [\u2b07\ufe0f]": 105
+        },
+        "published_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            0
+          ]
+        },
+        "published_prior_eligible_pairs": {
+          "1/4": [
+            5434,
+            5434
+          ],
+          "1/10": [
+            5448,
+            5448
+          ],
+          "0": [
+            5458,
+            5458
+          ]
+        },
+        "published_elo_counts": {
+          "1/4": [
+            2,
+            1,
+            1,
+            2,
+            1,
+            1
+          ],
+          "1/10": [
+            2,
+            1,
+            1,
+            2,
+            1,
+            1
+          ],
+          "0": [
+            2,
+            1,
+            1,
+            2,
+            1,
+            1
+          ]
+        },
+        "published_method_losses": {
+          "1/4": 105,
+          "1/10": 105,
+          "0": 105,
+          "ties": 0,
+          "min": 0.27,
+          "max": 1.0
+        },
+        "rank_evidence": "exact half-midrank reconstruction",
+        "exact_all_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            4,
+            4,
+            0,
+            4,
+            4,
+            0
+          ]
+        },
+        "exact_audited_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            4,
+            4,
+            0,
+            4,
+            4,
+            0
+          ]
+        },
+        "exact_audited_examples": [
+          [
+            "PrismBoost (tuned)",
+            "CTBoost (default)",
+            "13/1530",
+            "-29/2295",
+            0.008497,
+            -0.012636
+          ],
+          [
+            "ModernNCA (tuned)",
+            "ChimeraBoost (tuned)",
+            "1/306",
+            "-1/153",
+            0.003268,
+            -0.006536
+          ],
+          [
+            "Kumo-Tabular-Medium (default)",
+            "Seldon (default)",
+            "2/2295",
+            "-166/2295",
+            0.000871,
+            -0.072331
+          ],
+          [
+            "Kumo-Tabular-Small (default)",
+            "TabFM (default)",
+            "29/540",
+            "-37/270",
+            0.053704,
+            -0.137037
+          ]
+        ],
+        "audited_prior_eligible_pairs": {
+          "1/4": [
+            5433,
+            5433
+          ],
+          "1/10": [
+            5446,
+            5446
+          ],
+          "0": [
+            5460,
+            5460
+          ]
+        },
+        "exact_method_losses": {
+          "1/4": 105,
+          "1/10": 105,
+          "0": 105,
+          "ties": 0,
+          "min": 0.2668845315904139,
+          "max": 0.9986928104575163
+        },
+        "dataset_count": 51,
+        "split_count": 816,
+        "changed_split_counts": [],
+        "common_explorer_points": 5355,
+        "changed_explorer_fields": {
+          "e": 0,
+          "s": 0,
+          "t": 0,
+          "it": 0,
+          "r": 5307,
+          "i": 1650,
+          "b": 5
+        },
+        "changed_published_score_incumbents": [],
+        "audited_incumbents": 105
+      },
+      {
+        "view": "open",
+        "eligible_before": 112,
+        "eligible_after": 113,
+        "common": 112,
+        "pair_opportunities": 6216,
+        "added": [
+          "EXAONE-Tabular-1.5 (default)"
+        ],
+        "removed": [],
+        "same_pages_blob": false,
+        "changed_csv_fields": {
+          "Elo [\u2b06\ufe0f]": 35,
+          "Elo 95% CI": 80,
+          "Score [\u2b06\ufe0f]": 92,
+          "Rank [\u2b07\ufe0f]": 112,
+          "Harmonic Rank [\u2b07\ufe0f]": 112,
+          "Improvability (%) [\u2b07\ufe0f]": 112
+        },
+        "published_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            4,
+            3,
+            1,
+            4,
+            3,
+            1
+          ]
+        },
+        "published_prior_eligible_pairs": {
+          "1/4": [
+            6179,
+            6179
+          ],
+          "1/10": [
+            6195,
+            6195
+          ],
+          "0": [
+            6215,
+            6215
+          ]
+        },
+        "published_elo_counts": {
+          "1/4": [
+            2,
+            0,
+            2,
+            2,
+            0,
+            2
+          ],
+          "1/10": [
+            2,
+            0,
+            2,
+            2,
+            0,
+            2
+          ],
+          "0": [
+            2,
+            0,
+            2,
+            2,
+            0,
+            2
+          ]
+        },
+        "published_method_losses": {
+          "1/4": 112,
+          "1/10": 112,
+          "0": 112,
+          "ties": 0,
+          "min": 0.27,
+          "max": 1.0
+        },
+        "rank_evidence": "exact half-midrank reconstruction",
+        "exact_all_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            4,
+            4,
+            0,
+            4,
+            4,
+            0
+          ]
+        },
+        "exact_audited_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            4,
+            4,
+            0,
+            4,
+            4,
+            0
+          ]
+        },
+        "exact_audited_examples": [
+          [
+            "AutoGluon 1.6 (noncommercial, 4h)",
+            "Causilo (default)",
+            "47/9180",
+            "-133/9180",
+            0.00512,
+            -0.014488
+          ],
+          [
+            "TabPFN-3.5-Fast (default)",
+            "Causilo (default)",
+            "223/9180",
+            "-31/9180",
+            0.024292,
+            -0.003377
+          ],
+          [
+            "Lattice (default)",
+            "TabFM (default)",
+            "10/459",
+            "-70/459",
+            0.021786,
+            -0.152505
+          ],
+          [
+            "xRFM (tuned + ensemble)",
+            "TabSwift (default)",
+            "13/4590",
+            "-1/90",
+            0.002832,
+            -0.011111
+          ]
+        ],
+        "audited_prior_eligible_pairs": {
+          "1/4": [
+            6179,
+            6179
+          ],
+          "1/10": [
+            6195,
+            6195
+          ],
+          "0": [
+            6216,
+            6216
+          ]
+        },
+        "exact_method_losses": {
+          "1/4": 112,
+          "1/10": 112,
+          "0": 112,
+          "ties": 0,
+          "min": 0.2668845315904139,
+          "max": 0.9986928104575163
+        },
+        "dataset_count": 51,
+        "split_count": 816,
+        "changed_split_counts": [],
+        "common_explorer_points": 5712,
+        "changed_explorer_fields": {
+          "e": 0,
+          "s": 0,
+          "t": 0,
+          "it": 0,
+          "r": 5650,
+          "i": 1758,
+          "b": 5
+        },
+        "changed_published_score_incumbents": [],
+        "audited_incumbents": 112
+      }
+    ]
+  },
+  {
+    "before": [
+      "76f6d82621dffc714630345ab160e078d917d7ad",
+      "2026-12-18T03:12:46.000Z",
+      "v0.1.9.34: EXAONE-Tabular-1.5 on TabArena and BeyondArena (#798)"
+    ],
+    "after": [
+      "4a2be1c43c316f8d5ea87bb3fb8a983abad0adbf",
+      "2026-12-18T06:39:11.000Z",
+      "v0.1.9.35: add Hyperbox (best, standard, fast)"
+    ],
+    "dataset_counts": {
+      "models": [
+        51,
+        51
+      ],
+      "open": [
+        51,
+        51
+      ]
+    },
+    "page_pack_sha256s": [
+      "f43c3c3614395b5fb1e7e5219d0cce665dac21b3bd08f40f36689011ade68ffc",
+      "83b1f57417ff71c78fee386bf2e05a4652f3fb8697393cb59632d48cb471cafd"
+    ],
+    "views": [
+      {
+        "view": "models",
+        "eligible_before": 106,
+        "eligible_after": 106,
+        "common": 106,
+        "pair_opportunities": 5565,
+        "added": [],
+        "removed": [],
+        "same_pages_blob": false,
+        "changed_csv_fields": {},
+        "published_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "published_prior_eligible_pairs": {
+          "1/4": [
+            5536,
+            5536
+          ],
+          "1/10": [
+            5552,
+            5552
+          ],
+          "0": [
+            5564,
+            5564
+          ]
+        },
+        "published_elo_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "published_method_losses": {
+          "1/4": 0,
+          "1/10": 0,
+          "0": 0,
+          "ties": 106,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "rank_evidence": "exact half-midrank reconstruction",
+        "exact_all_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "exact_audited_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "exact_audited_examples": [],
+        "audited_prior_eligible_pairs": {
+          "1/4": [
+            5535,
+            5535
+          ],
+          "1/10": [
+            5552,
+            5552
+          ],
+          "0": [
+            5565,
+            5565
+          ]
+        },
+        "exact_method_losses": {
+          "1/4": 0,
+          "1/10": 0,
+          "0": 0,
+          "ties": 106,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dataset_count": 51,
+        "split_count": 816,
+        "changed_split_counts": [],
+        "common_explorer_points": 5406,
+        "changed_explorer_fields": {
+          "e": 0,
+          "s": 0,
+          "t": 0,
+          "it": 0,
+          "r": 0,
+          "i": 0,
+          "b": 0
+        },
+        "changed_published_score_incumbents": [],
+        "audited_incumbents": 106
+      },
+      {
+        "view": "open",
+        "eligible_before": 113,
+        "eligible_after": 116,
+        "common": 113,
+        "pair_opportunities": 6328,
+        "added": [
+          "Hyperbox (best)",
+          "Hyperbox (fast)",
+          "Hyperbox (standard)"
+        ],
+        "removed": [],
+        "same_pages_blob": false,
+        "changed_csv_fields": {
+          "Elo [\u2b06\ufe0f]": 95,
+          "Elo 95% CI": 81,
+          "Score [\u2b06\ufe0f]": 75,
+          "Rank [\u2b07\ufe0f]": 113,
+          "Harmonic Rank [\u2b07\ufe0f]": 110,
+          "Improvability (%) [\u2b07\ufe0f]": 113
+        },
+        "published_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "0": [
+            5,
+            4,
+            1,
+            5,
+            4,
+            1
+          ]
+        },
+        "published_prior_eligible_pairs": {
+          "1/4": [
+            6289,
+            6289
+          ],
+          "1/10": [
+            6309,
+            6309
+          ],
+          "0": [
+            6327,
+            6327
+          ]
+        },
+        "published_elo_counts": {
+          "1/4": [
+            4,
+            0,
+            4,
+            4,
+            0,
+            4
+          ],
+          "1/10": [
+            4,
+            0,
+            4,
+            4,
+            0,
+            4
+          ],
+          "0": [
+            4,
+            0,
+            4,
+            4,
+            0,
+            4
+          ]
+        },
+        "published_method_losses": {
+          "1/4": 101,
+          "1/10": 113,
+          "0": 113,
+          "ties": 0,
+          "min": 0.12,
+          "max": 2.96
+        },
+        "rank_evidence": "exact half-midrank reconstruction",
+        "exact_all_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "0": [
+            4,
+            4,
+            0,
+            4,
+            4,
+            0
+          ]
+        },
+        "exact_audited_pair_counts": {
+          "1/4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/10": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "0": [
+            4,
+            4,
+            0,
+            4,
+            4,
+            0
+          ]
+        },
+        "exact_audited_examples": [
+          [
+            "XGBoost (default)",
+            "ExtraTrees (tuned + ensemble)",
+            "97/9180",
+            "-847/9180",
+            0.010566,
+            -0.092266
+          ],
+          [
+            "PrismBoost (tuned)",
+            "ExtraTrees (tuned)",
+            "9/340",
+            "-157/3060",
+            0.026471,
+            -0.051307
+          ],
+          [
+            "XGBoost (default)",
+            "FastaiMLP (tuned + ensemble)",
+            "497/4590",
+            "-383/9180",
+            0.108279,
+            -0.041721
+          ],
+          [
+            "Linear (tuned + ensemble)",
+            "KNN (tuned + ensemble)",
+            "191/9180",
+            "-53/9180",
+            0.020806,
+            -0.005773
+          ]
+        ],
+        "audited_prior_eligible_pairs": {
+          "1/4": [
+            6288,
+            6288
+          ],
+          "1/10": [
+            6306,
+            6306
+          ],
+          "0": [
+            6328,
+            6328
+          ]
+        },
+        "exact_method_losses": {
+          "1/4": 102,
+          "1/10": 113,
+          "0": 113,
+          "ties": 0,
+          "min": 0.12113289760348583,
+          "max": 2.9600217864923746
+        },
+        "dataset_count": 51,
+        "split_count": 816,
+        "changed_split_counts": [],
+        "common_explorer_points": 5763,
+        "changed_explorer_fields": {
+          "e": 0,
+          "s": 0,
+          "t": 0,
+          "it": 0,
+          "r": 4524,
+          "i": 452,
+          "b": 0
+        },
+        "changed_published_score_incumbents": [],
+        "audited_incumbents": 113
+      }
+    ]
+  }
+]

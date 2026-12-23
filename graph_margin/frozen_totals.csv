@@ -1,0 +1,17 @@
+tau,rule,archived_list,views,original_size,still_eligible,globally_ineligible,risky,releases_with_possible_failure,releases_with_multiple_readers_failures,shared_edges_inside_list,all_readers_edges_inside_list,worst_common_reader_failures,worst_all_readers_failures
+0.25,ties_fail,shared,12,927,927,0,358,786,587,0,1980,1,12
+0.25,ties_fail,all_readers,12,687,687,0,118,361,0,0,0,1,1
+0.25,strict_reversal,shared,12,927,927,0,358,786,587,0,1980,1,12
+0.25,strict_reversal,all_readers,12,687,687,0,118,361,0,0,0,1,1
+0.26,ties_fail,shared,12,927,924,3,337,756,529,0,1609,1,11
+0.26,ties_fail,all_readers,12,687,684,3,107,317,0,0,0,1,1
+0.26,strict_reversal,shared,12,927,924,3,337,756,529,0,1609,1,11
+0.26,strict_reversal,all_readers,12,687,684,3,107,317,0,0,0,1,1
+0.30,ties_fail,shared,12,927,919,8,258,586,358,0,758,1,10
+0.30,ties_fail,all_readers,12,687,680,7,64,170,0,0,0,1,1
+0.30,strict_reversal,shared,12,927,919,8,258,586,358,0,758,1,10
+0.30,strict_reversal,all_readers,12,687,680,7,64,170,0,0,0,1,1
+0.50,ties_fail,shared,12,927,873,54,61,124,30,0,31,1,3
+0.50,ties_fail,all_readers,12,687,637,50,4,12,0,0,0,1,1
+0.50,strict_reversal,shared,12,927,873,54,61,124,30,0,31,1,3
+0.50,strict_reversal,all_readers,12,687,637,50,4,12,0,0,0,1,1

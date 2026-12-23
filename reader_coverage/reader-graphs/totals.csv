@@ -1,0 +1,5 @@
+space,update,eligible,reader_edges,union_edges,independent_edges,reader_length,union_length,independent_length,union_on_stored,keep,contexts,corners,nodes,splits
+simplex,addition,1380,33355,71156,71435,404,228,216,1750,225,71435,78660,32787,234
+simplex,both,1380,39410,72270,72383,365,218,213,1230,217,73771,97105,50913,255
+near,addition,958,4065,9887,10407,616,534,519,453,533,10407,24954,19407,175
+near,both,958,5306,11047,11467,580,513,504,328,511,15044,95980,90195,282

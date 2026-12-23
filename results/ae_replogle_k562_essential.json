@@ -1,0 +1,120 @@
+{
+ "summary": {
+  "tag": "ae_replogle_k562_essential",
+  "n": 208,
+  "g": 3,
+  "m": 7,
+  "pairs": 19,
+  "fail": 2,
+  "one": 0,
+  "strict": 2,
+  "witness_strict": 2,
+  "forced": 0,
+  "opt": 2,
+  "ties": 9,
+  "greedy": 2,
+  "top_fail": 1,
+  "random_ok": 0.42857142857142855,
+  "rows": 4,
+  "vertices": 61,
+  "total_bad": 3,
+  "t_cert": 0.0006879311986267567,
+  "t_brute": 3.538886085152626e-05,
+  "axes": 1,
+  "axes_fail": 1,
+  "axes_total": 19,
+  "axes_miss": 2,
+  "near": 0,
+  "near_fail": 0,
+  "near_total": 16,
+  "near_miss": 2,
+  "uniform": 0,
+  "uniform_fail": 0,
+  "uniform_total": 13,
+  "uniform_miss": 2,
+  "1/10": 5,
+  "1/10_fail": 12,
+  "1/10_total": 25,
+  "1/10_miss": 0,
+  "1/2": 0,
+  "1/2_fail": 0,
+  "1/2_total": 13,
+  "1/2_miss": 2,
+  "1": 0,
+  "1_fail": 0,
+  "1_total": 8,
+  "1_miss": 2,
+  "2": 0,
+  "2_fail": 0,
+  "2_total": 5,
+  "2_miss": 2,
+  "mid": 2,
+  "mid_fail": 2,
+  "mid_total": 19,
+  "mid_miss": 0
+ },
+ "names": [
+  "gears",
+  "geneformer",
+  "lpm_selftrained",
+  "mean",
+  "scbert",
+  "scgpt",
+  "uce"
+ ],
+ "criteria": [
+  "l2",
+  "r2",
+  "r2_delta"
+ ],
+ "forced": [],
+ "anchor": [
+  "gears",
+  "mean"
+ ],
+ "greedy": [
+  "gears",
+  "mean"
+ ],
+ "top": [
+  "geneformer",
+  "lpm_selftrained"
+ ],
+ "witnesses": [
+  {
+   "a": "lpm_selftrained",
+   "b": "mean",
+   "d": 3,
+   "drop": [
+    "scbert",
+    "geneformer",
+    "gears"
+   ],
+   "weight": [
+    0,
+    89,
+    17
+   ],
+   "before": 0.25,
+   "after": -0.009842162554426706
+  },
+  {
+   "a": "scbert",
+   "b": "gears",
+   "d": 3,
+   "drop": [
+    "mean",
+    "uce",
+    "scgpt"
+   ],
+   "weight": [
+    14,
+    13,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.00551994301994302
+  }
+ ],
+ "meta": {}
+}

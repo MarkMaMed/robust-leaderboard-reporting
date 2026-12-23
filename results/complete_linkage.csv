@@ -1,0 +1,13 @@
+tag,space,n,eligible,opposite,tie_only
+genetic_combo_100,uniform,654,81,0,0
+genetic_combo_100,near,654,110,0,0
+genetic_combo_100,simplex,654,166,0,0
+genetic_single_100,uniform,370,85,0,0
+genetic_single_100,near,370,105,0,0
+genetic_single_100,simplex,370,165,0,0
+genetic_combo_5000,uniform,654,81,0,0
+genetic_combo_5000,near,654,102,0,0
+genetic_combo_5000,simplex,654,142,0,0
+genetic_single_5000,uniform,370,88,0,0
+genetic_single_5000,near,370,101,0,0
+genetic_single_5000,simplex,370,126,0,0

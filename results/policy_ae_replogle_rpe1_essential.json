@@ -1,0 +1,493 @@
+{
+ "names": [
+  "gears",
+  "geneformer",
+  "lpm_selftrained",
+  "mean",
+  "scbert",
+  "scgpt",
+  "uce"
+ ],
+ "metrics": [
+  "l2",
+  "r2",
+  "r2_delta"
+ ],
+ "chosen": [
+  "gears",
+  "geneformer",
+  "lpm_selftrained"
+ ],
+ "claims": [
+  {
+   "a": "gears",
+   "b": "scgpt",
+   "lead_sums": [
+    17,
+    -22,
+    266
+   ],
+   "cases": 326,
+   "certified": true,
+   "min_after": "4967/54116",
+   "min_weights": [
+    123,
+    0,
+    43
+   ],
+   "min_roster": [
+    "gears",
+    "geneformer",
+    "lpm_selftrained",
+    "scgpt"
+   ]
+  },
+  {
+   "a": "geneformer",
+   "b": "gears",
+   "lead_sums": [
+    333,
+    329,
+    620
+   ],
+   "cases": 326,
+   "certified": true,
+   "min_after": "115/326",
+   "min_weights": [
+    1,
+    0,
+    0
+   ],
+   "min_roster": [
+    "gears",
+    "geneformer",
+    "lpm_selftrained"
+   ]
+  },
+  {
+   "a": "geneformer",
+   "b": "mean",
+   "lead_sums": [
+    194,
+    188,
+    164
+   ],
+   "cases": 326,
+   "certified": true,
+   "min_after": "61/326",
+   "min_weights": [
+    1,
+    0,
+    0
+   ],
+   "min_roster": [
+    "gears",
+    "geneformer",
+    "lpm_selftrained",
+    "mean"
+   ]
+  },
+  {
+   "a": "geneformer",
+   "b": "scgpt",
+   "lead_sums": [
+    350,
+    307,
+    886
+   ],
+   "cases": 326,
+   "certified": true,
+   "min_after": "139/326",
+   "min_weights": [
+    0,
+    1,
+    0
+   ],
+   "min_roster": [
+    "gears",
+    "geneformer",
+    "lpm_selftrained",
+    "scgpt"
+   ]
+  },
+  {
+   "a": "lpm_selftrained",
+   "b": "gears",
+   "lead_sums": [
+    459,
+    462,
+    777
+   ],
+   "cases": 326,
+   "certified": true,
+   "min_after": "97/163",
+   "min_weights": [
+    1,
+    0,
+    0
+   ],
+   "min_roster": [
+    "gears",
+    "geneformer",
+    "lpm_selftrained"
+   ]
+  },
+  {
+   "a": "lpm_selftrained",
+   "b": "geneformer",
+   "lead_sums": [
+    126,
+    133,
+    157
+   ],
+   "cases": 326,
+   "certified": true,
+   "min_after": "73/326",
+   "min_weights": [
+    0,
+    1,
+    0
+   ],
+   "min_roster": [
+    "gears",
+    "geneformer",
+    "lpm_selftrained",
+    "scgpt"
+   ]
+  },
+  {
+   "a": "lpm_selftrained",
+   "b": "mean",
+   "lead_sums": [
+    320,
+    321,
+    321
+   ],
+   "cases": 326,
+   "certified": true,
+   "min_after": "73/163",
+   "min_weights": [
+    1,
+    0,
+    0
+   ],
+   "min_roster": [
+    "gears",
+    "geneformer",
+    "lpm_selftrained",
+    "mean",
+    "scgpt"
+   ]
+  },
+  {
+   "a": "lpm_selftrained",
+   "b": "scbert",
+   "lead_sums": [
+    163,
+    182,
+    177
+   ],
+   "cases": 326,
+   "certified": true,
+   "min_after": "51/163",
+   "min_weights": [
+    0,
+    0,
+    1
+   ],
+   "min_roster": [
+    "gears",
+    "geneformer",
+    "lpm_selftrained",
+    "mean",
+    "scbert"
+   ]
+  },
+  {
+   "a": "lpm_selftrained",
+   "b": "scgpt",
+   "lead_sums": [
+    476,
+    440,
+    1043
+   ],
+   "cases": 326,
+   "certified": true,
+   "min_after": "106/163",
+   "min_weights": [
+    0,
+    1,
+    0
+   ],
+   "min_roster": [
+    "gears",
+    "geneformer",
+    "lpm_selftrained",
+    "scgpt"
+   ]
+  },
+  {
+   "a": "lpm_selftrained",
+   "b": "uce",
+   "lead_sums": [
+    129,
+    128,
+    66
+   ],
+   "cases": 326,
+   "certified": true,
+   "min_after": "283/1141",
+   "min_weights": [
+    31,
+    0,
+    95
+   ],
+   "min_roster": [
+    "gears",
+    "geneformer",
+    "lpm_selftrained",
+    "scgpt",
+    "uce"
+   ]
+  },
+  {
+   "a": "mean",
+   "b": "gears",
+   "lead_sums": [
+    139,
+    141,
+    456
+   ],
+   "cases": 326,
+   "certified": true,
+   "min_after": "42/163",
+   "min_weights": [
+    1,
+    0,
+    0
+   ],
+   "min_roster": [
+    "gears",
+    "geneformer",
+    "lpm_selftrained",
+    "mean",
+    "scbert"
+   ]
+  },
+  {
+   "a": "mean",
+   "b": "scgpt",
+   "lead_sums": [
+    156,
+    119,
+    722
+   ],
+   "cases": 326,
+   "certified": true,
+   "min_after": "111/326",
+   "min_weights": [
+    0,
+    1,
+    0
+   ],
+   "min_roster": [
+    "gears",
+    "geneformer",
+    "lpm_selftrained",
+    "mean",
+    "scbert",
+    "scgpt"
+   ]
+  },
+  {
+   "a": "scbert",
+   "b": "gears",
+   "lead_sums": [
+    296,
+    280,
+    600
+   ],
+   "cases": 326,
+   "certified": true,
+   "min_after": "59/163",
+   "min_weights": [
+    1,
+    0,
+    0
+   ],
+   "min_roster": [
+    "gears",
+    "geneformer",
+    "lpm_selftrained",
+    "scbert"
+   ]
+  },
+  {
+   "a": "scbert",
+   "b": "mean",
+   "lead_sums": [
+    157,
+    139,
+    144
+   ],
+   "cases": 326,
+   "certified": true,
+   "min_after": "125/326",
+   "min_weights": [
+    0,
+    1,
+    0
+   ],
+   "min_roster": [
+    "gears",
+    "geneformer",
+    "lpm_selftrained",
+    "mean",
+    "scbert"
+   ]
+  },
+  {
+   "a": "scbert",
+   "b": "scgpt",
+   "lead_sums": [
+    313,
+    258,
+    866
+   ],
+   "cases": 326,
+   "certified": true,
+   "min_after": "70/163",
+   "min_weights": [
+    0,
+    1,
+    0
+   ],
+   "min_roster": [
+    "gears",
+    "geneformer",
+    "lpm_selftrained",
+    "scbert",
+    "scgpt"
+   ]
+  },
+  {
+   "a": "uce",
+   "b": "gears",
+   "lead_sums": [
+    330,
+    334,
+    711
+   ],
+   "cases": 326,
+   "certified": true,
+   "min_after": "143/326",
+   "min_weights": [
+    1,
+    0,
+    0
+   ],
+   "min_roster": [
+    "gears",
+    "geneformer",
+    "lpm_selftrained",
+    "uce"
+   ]
+  },
+  {
+   "a": "uce",
+   "b": "geneformer",
+   "lead_sums": [
+    -3,
+    5,
+    91
+   ],
+   "cases": 326,
+   "certified": true,
+   "min_after": "8691/61288",
+   "min_weights": [
+    19,
+    0,
+    169
+   ],
+   "min_roster": [
+    "gears",
+    "geneformer",
+    "lpm_selftrained",
+    "uce"
+   ]
+  },
+  {
+   "a": "uce",
+   "b": "mean",
+   "lead_sums": [
+    191,
+    193,
+    255
+   ],
+   "cases": 326,
+   "certified": true,
+   "min_after": "43/163",
+   "min_weights": [
+    1,
+    0,
+    0
+   ],
+   "min_roster": [
+    "gears",
+    "geneformer",
+    "lpm_selftrained",
+    "mean",
+    "uce"
+   ]
+  },
+  {
+   "a": "uce",
+   "b": "scbert",
+   "lead_sums": [
+    34,
+    54,
+    111
+   ],
+   "cases": 326,
+   "certified": true,
+   "min_after": "137/652",
+   "min_weights": [
+    59,
+    0,
+    95
+   ],
+   "min_roster": [
+    "gears",
+    "geneformer",
+    "lpm_selftrained",
+    "mean",
+    "scbert",
+    "uce"
+   ]
+  },
+  {
+   "a": "uce",
+   "b": "scgpt",
+   "lead_sums": [
+    347,
+    312,
+    977
+   ],
+   "cases": 326,
+   "certified": true,
+   "min_after": "87/163",
+   "min_weights": [
+    0,
+    1,
+    0
+   ],
+   "min_roster": [
+    "gears",
+    "geneformer",
+    "lpm_selftrained",
+    "scgpt",
+    "uce"
+   ]
+  }
+ ]
+}

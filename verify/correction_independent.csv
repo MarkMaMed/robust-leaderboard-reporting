@@ -1,0 +1,13 @@
+tag,space,d,drop,individual,joint,witness,directions
+genetic_combo_100,uniform,1,CPA,0,0,0,[]
+genetic_combo_100,near,1,CPA,0,0,0,[]
+genetic_combo_100,simplex,1,CPA,0,0,0,[]
+genetic_combo_5000,uniform,1,CPA,0,0,0,[]
+genetic_combo_5000,near,1,CPA,0,0,0,[]
+genetic_combo_5000,simplex,1,CPA,2,1,1,"[('AttentionPert', 'scGPT'), ('baseMLP', 'scouter')]"
+genetic_single_100,uniform,1,CPA,0,0,0,[]
+genetic_single_100,near,1,CPA,1,1,1,"[('baseReg', 'scouter')]"
+genetic_single_100,simplex,1,CPA,21,7,7,"[('AttentionPert', 'scGPT'), ('AttentionPert', 'scouter'), ('GEARS', 'scGPT'), ('GEARS', 'scouter'), ('GeneCompass', 'scGPT'), ('GeneCompass', 'scouter'), ('GenePert', 'scouter'), ('baseControl', 'scGPT'), ('baseControl', 'scouter'), ('baseMLP', 'scGPT'), ('baseMLP', 'scouter'), ('baseReg', 'scGPT'), ('baseReg', 'scouter'), ('biolord', 'scGPT'), ('biolord', 'scouter'), ('linearModel', 'scGPT'), ('linearModel', 'scouter'), ('scELMo', 'scGPT'), ('scELMo', 'scouter'), ('trainMean', 'scGPT'), ('trainMean', 'scouter')]"
+genetic_single_5000,uniform,1,CPA,0,0,0,[]
+genetic_single_5000,near,1,CPA,11,3,3,"[('AttentionPert', 'scGPT'), ('AttentionPert', 'scouter'), ('GEARS', 'scGPT'), ('GEARS', 'scouter'), ('GeneCompass', 'scGPT'), ('GeneCompass', 'scouter'), ('baseControl', 'scGPT'), ('baseControl', 'scouter'), ('baseReg', 'scouter'), ('scELMo', 'scGPT'), ('scELMo', 'scouter')]"
+genetic_single_5000,simplex,1,CPA,14,10,10,"[('AttentionPert', 'scGPT'), ('AttentionPert', 'scouter'), ('GEARS', 'scGPT'), ('GEARS', 'scouter'), ('GeneCompass', 'scGPT'), ('GeneCompass', 'scouter'), ('baseControl', 'scGPT'), ('baseControl', 'scouter'), ('baseMLP', 'scGPT'), ('baseMLP', 'scouter'), ('baseReg', 'scGPT'), ('baseReg', 'scouter'), ('scELMo', 'scGPT'), ('scELMo', 'scouter')]"

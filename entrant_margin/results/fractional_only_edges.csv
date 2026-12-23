@@ -1,0 +1,2 @@
+tag,margin,first_ahead,first_behind,second_ahead,second_behind,withdrawn,weight
+cellular_ood_100,1/2,CellOT,scPreGAN,SCREEN,baseControl,scDisInFact,2059133 2059722 0 1020545 0 0

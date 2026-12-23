@@ -1,0 +1,796 @@
+{
+ "names": [
+  "CPA",
+  "PRnet",
+  "baseControl",
+  "baseMLP",
+  "baseReg",
+  "trainMean"
+ ],
+ "metrics": [
+  "Rank_pcc",
+  "Rank_edistance",
+  "Rank_mse",
+  "Rank_deg",
+  "Rank_was",
+  "Rank_sym"
+ ],
+ "chosen": [
+  "CPA",
+  "PRnet",
+  "baseReg"
+ ],
+ "claims": [
+  {
+   "a": "CPA",
+   "b": "baseControl",
+   "lead_sums": [
+    95,
+    -152,
+    -116,
+    -89,
+    19,
+    -24
+   ],
+   "cases": 59,
+   "certified": true,
+   "min_after": "997/12744",
+   "min_weights": [
+    0,
+    0,
+    0,
+    17,
+    415,
+    0
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "baseReg",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "CPA",
+   "b": "baseMLP",
+   "lead_sums": [
+    -87,
+    -174,
+    -142,
+    -43,
+    36,
+    -31
+   ],
+   "cases": 59,
+   "certified": true,
+   "min_after": "1469/15812",
+   "min_weights": [
+    0,
+    0,
+    0,
+    0,
+    183,
+    85
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "baseMLP",
+    "baseReg"
+   ]
+  },
+  {
+   "a": "PRnet",
+   "b": "CPA",
+   "lead_sums": [
+    51,
+    105,
+    108,
+    29,
+    33,
+    63
+   ],
+   "cases": 59,
+   "certified": true,
+   "min_after": "18/59",
+   "min_weights": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseReg"
+   ]
+  },
+  {
+   "a": "PRnet",
+   "b": "baseControl",
+   "lead_sums": [
+    146,
+    -47,
+    -8,
+    -60,
+    52,
+    39
+   ],
+   "cases": 59,
+   "certified": true,
+   "min_after": "81/944",
+   "min_weights": [
+    0,
+    0,
+    0,
+    149,
+    299,
+    0
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "baseReg",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "PRnet",
+   "b": "baseMLP",
+   "lead_sums": [
+    -36,
+    -69,
+    -34,
+    -14,
+    69,
+    32
+   ],
+   "cases": 59,
+   "certified": true,
+   "min_after": "1407/23836",
+   "min_weights": [
+    0,
+    69,
+    0,
+    0,
+    0,
+    335
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "baseMLP",
+    "baseReg"
+   ]
+  },
+  {
+   "a": "PRnet",
+   "b": "baseReg",
+   "lead_sums": [
+    -63,
+    -138,
+    -111,
+    34,
+    -49,
+    -40
+   ],
+   "cases": 59,
+   "certified": true,
+   "min_after": "3623/22892",
+   "min_weights": [
+    77,
+    0,
+    0,
+    311,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseMLP",
+    "baseReg",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "PRnet",
+   "b": "trainMean",
+   "lead_sums": [
+    -47,
+    -106,
+    -78,
+    28,
+    -18,
+    -30
+   ],
+   "cases": 59,
+   "certified": true,
+   "min_after": "2749/17700",
+   "min_weights": [
+    53,
+    0,
+    0,
+    247,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseMLP",
+    "baseReg",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseControl",
+   "b": "CPA",
+   "lead_sums": [
+    -95,
+    152,
+    116,
+    89,
+    -19,
+    24
+   ],
+   "cases": 59,
+   "certified": true,
+   "min_after": "2179/49796",
+   "min_weights": [
+    405,
+    0,
+    439,
+    0,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "baseReg"
+   ]
+  },
+  {
+   "a": "baseControl",
+   "b": "PRnet",
+   "lead_sums": [
+    -146,
+    47,
+    8,
+    60,
+    -52,
+    -39
+   ],
+   "cases": 59,
+   "certified": false,
+   "min_after": "-6605/45548",
+   "min_weights": [
+    129,
+    643,
+    0,
+    0,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "baseReg"
+   ]
+  },
+  {
+   "a": "baseControl",
+   "b": "baseMLP",
+   "lead_sums": [
+    -182,
+    -22,
+    -26,
+    46,
+    17,
+    -7
+   ],
+   "cases": 59,
+   "certified": true,
+   "min_after": "585/5074",
+   "min_weights": [
+    0,
+    0,
+    9,
+    0,
+    163,
+    0
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "baseMLP",
+    "baseReg"
+   ]
+  },
+  {
+   "a": "baseControl",
+   "b": "baseReg",
+   "lead_sums": [
+    -209,
+    -91,
+    -103,
+    94,
+    -101,
+    -79
+   ],
+   "cases": 59,
+   "certified": true,
+   "min_after": "1/4",
+   "min_weights": [
+    0,
+    0,
+    0,
+    375,
+    0,
+    317
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseControl",
+   "b": "trainMean",
+   "lead_sums": [
+    -193,
+    -59,
+    -70,
+    88,
+    -70,
+    -69
+   ],
+   "cases": 59,
+   "certified": true,
+   "min_after": "1/4",
+   "min_weights": [
+    0,
+    0,
+    0,
+    335,
+    0,
+    293
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseMLP",
+   "b": "CPA",
+   "lead_sums": [
+    87,
+    174,
+    142,
+    43,
+    -36,
+    31
+   ],
+   "cases": 59,
+   "certified": true,
+   "min_after": "1647/15812",
+   "min_weights": [
+    0,
+    0,
+    0,
+    0,
+    65,
+    203
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseMLP",
+    "baseReg",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseMLP",
+   "b": "PRnet",
+   "lead_sums": [
+    36,
+    69,
+    34,
+    14,
+    -69,
+    -32
+   ],
+   "cases": 59,
+   "certified": true,
+   "min_after": "3101/23836",
+   "min_weights": [
+    0,
+    187,
+    0,
+    0,
+    0,
+    217
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseMLP",
+    "baseReg",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseMLP",
+   "b": "baseControl",
+   "lead_sums": [
+    182,
+    22,
+    26,
+    -46,
+    -17,
+    7
+   ],
+   "cases": 59,
+   "certified": true,
+   "min_after": "3087/17936",
+   "min_weights": [
+    81,
+    0,
+    0,
+    223,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "baseMLP",
+    "baseReg"
+   ]
+  },
+  {
+   "a": "baseMLP",
+   "b": "baseReg",
+   "lead_sums": [
+    -27,
+    -69,
+    -77,
+    48,
+    -118,
+    -72
+   ],
+   "cases": 59,
+   "certified": true,
+   "min_after": "2177/19588",
+   "min_weights": [
+    0,
+    0,
+    0,
+    531,
+    133,
+    0
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseMLP",
+    "baseReg",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseMLP",
+   "b": "trainMean",
+   "lead_sums": [
+    -11,
+    -37,
+    -44,
+    42,
+    -87,
+    -62
+   ],
+   "cases": 59,
+   "certified": true,
+   "min_after": "1487/15222",
+   "min_weights": [
+    0,
+    0,
+    0,
+    407,
+    109,
+    0
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseMLP",
+    "baseReg",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseReg",
+   "b": "CPA",
+   "lead_sums": [
+    114,
+    243,
+    219,
+    -5,
+    82,
+    103
+   ],
+   "cases": 59,
+   "certified": true,
+   "min_after": "1985/25488",
+   "min_weights": [
+    0,
+    0,
+    0,
+    353,
+    0,
+    79
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseReg"
+   ]
+  },
+  {
+   "a": "baseReg",
+   "b": "PRnet",
+   "lead_sums": [
+    63,
+    138,
+    111,
+    -34,
+    49,
+    40
+   ],
+   "cases": 59,
+   "certified": false,
+   "min_after": "-1043/4366",
+   "min_weights": [
+    0,
+    0,
+    0,
+    101,
+    0,
+    195
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseReg"
+   ]
+  },
+  {
+   "a": "baseReg",
+   "b": "baseControl",
+   "lead_sums": [
+    209,
+    91,
+    103,
+    -94,
+    101,
+    79
+   ],
+   "cases": 59,
+   "certified": false,
+   "min_after": "-817/8732",
+   "min_weights": [
+    0,
+    87,
+    0,
+    61,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "baseReg"
+   ]
+  },
+  {
+   "a": "baseReg",
+   "b": "baseMLP",
+   "lead_sums": [
+    27,
+    69,
+    77,
+    -48,
+    118,
+    72
+   ],
+   "cases": 59,
+   "certified": false,
+   "min_after": "-37/2301",
+   "min_weights": [
+    0,
+    251,
+    0,
+    217,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "baseMLP",
+    "baseReg"
+   ]
+  },
+  {
+   "a": "baseReg",
+   "b": "trainMean",
+   "lead_sums": [
+    16,
+    32,
+    33,
+    -6,
+    31,
+    10
+   ],
+   "cases": 59,
+   "certified": true,
+   "min_after": "559/4956",
+   "min_weights": [
+    0,
+    0,
+    0,
+    0,
+    19,
+    65
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseMLP",
+    "baseReg",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "trainMean",
+   "b": "CPA",
+   "lead_sums": [
+    98,
+    211,
+    186,
+    1,
+    51,
+    93
+   ],
+   "cases": 59,
+   "certified": true,
+   "min_after": "2953/21712",
+   "min_weights": [
+    0,
+    0,
+    0,
+    313,
+    0,
+    55
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseReg",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "trainMean",
+   "b": "PRnet",
+   "lead_sums": [
+    47,
+    106,
+    78,
+    -28,
+    18,
+    30
+   ],
+   "cases": 59,
+   "certified": false,
+   "min_after": "-589/3422",
+   "min_weights": [
+    0,
+    0,
+    0,
+    61,
+    0,
+    171
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseReg",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "trainMean",
+   "b": "baseControl",
+   "lead_sums": [
+    193,
+    59,
+    70,
+    -88,
+    70,
+    69
+   ],
+   "cases": 59,
+   "certified": true,
+   "min_after": "663/11564",
+   "min_weights": [
+    0,
+    137,
+    0,
+    59,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "baseReg",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "trainMean",
+   "b": "baseMLP",
+   "lead_sums": [
+    11,
+    37,
+    44,
+    -42,
+    87,
+    62
+   ],
+   "cases": 59,
+   "certified": true,
+   "min_after": "1251/6136",
+   "min_weights": [
+    89,
+    15,
+    0,
+    0,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseMLP",
+    "baseReg",
+    "trainMean"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+tag,uniform_forced,uniform_onepairs,uniform_trip,uniform_residual,uniform_add,uniform_h2h,uniform_hflip,near_forced,near_onepairs,near_trip,near_residual,near_add,near_h2h,near_hflip,simplex_forced,simplex_onepairs,simplex_trip,simplex_residual,simplex_add,simplex_h2h,simplex_hflip
+cellular_iid_100,0,0,0,3,4,0,0,2,2,2,36,41,13,13,8,34,48,62,132,81,81
+cellular_iid_5000,0,0,0,9,3,2,2,5,6,10,33,40,19,19,14,59,108,0,125,79,79
+cellular_ood_100,0,0,0,7,6,1,1,1,2,2,41,49,15,15,6,33,41,116,164,98,98
+cellular_ood_5000,0,0,0,9,7,2,2,2,4,6,42,43,21,21,13,52,87,0,123,74,74
+chemical_combo_100,0,0,0,1,1,0,0,1,1,1,1,7,3,3,5,9,9,0,21,12,12
+chemical_combo_5000,0,0,0,0,0,0,0,1,1,1,1,4,1,1,4,5,6,0,14,3,3
+chemical_single_100,0,0,0,2,5,1,1,3,3,3,7,27,13,13,7,27,39,10,59,37,37
+chemical_single_5000,0,0,0,7,5,3,3,6,10,17,5,20,11,11,9,21,42,0,45,23,23
+genetic_combo_100,0,0,0,8,4,1,1,0,0,0,68,63,27,27,5,45,65,96,154,89,89
+genetic_combo_5000,0,0,0,11,2,5,5,3,3,3,45,49,25,25,10,31,64,34,115,49,49
+genetic_single_100,0,0,0,12,11,2,2,0,0,0,61,67,31,31,3,21,29,107,132,77,77
+genetic_single_5000,0,0,0,12,0,3,3,1,8,8,39,41,20,20,6,22,37,50,92,37,37
+ae_norman_from_scfoundation,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0
+ae_adamson,0,0,0,1,3,0,0,0,0,0,2,3,0,0,0,0,0,3,5,0,0
+ae_replogle_k562_essential,0,0,0,0,5,0,0,0,0,0,0,9,0,0,0,0,0,2,13,0,0
+ae_replogle_rpe1_essential,0,0,0,0,2,0,0,0,0,0,0,2,0,0,0,0,0,0,6,0,0

@@ -1,0 +1,28 @@
+PASS cellular_iid_100 near: 104/106 exact, 99 all-readers, 19 pair checks
+PASS cellular_iid_100 simplex: 96/152 exact, 61 all-readers, 7055 pair checks
+PASS cellular_iid_5000 near: 91/102 exact, 82 all-readers, 327 pair checks
+PASS cellular_iid_5000 simplex: 83/150 exact, 50 all-readers, 14110 pair checks
+PASS cellular_ood_100 near: 102/103 exact, 94 all-readers, 42 pair checks
+PASS cellular_ood_100 simplex: 116/171 exact, 79 all-readers, 6563 pair checks
+PASS cellular_ood_5000 near: 97/106 exact, 86 all-readers, 341 pair checks
+PASS cellular_ood_5000 simplex: 96/150 exact, 68 all-readers, 8970 pair checks
+PASS chemical_combo_100 near: 15/15 exact, 15 all-readers, 0 pair checks
+PASS chemical_combo_100 simplex: 21/26 exact, 16 all-readers, 50 pair checks
+PASS chemical_combo_5000 near: 15/15 exact, 15 all-readers, 0 pair checks
+PASS chemical_combo_5000 simplex: 21/22 exact, 19 all-readers, 5 pair checks
+PASS chemical_single_100 near: 40/44 exact, 36 all-readers, 24 pair checks
+PASS chemical_single_100 simplex: 37/64 exact, 24 all-readers, 1230 pair checks
+PASS chemical_single_5000 near: 37/43 exact, 33 all-readers, 127 pair checks
+PASS chemical_single_5000 simplex: 42/58 exact, 29 all-readers, 836 pair checks
+PASS genetic_combo_100 near: 104/110 exact, 96 all-readers, 148 pair checks
+Solver discrepancy ('genetic_combo_100', 'simplex'): exact 112/112, separate 86/87
+PASS genetic_combo_100 simplex: 112/166 exact, 87 all-readers, 7913 pair checks
+PASS genetic_combo_5000 near: 83/102 exact, 72 all-readers, 809 pair checks
+PASS genetic_combo_5000 simplex: 93/142 exact, 75 all-readers, 6145 pair checks
+PASS genetic_single_100 near: 101/110 exact, 93 all-readers, 300 pair checks
+PASS genetic_single_100 simplex: 112/149 exact, 91 all-readers, 3411 pair checks
+PASS genetic_single_5000 near: 86/102 exact, 79 all-readers, 749 pair checks
+PASS genetic_single_5000 simplex: 98/130 exact, 88 all-readers, 2887 pair checks
+near {'eligible': 958, 'zero': 742, 'greedy': 875, 'exact': 875, 'ignore_weights': 800, 'edges': 246, 'pairs': 935, 'releases': 972, 'screened_individual_feasibility_problems': 24147, 'individually_feasible_release_directions': 1264, 'tested_release_pairs': 2886, 'feasible_release_pairs': 677, 'edges_at_cap_one': 15}
+simplex {'eligible': 1380, 'zero': 569, 'greedy': 922, 'exact': 927, 'ignore_weights': 687, 'edges': 3685, 'pairs': 16257, 'releases': 972, 'screened_individual_feasibility_problems': 81786, 'individually_feasible_release_directions': 8616, 'tested_release_pairs': 59175, 'feasible_release_pairs': 11812, 'edges_at_cap_one': 378}
+Verified 24 configurations in 3.2 seconds.

@@ -1,0 +1,116 @@
+{
+  "r": 8,
+  "methods": 49,
+  "q": 3000,
+  "seed": 14,
+  "cases": 60000,
+  "reversal_blocks": 25500,
+  "adjacency_threshold": 16500,
+  "order_sha256": "2068f2708de4cd2664cd52f7ff0d1b008ac41176c4ed53f4aeab98c39427dd08",
+  "numpy": "2.2.6",
+  "successes_in_24_relative_orders": [
+    16,
+    16,
+    16
+  ],
+  "log_union_bound": -4.0405619448123975,
+  "weakest_direct_counts": [
+    16687,
+    16646,
+    16649
+  ],
+  "four_endpoint_sets": 211876,
+  "complementary_winner_partitions": 635628,
+  "winner_choices_by_direction_pairing": 1271256,
+  "directed_pairs_checked": 2542512,
+  "minimum_adjacent_blocks": 16646,
+  "maximum_adjacent_blocks": 17362,
+  "minimum_by_partition": [
+    16687,
+    16646,
+    16649
+  ],
+  "weakest_endpoints_zero_based": [
+    [
+      18,
+      27,
+      42,
+      47
+    ],
+    [
+      12,
+      15,
+      21,
+      35
+    ],
+    [
+      24,
+      25,
+      42,
+      43
+    ]
+  ],
+  "eligible_directions": 1176,
+  "failure_windows": [
+    {
+      "winner": 1,
+      "start": "157/435",
+      "end": "170/441",
+      "witness_weight": "53/145",
+      "fixed_entrant_new_lead": "-1277/5800"
+    },
+    {
+      "winner": 7,
+      "start": "157/399",
+      "end": "34/81",
+      "witness_weight": "53/133",
+      "fixed_entrant_new_lead": "-229/1064"
+    },
+    {
+      "winner": 13,
+      "start": "157/363",
+      "end": "170/369",
+      "witness_weight": "53/121",
+      "fixed_entrant_new_lead": "-1013/4840"
+    },
+    {
+      "winner": 19,
+      "start": "157/327",
+      "end": "170/333",
+      "witness_weight": "53/109",
+      "fixed_entrant_new_lead": "-881/4360"
+    },
+    {
+      "winner": 25,
+      "start": "157/291",
+      "end": "170/297",
+      "witness_weight": "53/97",
+      "fixed_entrant_new_lead": "-749/3880"
+    },
+    {
+      "winner": 31,
+      "start": "157/255",
+      "end": "170/261",
+      "witness_weight": "53/85",
+      "fixed_entrant_new_lead": "-617/3400"
+    },
+    {
+      "winner": 37,
+      "start": "157/219",
+      "end": "34/45",
+      "witness_weight": "53/73",
+      "fixed_entrant_new_lead": "-97/584"
+    },
+    {
+      "winner": 43,
+      "start": "157/183",
+      "end": "170/189",
+      "witness_weight": "53/61",
+      "fixed_entrant_new_lead": "-353/2440"
+    }
+  ],
+  "minimum_gap_between_windows": "67/8379",
+  "old_lead": "3/10",
+  "new_lead_upper_bound": "-1/20",
+  "decrease_floor": "7/20"
+}

@@ -1,0 +1,19 @@
+near: 132224 anchor masks, 181 graph edges
+cap1: full=60040, full_additional=57918, coverage_mask_difference=129803, half_coverage_mask_difference=27719, min_solutions=12, min_additional=12, half_tied_exact_intersection=24
+cap1 policy equality (exact, greedy, top): Counter({'0|0|1': 10, '1|1|1': 2})
+cap2: full=11138, full_additional=9016, coverage_mask_difference=124239, half_coverage_mask_difference=27558, min_solutions=45, min_additional=13, half_tied_exact_intersection=23
+cap2 policy equality (exact, greedy, top): Counter({'0|0|1': 8, '1|0|1': 2, '1|1|1': 2})
+cap3: full=2432, full_additional=310, coverage_mask_difference=99395, half_coverage_mask_difference=23996, min_solutions=74, min_additional=25, half_tied_exact_intersection=20
+cap3 policy equality (exact, greedy, top): Counter({'0|0|1': 8, '1|1|1': 3, '1|0|1': 1})
+all: full=2122, full_additional=0, coverage_mask_difference=0, half_coverage_mask_difference=0, min_solutions=113, min_additional=0, half_tied_exact_intersection=30
+all policy equality (exact, greedy, top): Counter({'1|1|1': 12})
+simplex: 132224 anchor masks, 137 graph edges
+cap1: full=3166, full_additional=3069, coverage_mask_difference=131879, half_coverage_mask_difference=27738, min_solutions=12, min_additional=7, half_tied_exact_intersection=2
+cap1 policy equality (exact, greedy, top): Counter({'0|0|1': 11, '1|0|1': 1})
+cap2: full=97, full_additional=0, coverage_mask_difference=129676, half_coverage_mask_difference=27700, min_solutions=43, min_additional=0, half_tied_exact_intersection=9
+cap2 policy equality (exact, greedy, top): Counter({'0|0|1': 9, '1|1|1': 2, '1|0|1': 1})
+cap3: full=97, full_additional=0, coverage_mask_difference=115447, half_coverage_mask_difference=27042, min_solutions=43, min_additional=0, half_tied_exact_intersection=14
+cap3 policy equality (exact, greedy, top): Counter({'0|0|1': 5, '1|1|1': 4, '1|0|1': 2, '0|1|1': 1})
+all: full=97, full_additional=0, coverage_mask_difference=0, half_coverage_mask_difference=0, min_solutions=43, min_additional=0, half_tied_exact_intersection=21
+all policy equality (exact, greedy, top): Counter({'1|1|1': 12})
+Matched all eight saved aggregate rows and appendix validation denominator 77,499.

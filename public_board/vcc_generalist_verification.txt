@@ -1,0 +1,11 @@
+Official values matching Table B1 after rounding: 169
+Official null Spearman #DEG matched to Table B1 zeros: BM_xTVC, BioCai, Cellock Holmes, Shippers, rdbs, vegansnail
+Table B1 rows and criterion ranks reproduced: 26 182
+Table B1 rounded competition ranks {'strict_reversal': 0, 'tie_to_order': 5, 'order_to_tie': 1, 'tie_to_tie': 3, 'same_strict_order': 291}
+Best before cleopatra 60/7 after Lingshu-Cell 61/7 former best after 64/7
+Table B1 rounded midranks {'strict_reversal': 3, 'tie_to_order': 3, 'order_to_tie': 0, 'tie_to_tie': 2, 'same_strict_order': 292}
+Best before cleopatra 60/7 after Lingshu-Cell 61/7 former best after 64/7
+Official full precision plus paper entrant competition ranks {'strict_reversal': 0, 'tie_to_order': 4, 'order_to_tie': 2, 'tie_to_tie': 5, 'same_strict_order': 289}
+Best before cleopatra 60/7 after Lingshu-Cell 61/7 former best after 64/7
+Official full precision plus paper entrant midranks {'strict_reversal': 0, 'tie_to_order': 6, 'order_to_tie': 1, 'tie_to_tie': 3, 'same_strict_order': 290}
+Best before cleopatra 60/7 after Lingshu-Cell 61/7 former best after 64/7

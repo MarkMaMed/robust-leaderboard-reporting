@@ -1,0 +1,100 @@
+{
+  "4": {
+    "dimensions": 4,
+    "checked": 978,
+    "missing": 0,
+    "mismatches": [],
+    "boundary_tuples": 2240160,
+    "feasible_boundary_points": 292124,
+    "scenario_counts": {
+      "primary/1/near": 71,
+      "primary/2/near": 415,
+      "primary/2/simplex": 415,
+      "primary/1/simplex": 71,
+      "correction/1/near": 2,
+      "correction/1/uniform": 2,
+      "correction/1/simplex": 2
+    },
+    "unanchored_sums": {
+      "1/near": [
+        23,
+        12
+      ],
+      "2/near": [
+        48,
+        19
+      ],
+      "2/simplex": [
+        121,
+        33
+      ],
+      "1/simplex": [
+        60,
+        19
+      ]
+    },
+    "correction_sums": {
+      "near": [
+        11,
+        3
+      ],
+      "uniform": [
+        0,
+        0
+      ],
+      "simplex": [
+        16,
+        11
+      ]
+    }
+  },
+  "6": {
+    "dimensions": 6,
+    "checked": 978,
+    "missing": 0,
+    "mismatches": [],
+    "boundary_tuples": 181876039,
+    "feasible_boundary_points": 1643709,
+    "scenario_counts": {
+      "primary/1/near": 71,
+      "primary/1/simplex": 71,
+      "primary/2/near": 415,
+      "primary/2/simplex": 415,
+      "correction/1/near": 2,
+      "correction/1/simplex": 2,
+      "correction/1/uniform": 2
+    },
+    "unanchored_sums": {
+      "1/near": [
+        5,
+        4
+      ],
+      "2/near": [
+        45,
+        15
+      ],
+      "1/simplex": [
+        100,
+        20
+      ],
+      "2/simplex": [
+        123,
+        34
+      ]
+    },
+    "correction_sums": {
+      "near": [
+        1,
+        1
+      ],
+      "simplex": [
+        21,
+        7
+      ],
+      "uniform": [
+        0,
+        0
+      ]
+    }
+  }
+}

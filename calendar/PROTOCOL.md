@@ -1,0 +1,8 @@
+# TabArena release calendar protocol
+Recorded before opening additional release results in this directory.
+
+- Enumerate every consecutive deployment or release snapshot in the provided TabArena commit history dated 2026-12-01 through 2026-12-18 inclusive in UTC, plus the immediate preceding 2026-11-30 snapshot. Preserve same-data, same-day and metadata-only transitions. State the historical coverage and any distinction between deployment and commit timestamps.
+- The two fixed leaderboard views are IID, all tasks, all datasets, no score imputation, with models only in one view and the open roster in the other. Compute or audit the displayed Average Rank at each snapshot. Site Elo is a distinct metric.
+- For successive snapshots track roster entry and exit, task universe and split-count changes, common per-dataset score changes, and metadata-only/no-op changes. Missing input or unresolvable differences will be reported rather than filled or silently dropped.
+- Compare the common displayed model names (subject to explicit identity and eligibility checks). A larger Average Rank is a loss. For each threshold .25, .1 and 0 (sign only) classify each loss with display-rounding bounds, keeping separate guaranteed strict losses, possible losses and exact ties when knowable. Retain all consecutive transitions in denominators; summarize equally by transition and eligible model pair. Audit any eligibility change due to coverage filtering and distinguish it from a model score change.
+- Record source commit hashes and preserve portable extraction or audit code where possible. Use existing read-only material and small range downloads. Do not fetch predictions.

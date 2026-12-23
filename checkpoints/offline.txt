@@ -1,0 +1,19 @@
+Running src/selective
+Running src/sweep
+Running src/endpoint
+Running src/path
+Running src/fixed
+Running proofs/check
+Running proofs/check8
+Running checks/recompute
+Running checks/secondary
+Running src/revoke
+Running explore/create
+Running src/shared
+Running verify/check
+Running verify/summarize
+Running src/limits
+Running coupled/run
+Running src/sparse_joint
+Exact certificates, masks, selected policies, scope and bounded coverage all match.
+PASS

@@ -1,0 +1,38 @@
+{
+  "views": 12,
+  "reentry_replays": 142,
+  "matched_update_rows": 7208,
+  "matched_roster_rows": 1136,
+  "equal_weight_totals": {
+    "1/4 strict": {
+      "replays_with_entry_only_pair": 1,
+      "entry_only_pairs": 1,
+      "up_to_one_exit_pairs": 5
+    },
+    "1/4 weak": {
+      "replays_with_entry_only_pair": 1,
+      "entry_only_pairs": 1,
+      "up_to_one_exit_pairs": 5
+    },
+    "1/10 strict": {
+      "replays_with_entry_only_pair": 2,
+      "entry_only_pairs": 4,
+      "up_to_one_exit_pairs": 98
+    },
+    "1/10 weak": {
+      "replays_with_entry_only_pair": 2,
+      "entry_only_pairs": 4,
+      "up_to_one_exit_pairs": 98
+    }
+  },
+  "default_replay_losses": {
+    "scouter over GEARS": [
+      "586/2181",
+      "-17/727"
+    ],
+    "scouter over scELMo": [
+      "604/2181",
+      "-38/2181"
+    ]
+  }
+}

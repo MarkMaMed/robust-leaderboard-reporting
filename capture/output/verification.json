@@ -1,0 +1,9 @@
+{
+  "observed_decision_rows": 852,
+  "matched_frozen_decision_rows": 852,
+  "independently_checked_event_modes": 588,
+  "independently_checked_fixed_or_one_exception_profiles": 212696,
+  "synthetic_search_checks": 180,
+  "directly_reranked_observed_witnesses": 294,
+  "directly_reranked_template_witnesses": 532
+}

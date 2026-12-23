@@ -1,0 +1,5 @@
+Complete graph on 4 vertices. Checked 64 orientations. 34,041 spacer blocks and 46,937,569,335 stable directions.
+Directly reranked one expanded orientation in all three orders.
+Complete bipartite graph on 6 vertices. Checked 16 orientations. 94,003 spacer blocks and 357,910,031,031 stable directions.
+Cube on 8 vertices. Checked 16 orientations. 200,095 spacer blocks and 1,621,624,907,443 stable directions.
+Petersen graph on 10 vertices. Checked 16 orientations. 365,421 spacer blocks and 5,408,265,517,065 stable directions.

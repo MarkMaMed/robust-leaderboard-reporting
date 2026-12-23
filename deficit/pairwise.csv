@@ -1,0 +1,14 @@
+view,equal_eligible,equal_opposite,equal_tie,eligible,sometimes_opposite,worst_tie,never_positive
+cellular_iid_100,87,0,0,152,81,0,0
+cellular_iid_5000,88,2,0,150,79,0,1
+cellular_ood_100,80,1,0,171,98,0,0
+cellular_ood_5000,83,2,0,150,74,0,1
+chemical_combo_100,14,0,0,26,12,0,0
+chemical_combo_5000,15,0,0,22,3,0,0
+chemical_single_100,32,1,0,64,37,0,1
+chemical_single_5000,35,3,0,58,23,0,1
+genetic_combo_100,81,1,0,166,89,0,0
+genetic_combo_5000,81,5,0,142,49,0,0
+genetic_single_100,79,2,0,149,77,0,1
+genetic_single_5000,75,3,0,130,37,0,1
+total,750,20,0,1380,659,0,6

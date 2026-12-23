@@ -1,0 +1,1538 @@
+{
+ "summary": {
+  "tag": "genetic_single_5000",
+  "n": 2181,
+  "g": 4,
+  "m": 14,
+  "pairs": 130,
+  "fail": 78,
+  "one": 22,
+  "strict": 78,
+  "witness_strict": 78,
+  "forced": 6,
+  "opt": 12,
+  "ties": 9,
+  "greedy": 12,
+  "top_fail": 19,
+  "random_ok": 0.0989010989010989,
+  "rows": 272,
+  "vertices": 640,
+  "total_bad": 14576,
+  "t_cert": 0.00864468514919281,
+  "t_brute": 0.03188154683448374,
+  "axes": 7,
+  "axes_fail": 18,
+  "axes_total": 130,
+  "axes_miss": 48,
+  "near": 8,
+  "near_fail": 43,
+  "near_total": 102,
+  "near_miss": 32,
+  "uniform": 3,
+  "uniform_fail": 12,
+  "uniform_total": 75,
+  "uniform_miss": 68,
+  "1/10": 14,
+  "1/10_fail": 90,
+  "1/10_total": 136,
+  "1/10_miss": 0,
+  "1/2": 9,
+  "1/2_fail": 64,
+  "1/2_total": 121,
+  "1/2_miss": 37,
+  "1": 6,
+  "1_fail": 40,
+  "1_total": 114,
+  "1_miss": 55,
+  "2": 3,
+  "2_fail": 14,
+  "2_total": 100,
+  "2_miss": 69,
+  "mid": 12,
+  "mid_fail": 79,
+  "mid_total": 131,
+  "mid_miss": 0
+ },
+ "names": [
+  "AttentionPert",
+  "GEARS",
+  "GeneCompass",
+  "GenePert",
+  "baseControl",
+  "baseMLP",
+  "baseReg",
+  "biolord",
+  "linearModel",
+  "scELMo",
+  "scFoundation",
+  "scGPT",
+  "scouter",
+  "trainMean"
+ ],
+ "criteria": [
+  "Rank_pcc",
+  "Rank_edistance",
+  "Rank_mse",
+  "Rank_sym"
+ ],
+ "forced": [
+  "GenePert",
+  "baseMLP",
+  "baseReg",
+  "linearModel",
+  "scouter",
+  "trainMean"
+ ],
+ "anchor": [
+  "AttentionPert",
+  "GEARS",
+  "GeneCompass",
+  "GenePert",
+  "baseControl",
+  "baseMLP",
+  "baseReg",
+  "biolord",
+  "linearModel",
+  "scFoundation",
+  "scouter",
+  "trainMean"
+ ],
+ "greedy": [
+  "GEARS",
+  "GeneCompass",
+  "GenePert",
+  "baseControl",
+  "baseMLP",
+  "baseReg",
+  "biolord",
+  "linearModel",
+  "scELMo",
+  "scGPT",
+  "scouter",
+  "trainMean"
+ ],
+ "top": [
+  "AttentionPert",
+  "GEARS",
+  "GeneCompass",
+  "GenePert",
+  "baseControl",
+  "baseReg",
+  "biolord",
+  "linearModel",
+  "scELMo",
+  "scGPT",
+  "scouter",
+  "trainMean"
+ ],
+ "witnesses": [
+  {
+   "a": "AttentionPert",
+   "b": "GeneCompass",
+   "d": 5,
+   "drop": [
+    "trainMean",
+    "linearModel",
+    "baseControl",
+    "biolord",
+    "GenePert"
+   ],
+   "weight": [
+    1927,
+    9297,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.005364601562839569
+  },
+  {
+   "a": "AttentionPert",
+   "b": "baseControl",
+   "d": 2,
+   "drop": [
+    "scFoundation",
+    "baseMLP"
+   ],
+   "weight": [
+    36077,
+    0,
+    0,
+    41423
+   ],
+   "before": 0.25,
+   "after": -0.06850193015929361
+  },
+  {
+   "a": "AttentionPert",
+   "b": "baseMLP",
+   "d": 2,
+   "drop": [
+    "baseReg",
+    "GeneCompass"
+   ],
+   "weight": [
+    3513,
+    0,
+    0,
+    25883
+   ],
+   "before": 0.25,
+   "after": -0.07941415516644477
+  },
+  {
+   "a": "AttentionPert",
+   "b": "baseReg",
+   "d": 4,
+   "drop": [
+    "biolord",
+    "linearModel",
+    "GeneCompass",
+    "trainMean"
+   ],
+   "weight": [
+    0,
+    15109,
+    0,
+    20559
+   ],
+   "before": 0.25,
+   "after": -0.002206926201115931
+  },
+  {
+   "a": "AttentionPert",
+   "b": "scELMo",
+   "d": 7,
+   "drop": [
+    "trainMean",
+    "biolord",
+    "GenePert",
+    "linearModel",
+    "GEARS",
+    "GeneCompass",
+    "baseControl"
+   ],
+   "weight": [
+    1303,
+    3605,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.016574853508125858
+  },
+  {
+   "a": "AttentionPert",
+   "b": "scGPT",
+   "d": 1,
+   "drop": [
+    "baseMLP"
+   ],
+   "weight": [
+    58759,
+    38449,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.03637238069287916
+  },
+  {
+   "a": "AttentionPert",
+   "b": "scouter",
+   "d": 1,
+   "drop": [
+    "baseMLP"
+   ],
+   "weight": [
+    0,
+    26865,
+    54287,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.05683907689834924
+  },
+  {
+   "a": "GEARS",
+   "b": "baseControl",
+   "d": 2,
+   "drop": [
+    "scFoundation",
+    "baseMLP"
+   ],
+   "weight": [
+    12107,
+    0,
+    0,
+    13497
+   ],
+   "before": 0.25,
+   "after": -0.11007573753556532
+  },
+  {
+   "a": "GEARS",
+   "b": "baseMLP",
+   "d": 2,
+   "drop": [
+    "baseReg",
+    "scELMo"
+   ],
+   "weight": [
+    3757,
+    0,
+    0,
+    24951
+   ],
+   "before": 0.25,
+   "after": -0.05181384289834618
+  },
+  {
+   "a": "GEARS",
+   "b": "baseReg",
+   "d": 5,
+   "drop": [
+    "biolord",
+    "AttentionPert",
+    "linearModel",
+    "scELMo",
+    "GenePert"
+   ],
+   "weight": [
+    0,
+    15353,
+    0,
+    17799
+   ],
+   "before": 0.25,
+   "after": -0.021955780574246873
+  },
+  {
+   "a": "GEARS",
+   "b": "scGPT",
+   "d": 1,
+   "drop": [
+    "baseMLP"
+   ],
+   "weight": [
+    55999,
+    39381,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.053883330069283426
+  },
+  {
+   "a": "GEARS",
+   "b": "scouter",
+   "d": 1,
+   "drop": [
+    "baseMLP"
+   ],
+   "weight": [
+    51527,
+    23229,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.009699487808222374
+  },
+  {
+   "a": "GeneCompass",
+   "b": "baseControl",
+   "d": 2,
+   "drop": [
+    "scFoundation",
+    "baseMLP"
+   ],
+   "weight": [
+    36641,
+    0,
+    0,
+    48539
+   ],
+   "before": 0.25,
+   "after": -0.08028576968221891
+  },
+  {
+   "a": "GeneCompass",
+   "b": "baseMLP",
+   "d": 2,
+   "drop": [
+    "baseReg",
+    "GEARS"
+   ],
+   "weight": [
+    4077,
+    0,
+    0,
+    32999
+   ],
+   "before": 0.25,
+   "after": -0.0543548998008428
+  },
+  {
+   "a": "GeneCompass",
+   "b": "baseReg",
+   "d": 5,
+   "drop": [
+    "biolord",
+    "GEARS",
+    "AttentionPert",
+    "scELMo",
+    "linearModel"
+   ],
+   "weight": [
+    0,
+    15673,
+    0,
+    16451
+   ],
+   "before": 0.25,
+   "after": -0.03055373004116157
+  },
+  {
+   "a": "GeneCompass",
+   "b": "scGPT",
+   "d": 1,
+   "drop": [
+    "baseMLP"
+   ],
+   "weight": [
+    54651,
+    31333,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.02774353634690915
+  },
+  {
+   "a": "GeneCompass",
+   "b": "scouter",
+   "d": 1,
+   "drop": [
+    "baseMLP"
+   ],
+   "weight": [
+    0,
+    31149,
+    50179,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.10573712389916565
+  },
+  {
+   "a": "GeneCompass",
+   "b": "trainMean",
+   "d": 6,
+   "drop": [
+    "AttentionPert",
+    "linearModel",
+    "scELMo",
+    "GenePert",
+    "baseMLP",
+    "GEARS"
+   ],
+   "weight": [
+    21009,
+    479,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.012012846682733128
+  },
+  {
+   "a": "GenePert",
+   "b": "scGPT",
+   "d": 2,
+   "drop": [
+    "baseMLP",
+    "baseControl"
+   ],
+   "weight": [
+    26285,
+    7083,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.04381744223971307
+  },
+  {
+   "a": "GenePert",
+   "b": "scouter",
+   "d": 3,
+   "drop": [
+    "baseMLP",
+    "baseReg",
+    "baseControl"
+   ],
+   "weight": [
+    74383,
+    5097,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.03624316885985407
+  },
+  {
+   "a": "baseControl",
+   "b": "AttentionPert",
+   "d": 3,
+   "drop": [
+    "biolord",
+    "GenePert",
+    "linearModel"
+   ],
+   "weight": [
+    6343,
+    0,
+    0,
+    9157
+   ],
+   "before": 0.25,
+   "after": -0.03322264128618124
+  },
+  {
+   "a": "baseControl",
+   "b": "GEARS",
+   "d": 3,
+   "drop": [
+    "biolord",
+    "GenePert",
+    "linearModel"
+   ],
+   "weight": [
+    10653,
+    0,
+    0,
+    14951
+   ],
+   "before": 0.25,
+   "after": -0.06840146910791177
+  },
+  {
+   "a": "baseControl",
+   "b": "GeneCompass",
+   "d": 3,
+   "drop": [
+    "biolord",
+    "GenePert",
+    "linearModel"
+   ],
+   "weight": [
+    32279,
+    0,
+    0,
+    52901
+   ],
+   "before": 0.25,
+   "after": -0.029970758581309973
+  },
+  {
+   "a": "baseControl",
+   "b": "baseMLP",
+   "d": 3,
+   "drop": [
+    "baseReg",
+    "GeneCompass",
+    "scELMo"
+   ],
+   "weight": [
+    46691,
+    17721,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.06638163629293461
+  },
+  {
+   "a": "baseControl",
+   "b": "baseReg",
+   "d": 2,
+   "drop": [
+    "biolord",
+    "GenePert"
+   ],
+   "weight": [
+    24663,
+    37457,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.009523601802489628
+  },
+  {
+   "a": "baseControl",
+   "b": "biolord",
+   "d": 3,
+   "drop": [
+    "GenePert",
+    "trainMean",
+    "linearModel"
+   ],
+   "weight": [
+    691,
+    0,
+    0,
+    55241
+   ],
+   "before": 0.25,
+   "after": -0.035731653977025817
+  },
+  {
+   "a": "baseControl",
+   "b": "scELMo",
+   "d": 3,
+   "drop": [
+    "biolord",
+    "GenePert",
+    "GeneCompass"
+   ],
+   "weight": [
+    5407,
+    47209,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.008226324950919997
+  },
+  {
+   "a": "baseControl",
+   "b": "scFoundation",
+   "d": 7,
+   "drop": [
+    "baseReg",
+    "scELMo",
+    "GEARS",
+    "GeneCompass",
+    "biolord",
+    "linearModel",
+    "AttentionPert"
+   ],
+   "weight": [
+    51319,
+    0,
+    4893,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.017106271199098792
+  },
+  {
+   "a": "baseControl",
+   "b": "scGPT",
+   "d": 1,
+   "drop": [
+    "baseMLP"
+   ],
+   "weight": [
+    0,
+    36965,
+    62863,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.06807122280583952
+  },
+  {
+   "a": "baseControl",
+   "b": "scouter",
+   "d": 1,
+   "drop": [
+    "baseMLP"
+   ],
+   "weight": [
+    0,
+    24545,
+    58391,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.0020502487635461284
+  },
+  {
+   "a": "baseMLP",
+   "b": "baseControl",
+   "d": 3,
+   "drop": [
+    "scFoundation",
+    "scouter",
+    "trainMean"
+   ],
+   "weight": [
+    51053,
+    13359,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.006447226777710192
+  },
+  {
+   "a": "baseMLP",
+   "b": "scELMo",
+   "d": 2,
+   "drop": [
+    "GenePert",
+    "linearModel"
+   ],
+   "weight": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "before": 0.2691425951398441,
+   "after": -0.012379642365887207
+  },
+  {
+   "a": "baseMLP",
+   "b": "scGPT",
+   "d": 1,
+   "drop": [
+    "scouter"
+   ],
+   "weight": [
+    13991,
+    66513,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.2772835469417498
+  },
+  {
+   "a": "baseReg",
+   "b": "AttentionPert",
+   "d": 3,
+   "drop": [
+    "baseMLP",
+    "scouter",
+    "scFoundation"
+   ],
+   "weight": [
+    0,
+    10747,
+    0,
+    24921
+   ],
+   "before": 0.25,
+   "after": -0.01494915126647877
+  },
+  {
+   "a": "baseReg",
+   "b": "GEARS",
+   "d": 5,
+   "drop": [
+    "baseMLP",
+    "scouter",
+    "scGPT",
+    "baseControl",
+    "scFoundation"
+   ],
+   "weight": [
+    0,
+    10991,
+    0,
+    22161
+   ],
+   "before": 0.25,
+   "after": -0.021498948779296097
+  },
+  {
+   "a": "baseReg",
+   "b": "GeneCompass",
+   "d": 4,
+   "drop": [
+    "baseMLP",
+    "scouter",
+    "scGPT",
+    "baseControl"
+   ],
+   "weight": [
+    0,
+    11311,
+    0,
+    20813
+   ],
+   "before": 0.25,
+   "after": -0.013245612727983054
+  },
+  {
+   "a": "baseReg",
+   "b": "baseControl",
+   "d": 1,
+   "drop": [
+    "baseMLP"
+   ],
+   "weight": [
+    5805,
+    6619,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.0037057219863759275
+  },
+  {
+   "a": "baseReg",
+   "b": "scELMo",
+   "d": 5,
+   "drop": [
+    "baseMLP",
+    "scouter",
+    "scGPT",
+    "baseControl",
+    "scFoundation"
+   ],
+   "weight": [
+    0,
+    11763,
+    0,
+    21437
+   ],
+   "before": 0.25,
+   "after": -0.022004137595775124
+  },
+  {
+   "a": "baseReg",
+   "b": "scGPT",
+   "d": 1,
+   "drop": [
+    "baseMLP"
+   ],
+   "weight": [
+    36019,
+    46777,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.22301923296602186
+  },
+  {
+   "a": "baseReg",
+   "b": "scouter",
+   "d": 1,
+   "drop": [
+    "baseMLP"
+   ],
+   "weight": [
+    31547,
+    30625,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.1943468391352112
+  },
+  {
+   "a": "biolord",
+   "b": "baseControl",
+   "d": 4,
+   "drop": [
+    "baseReg",
+    "GEARS",
+    "scELMo",
+    "baseMLP"
+   ],
+   "weight": [
+    813,
+    50879,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.004790223459851766
+  },
+  {
+   "a": "biolord",
+   "b": "scGPT",
+   "d": 1,
+   "drop": [
+    "baseMLP"
+   ],
+   "weight": [
+    0,
+    32233,
+    64231,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.05935705434584135
+  },
+  {
+   "a": "biolord",
+   "b": "scouter",
+   "d": 1,
+   "drop": [
+    "baseReg"
+   ],
+   "weight": [
+    0,
+    19813,
+    59759,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.01072261703276214
+  },
+  {
+   "a": "biolord",
+   "b": "trainMean",
+   "d": 4,
+   "drop": [
+    "scGPT",
+    "AttentionPert",
+    "scELMo",
+    "GenePert"
+   ],
+   "weight": [
+    11661,
+    0,
+    2819,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.007250367944148485
+  },
+  {
+   "a": "linearModel",
+   "b": "biolord",
+   "d": 6,
+   "drop": [
+    "trainMean",
+    "baseMLP",
+    "baseReg",
+    "GEARS",
+    "baseControl",
+    "AttentionPert"
+   ],
+   "weight": [
+    7919,
+    913,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.011797321980344078
+  },
+  {
+   "a": "linearModel",
+   "b": "scGPT",
+   "d": 2,
+   "drop": [
+    "baseMLP",
+    "baseControl"
+   ],
+   "weight": [
+    74331,
+    27725,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.1147993089678233
+  },
+  {
+   "a": "linearModel",
+   "b": "scouter",
+   "d": 2,
+   "drop": [
+    "baseMLP",
+    "baseReg"
+   ],
+   "weight": [
+    69859,
+    11573,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.03596339642364085
+  },
+  {
+   "a": "scELMo",
+   "b": "baseControl",
+   "d": 2,
+   "drop": [
+    "scFoundation",
+    "baseMLP"
+   ],
+   "weight": [
+    5299,
+    0,
+    0,
+    6121
+   ],
+   "before": 0.25,
+   "after": -0.10154651178663686
+  },
+  {
+   "a": "scELMo",
+   "b": "baseMLP",
+   "d": 2,
+   "drop": [
+    "baseReg",
+    "AttentionPert"
+   ],
+   "weight": [
+    647,
+    0,
+    0,
+    3901
+   ],
+   "before": 0.25,
+   "after": -0.02835342973638568
+  },
+  {
+   "a": "scELMo",
+   "b": "baseReg",
+   "d": 5,
+   "drop": [
+    "AttentionPert",
+    "biolord",
+    "linearModel",
+    "GEARS",
+    "GeneCompass"
+   ],
+   "weight": [
+    0,
+    645,
+    0,
+    683
+   ],
+   "before": 0.25,
+   "after": -0.024436121376841615
+  },
+  {
+   "a": "scELMo",
+   "b": "scGPT",
+   "d": 1,
+   "drop": [
+    "baseMLP"
+   ],
+   "weight": [
+    2211,
+    1481,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.05119449813542845
+  },
+  {
+   "a": "scELMo",
+   "b": "scouter",
+   "d": 1,
+   "drop": [
+    "baseMLP"
+   ],
+   "weight": [
+    50803,
+    20873,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.002338513785313241
+  },
+  {
+   "a": "scGPT",
+   "b": "AttentionPert",
+   "d": 1,
+   "drop": [
+    "GenePert"
+   ],
+   "weight": [
+    0,
+    2047,
+    0,
+    63121
+   ],
+   "before": 0.25,
+   "after": -0.020670751393668033
+  },
+  {
+   "a": "scGPT",
+   "b": "GEARS",
+   "d": 1,
+   "drop": [
+    "GenePert"
+   ],
+   "weight": [
+    0,
+    2291,
+    0,
+    60361
+   ],
+   "before": 0.25,
+   "after": -0.024391848213590216
+  },
+  {
+   "a": "scGPT",
+   "b": "GeneCompass",
+   "d": 1,
+   "drop": [
+    "GenePert"
+   ],
+   "weight": [
+    0,
+    2611,
+    0,
+    59013
+   ],
+   "before": 0.25,
+   "after": -0.01939282961561925
+  },
+  {
+   "a": "scGPT",
+   "b": "GenePert",
+   "d": 3,
+   "drop": [
+    "linearModel",
+    "trainMean",
+    "scouter"
+   ],
+   "weight": [
+    40013,
+    0,
+    0,
+    16887
+   ],
+   "before": 0.25,
+   "after": -0.012224499975422827
+  },
+  {
+   "a": "scGPT",
+   "b": "baseControl",
+   "d": 2,
+   "drop": [
+    "scFoundation",
+    "trainMean"
+   ],
+   "weight": [
+    67225,
+    77691,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.10042886992896795
+  },
+  {
+   "a": "scGPT",
+   "b": "baseMLP",
+   "d": 2,
+   "drop": [
+    "linearModel",
+    "trainMean"
+   ],
+   "weight": [
+    18353,
+    62151,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.040904480817160915
+  },
+  {
+   "a": "scGPT",
+   "b": "baseReg",
+   "d": 1,
+   "drop": [
+    "GenePert"
+   ],
+   "weight": [
+    10881,
+    0,
+    0,
+    42415
+   ],
+   "before": 0.25,
+   "after": -0.010286232343383146
+  },
+  {
+   "a": "scGPT",
+   "b": "biolord",
+   "d": 1,
+   "drop": [
+    "trainMean"
+   ],
+   "weight": [
+    0,
+    0,
+    28977,
+    27871
+   ],
+   "before": 0.25,
+   "after": -0.008702260380666486
+  },
+  {
+   "a": "scGPT",
+   "b": "linearModel",
+   "d": 2,
+   "drop": [
+    "GenePert",
+    "trainMean"
+   ],
+   "weight": [
+    37477,
+    0,
+    0,
+    23363
+   ],
+   "before": 0.25,
+   "after": -0.027621159490802915
+  },
+  {
+   "a": "scGPT",
+   "b": "scELMo",
+   "d": 1,
+   "drop": [
+    "GenePert"
+   ],
+   "weight": [
+    0,
+    1021,
+    0,
+    19879
+   ],
+   "before": 0.25,
+   "after": -0.023924695445002402
+  },
+  {
+   "a": "scGPT",
+   "b": "scouter",
+   "d": 4,
+   "drop": [
+    "trainMean",
+    "linearModel",
+    "baseReg",
+    "GenePert"
+   ],
+   "weight": [
+    675,
+    0,
+    0,
+    4657
+   ],
+   "before": 0.25,
+   "after": -0.028312012666165166
+  },
+  {
+   "a": "scGPT",
+   "b": "trainMean",
+   "d": 2,
+   "drop": [
+    "linearModel",
+    "GenePert"
+   ],
+   "weight": [
+    25947,
+    9877,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.08884305030718215
+  },
+  {
+   "a": "scouter",
+   "b": "AttentionPert",
+   "d": 2,
+   "drop": [
+    "GenePert",
+    "scGPT"
+   ],
+   "weight": [
+    58649,
+    17935,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.023113912720578132
+  },
+  {
+   "a": "scouter",
+   "b": "GEARS",
+   "d": 2,
+   "drop": [
+    "GenePert",
+    "linearModel"
+   ],
+   "weight": [
+    55889,
+    18867,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.06191662416863259
+  },
+  {
+   "a": "scouter",
+   "b": "GeneCompass",
+   "d": 2,
+   "drop": [
+    "GenePert",
+    "scGPT"
+   ],
+   "weight": [
+    54541,
+    10819,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.04462451673151402
+  },
+  {
+   "a": "scouter",
+   "b": "GenePert",
+   "d": 4,
+   "drop": [
+    "scGPT",
+    "biolord",
+    "linearModel",
+    "AttentionPert"
+   ],
+   "weight": [
+    15749,
+    147,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.0002879214666076863
+  },
+  {
+   "a": "scouter",
+   "b": "baseControl",
+   "d": 2,
+   "drop": [
+    "scFoundation",
+    "trainMean"
+   ],
+   "weight": [
+    62753,
+    61539,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.03644436310093935
+  },
+  {
+   "a": "scouter",
+   "b": "baseMLP",
+   "d": 3,
+   "drop": [
+    "GenePert",
+    "linearModel",
+    "baseReg"
+   ],
+   "weight": [
+    4627,
+    15333,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.07641151169831639
+  },
+  {
+   "a": "scouter",
+   "b": "baseReg",
+   "d": 2,
+   "drop": [
+    "GenePert",
+    "linearModel"
+   ],
+   "weight": [
+    35909,
+    26263,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.11634822777815094
+  },
+  {
+   "a": "scouter",
+   "b": "biolord",
+   "d": 2,
+   "drop": [
+    "GenePert",
+    "trainMean"
+   ],
+   "weight": [
+    29133,
+    0,
+    0,
+    8479
+   ],
+   "before": 0.25,
+   "after": -0.01267851436879847
+  },
+  {
+   "a": "scouter",
+   "b": "linearModel",
+   "d": 2,
+   "drop": [
+    "scGPT",
+    "GenePert"
+   ],
+   "weight": [
+    74221,
+    7211,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.07031648395148213
+  },
+  {
+   "a": "scouter",
+   "b": "scELMo",
+   "d": 2,
+   "drop": [
+    "GenePert",
+    "linearModel"
+   ],
+   "weight": [
+    5015,
+    1501,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.04684648855045627
+  },
+  {
+   "a": "scouter",
+   "b": "trainMean",
+   "d": 2,
+   "drop": [
+    "GenePert",
+    "scGPT"
+   ],
+   "weight": [
+    73369,
+    13479,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.06914869601370718
+  },
+  {
+   "a": "trainMean",
+   "b": "GeneCompass",
+   "d": 6,
+   "drop": [
+    "biolord",
+    "baseControl",
+    "baseReg",
+    "GEARS",
+    "GenePert",
+    "scFoundation"
+   ],
+   "weight": [
+    16647,
+    4841,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.0009206592984903466
+  },
+  {
+   "a": "trainMean",
+   "b": "scGPT",
+   "d": 2,
+   "drop": [
+    "baseMLP",
+    "baseControl"
+   ],
+   "weight": [
+    24493,
+    11331,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.1628405973346898
+  },
+  {
+   "a": "trainMean",
+   "b": "scouter",
+   "d": 2,
+   "drop": [
+    "baseMLP",
+    "baseControl"
+   ],
+   "weight": [
+    69007,
+    17841,
+    0,
+    0
+   ],
+   "before": 0.25,
+   "after": -0.09354549190824353
+  }
+ ],
+ "meta": {
+  "tag": "genetic_single_5000",
+  "rows": 32715,
+  "dropped": 0,
+  "err": 0.0,
+  "rank_diff": 0,
+  "cpa_cases": 2181,
+  "rowchanges": 75191,
+  "before": [
+   68562,
+   70110,
+   68885,
+   42765,
+   69348,
+   99422,
+   79290,
+   55017,
+   47438,
+   70168,
+   119235,
+   66790,
+   73189,
+   49311
+  ],
+  "after": [
+   63678,
+   65373,
+   64138,
+   38215,
+   64499,
+   94222,
+   74691,
+   50427,
+   42873,
+   65425,
+   110960,
+   59513,
+   65577,
+   44748
+  ]
+ }
+}

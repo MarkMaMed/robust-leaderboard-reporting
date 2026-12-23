@@ -1,0 +1,96 @@
+[
+ {
+  "tag": "genetic_single_100",
+  "space": "simplex",
+  "first": "scGPT",
+  "second": "AttentionPert",
+  "w": [
+   63449,
+   24327,
+   0,
+   0,
+   0,
+   0
+  ],
+  "before": "1/4",
+  "after": "-987595/63813152"
+ },
+ {
+  "tag": "genetic_single_100",
+  "space": "simplex",
+  "first": "scGPT",
+  "second": "GEARS",
+  "w": [
+   58433,
+   30771,
+   0,
+   0,
+   0,
+   0
+  ],
+  "before": "1/4",
+  "after": "-1478929/97276962"
+ },
+ {
+  "tag": "genetic_single_100",
+  "space": "simplex",
+  "first": "scGPT",
+  "second": "GeneCompass",
+  "w": [
+   61661,
+   23979,
+   0,
+   0,
+   0,
+   0
+  ],
+  "before": "1/4",
+  "after": "-380923/46695210"
+ },
+ {
+  "tag": "genetic_single_100",
+  "space": "simplex",
+  "first": "scGPT",
+  "second": "baseReg",
+  "w": [
+   51893,
+   32003,
+   0,
+   0,
+   0,
+   0
+  ],
+  "before": "1/4",
+  "after": "-2239843/60992392"
+ },
+ {
+  "tag": "genetic_single_100",
+  "space": "simplex",
+  "first": "scGPT",
+  "second": "scELMo",
+  "w": [
+   60257,
+   27847,
+   0,
+   0,
+   0,
+   0
+  ],
+  "before": "1/4",
+  "after": "-2975783/96077412"
+ },
+ {
+  "tag": "genetic_single_5000",
+  "space": "simplex",
+  "first": "scFoundation",
+  "second": "baseControl",
+  "w": [
+   71393,
+   0,
+   0,
+   531
+  ],
+  "before": "1/4",
+  "after": "-39458525/156866244"
+ }
+]

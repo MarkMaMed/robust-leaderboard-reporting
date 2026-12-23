@@ -1,0 +1,3 @@
+view,cases,datasets,methods,criteria,exception_budget,mode,support,support_size,labeled_paths,exact_sink_set_verified,complete,dag_vertices,dag_arcs,completed_layers,state_records,transition_attempts,peak_node_records,peak_completed_layer_records,last_layer_records,sink_records,propagation_ms,enumeration_ms
+genetic_single_100,2181,9,14,6,3,paper,Rank_pcc|Rank_edistance|Rank_mse|Rank_deg,4,2670500,True,True,422,4802,10,6751431,6751430,2670500,2670500,2670500,2670500,1535.7,880.677
+cellular_iid_100,217,12,14,6,3,paper,Rank_pcc|Rank_edistance|Rank_mse|Rank_deg,4,6925114,True,True,590,6608,13,22683025,22683024,6925114,6925114,6925114,6925114,6185.02,3202.82

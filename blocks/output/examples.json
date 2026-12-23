@@ -1,0 +1,1232 @@
+[
+  {
+    "tag": "cellular_iid_100",
+    "case_count": 217,
+    "exception_dataset": "KaggleCrossPatient",
+    "default_template": "baseMLP",
+    "exception_template": "baseReg",
+    "criteria": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights": [
+      1,
+      0,
+      0,
+      0,
+      32,
+      0
+    ],
+    "in_fixed_list": true,
+    "comparisons": [
+      [
+        "SCREEN",
+        "baseMLP"
+      ],
+      [
+        "scPreGAN",
+        "baseReg"
+      ]
+    ],
+    "original": [
+      "212/651",
+      "604/2387"
+    ],
+    "post": [
+      "-233/2387",
+      "-8/7161"
+    ],
+    "exception_count": 30
+  },
+  {
+    "tag": "cellular_iid_100",
+    "case_count": 217,
+    "exception_dataset": "Parekh",
+    "default_template": "SCREEN",
+    "exception_template": "trainMean",
+    "criteria": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights": [
+      0,
+      0,
+      0,
+      26,
+      0,
+      23
+    ],
+    "in_fixed_list": true,
+    "comparisons": [
+      [
+        "baseMLP",
+        "trainMean"
+      ],
+      [
+        "scVIDR",
+        "SCREEN"
+      ]
+    ],
+    "original": [
+      "2686/10633",
+      "3327/10633"
+    ],
+    "post": [
+      "-9/10633",
+      "-1373/10633"
+    ],
+    "exception_count": 30
+  },
+  {
+    "tag": "cellular_iid_100",
+    "case_count": 217,
+    "exception_dataset": "KaggleCrossPatient",
+    "default_template": "trainMean",
+    "exception_template": "scPreGAN",
+    "criteria": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights": [
+      0,
+      1655,
+      0,
+      0,
+      5477,
+      0
+    ],
+    "in_fixed_list": true,
+    "comparisons": [
+      [
+        "SCREEN",
+        "trainMean"
+      ],
+      [
+        "biolord",
+        "scPreGAN"
+      ]
+    ],
+    "original": [
+      "483103/1547644",
+      "1/4"
+    ],
+    "post": [
+      "-45343/1547644",
+      "-8349/1547644"
+    ],
+    "exception_count": 30
+  },
+  {
+    "tag": "cellular_iid_5000",
+    "case_count": 217,
+    "exception_dataset": "KaggleCrossPatient",
+    "default_template": "baseControl",
+    "exception_template": "trainMean",
+    "criteria": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights": [
+      929,
+      2839,
+      0,
+      0
+    ],
+    "in_fixed_list": true,
+    "comparisons": [
+      [
+        "CellOT",
+        "trainMean"
+      ],
+      [
+        "scGen",
+        "baseControl"
+      ]
+    ],
+    "original": [
+      "1/4",
+      "95393/204414"
+    ],
+    "post": [
+      "-1154/102207",
+      "-495/272552"
+    ],
+    "exception_count": 30
+  },
+  {
+    "tag": "cellular_iid_5000",
+    "case_count": 217,
+    "exception_dataset": "McFarland",
+    "default_template": "scPRAM",
+    "exception_template": "SCREEN",
+    "criteria": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights": [
+      0,
+      3499,
+      0,
+      929
+    ],
+    "in_fixed_list": true,
+    "comparisons": [
+      [
+        "CellOT",
+        "scPRAM"
+      ],
+      [
+        "CellOT",
+        "trainMean"
+      ]
+    ],
+    "original": [
+      "468245/960876",
+      "1/4"
+    ],
+    "post": [
+      "-1853/160146",
+      "-283/960876"
+    ],
+    "exception_count": 42
+  },
+  {
+    "tag": "cellular_iid_5000",
+    "case_count": 217,
+    "exception_dataset": "sciplex3",
+    "default_template": "scPRAM",
+    "exception_template": "CellOT",
+    "criteria": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights": [
+      0,
+      5671,
+      0,
+      1245
+    ],
+    "in_fixed_list": true,
+    "comparisons": [
+      [
+        "CellOT",
+        "scPRAM"
+      ],
+      [
+        "scGen",
+        "baseControl"
+      ]
+    ],
+    "original": [
+      "1/4",
+      "386523/1500772"
+    ],
+    "post": [
+      "-277383/1500772",
+      "-761/1500772"
+    ],
+    "exception_count": 27
+  },
+  {
+    "tag": "cellular_ood_100",
+    "case_count": 215,
+    "exception_dataset": "McFarland",
+    "default_template": "biolord",
+    "exception_template": "CellOT",
+    "criteria": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights": [
+      0,
+      9,
+      0,
+      13,
+      0,
+      0
+    ],
+    "in_fixed_list": true,
+    "comparisons": [
+      [
+        "SCREEN",
+        "CellOT"
+      ],
+      [
+        "baseMLP",
+        "biolord"
+      ]
+    ],
+    "original": [
+      "14/55",
+      "1359/4730"
+    ],
+    "post": [
+      "-14/2365",
+      "-93/2365"
+    ],
+    "exception_count": 42
+  },
+  {
+    "tag": "cellular_ood_100",
+    "case_count": 215,
+    "exception_dataset": "Haber",
+    "default_template": "baseMLP",
+    "exception_template": "SCREEN",
+    "criteria": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights": [
+      0,
+      0,
+      0,
+      41,
+      0,
+      20
+    ],
+    "in_fixed_list": true,
+    "comparisons": [
+      [
+        "biolord",
+        "baseMLP"
+      ],
+      [
+        "inVAE",
+        "SCREEN"
+      ]
+    ],
+    "original": [
+      "5068/13115",
+      "3302/13115"
+    ],
+    "post": [
+      "-1684/13115",
+      "-168/13115"
+    ],
+    "exception_count": 24
+  },
+  {
+    "tag": "cellular_ood_100",
+    "case_count": 215,
+    "exception_dataset": "Haber",
+    "default_template": "baseMLP",
+    "exception_template": "SCREEN",
+    "criteria": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights": [
+      0,
+      0,
+      0,
+      755,
+      0,
+      429
+    ],
+    "in_fixed_list": false,
+    "comparisons": [
+      [
+        "CellOT",
+        "SCREEN"
+      ],
+      [
+        "scDisInFact",
+        "baseMLP"
+      ]
+    ],
+    "original": [
+      "1/4",
+      "20889/63640"
+    ],
+    "post": [
+      "-1151/127280",
+      "-4409/25456"
+    ],
+    "exception_count": 24
+  },
+  {
+    "tag": "cellular_ood_5000",
+    "case_count": 217,
+    "exception_dataset": "KaggleCrossCell",
+    "default_template": "scPreGAN",
+    "exception_template": "CellOT",
+    "criteria": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights": [
+      0,
+      0,
+      9,
+      19
+    ],
+    "in_fixed_list": true,
+    "comparisons": [
+      [
+        "scDisInFact",
+        "CellOT"
+      ],
+      [
+        "scPRAM",
+        "scPreGAN"
+      ]
+    ],
+    "original": [
+      "1529/6076",
+      "447/868"
+    ],
+    "post": [
+      "-1/868",
+      "-121/1519"
+    ],
+    "exception_count": 24
+  },
+  {
+    "tag": "cellular_ood_5000",
+    "case_count": 217,
+    "exception_dataset": "KaggleCrossCell",
+    "default_template": "scGen",
+    "exception_template": "scDisInFact",
+    "criteria": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights": [
+      0,
+      0,
+      5821,
+      4179
+    ],
+    "in_fixed_list": true,
+    "comparisons": [
+      [
+        "biolord",
+        "scGen"
+      ],
+      [
+        "trainMean",
+        "scDisInFact"
+      ]
+    ],
+    "original": [
+      "115073/310000",
+      "1/4"
+    ],
+    "post": [
+      "-14193/2170000",
+      "-19/3100"
+    ],
+    "exception_count": 24
+  },
+  {
+    "tag": "cellular_ood_5000",
+    "case_count": 217,
+    "exception_dataset": "Afriat",
+    "default_template": "trainMean",
+    "exception_template": "baseControl",
+    "criteria": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights": [
+      13,
+      0,
+      0,
+      14
+    ],
+    "in_fixed_list": false,
+    "comparisons": [
+      [
+        "scPRAM",
+        "baseControl"
+      ],
+      [
+        "trVAE",
+        "trainMean"
+      ]
+    ],
+    "original": [
+      "1504/5859",
+      "2119/5859"
+    ],
+    "post": [
+      "-4/1953",
+      "-488/5859"
+    ],
+    "exception_count": 4
+  },
+  {
+    "tag": "chemical_single_100",
+    "case_count": 1008,
+    "exception_dataset": "sciplex3_K562",
+    "default_template": "cycleCDR",
+    "exception_template": "baseReg",
+    "criteria": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights": [
+      0,
+      11,
+      16,
+      0,
+      0,
+      0
+    ],
+    "in_fixed_list": false,
+    "comparisons": [
+      [
+        "biolord",
+        "cycleCDR"
+      ],
+      [
+        "chemCPA",
+        "baseReg"
+      ]
+    ],
+    "original": [
+      "2053/6804",
+      "1741/6804"
+    ],
+    "post": [
+      "-247/13608",
+      "-113/27216"
+    ],
+    "exception_count": 336
+  },
+  {
+    "tag": "chemical_single_100",
+    "case_count": 1008,
+    "exception_dataset": "sciplex3_A549",
+    "default_template": "baseReg",
+    "exception_template": "baseControl",
+    "criteria": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights": [
+      0,
+      0,
+      0,
+      0,
+      16,
+      3
+    ],
+    "in_fixed_list": false,
+    "comparisons": [
+      [
+        "CPA",
+        "baseControl"
+      ],
+      [
+        "CPA",
+        "baseReg"
+      ]
+    ],
+    "original": [
+      "613/2394",
+      "149/456"
+    ],
+    "post": [
+      "-7/684",
+      "-101/2736"
+    ],
+    "exception_count": 336
+  },
+  {
+    "tag": "chemical_single_100",
+    "case_count": 1008,
+    "exception_dataset": "sciplex3_A549",
+    "default_template": "baseControl",
+    "exception_template": "baseMLP",
+    "criteria": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights": [
+      9,
+      0,
+      0,
+      14,
+      0,
+      0
+    ],
+    "in_fixed_list": false,
+    "comparisons": [
+      [
+        "chemCPA",
+        "baseMLP"
+      ],
+      [
+        "cycleCDR",
+        "baseControl"
+      ]
+    ],
+    "original": [
+      "1937/7728",
+      "8053/23184"
+    ],
+    "post": [
+      "-281/2898",
+      "-71/2576"
+    ],
+    "exception_count": 336
+  },
+  {
+    "tag": "chemical_single_5000",
+    "case_count": 1008,
+    "exception_dataset": "sciplex3_MCF7",
+    "default_template": "cycleCDR",
+    "exception_template": "chemCPA",
+    "criteria": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights": [
+      0,
+      584,
+      1191,
+      0
+    ],
+    "in_fixed_list": false,
+    "comparisons": [
+      [
+        "baseReg",
+        "cycleCDR"
+      ],
+      [
+        "trainMean",
+        "chemCPA"
+      ]
+    ],
+    "original": [
+      "30209/111825",
+      "1/4"
+    ],
+    "post": [
+      "-701/49700",
+      "-569/63900"
+    ],
+    "exception_count": 336
+  },
+  {
+    "tag": "chemical_single_5000",
+    "case_count": 1008,
+    "exception_dataset": "sciplex3_A549",
+    "default_template": "chemCPA",
+    "exception_template": "CPA",
+    "criteria": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights": [
+      0,
+      0,
+      2,
+      3
+    ],
+    "in_fixed_list": false,
+    "comparisons": [
+      [
+        "baseControl",
+        "chemCPA"
+      ],
+      [
+        "cycleCDR",
+        "CPA"
+      ]
+    ],
+    "original": [
+      "1261/5040",
+      "221/720"
+    ],
+    "post": [
+      "-31/1260",
+      "-121/2520"
+    ],
+    "exception_count": 336
+  },
+  {
+    "tag": "chemical_single_5000",
+    "case_count": 1008,
+    "exception_dataset": "sciplex3_A549",
+    "default_template": "cycleCDR",
+    "exception_template": "baseMLP",
+    "criteria": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights": [
+      13,
+      15,
+      0,
+      0
+    ],
+    "in_fixed_list": false,
+    "comparisons": [
+      [
+        "biolord",
+        "cycleCDR"
+      ],
+      [
+        "chemCPA",
+        "baseMLP"
+      ]
+    ],
+    "original": [
+      "3799/14112",
+      "3569/14112"
+    ],
+    "post": [
+      "-47/14112",
+      "-16/441"
+    ],
+    "exception_count": 336
+  },
+  {
+    "tag": "genetic_combo_100",
+    "case_count": 654,
+    "exception_dataset": "Norman",
+    "default_template": "baseControl",
+    "exception_template": "GeneCompass",
+    "criteria": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights": [
+      0,
+      0,
+      0,
+      0,
+      2,
+      9
+    ],
+    "in_fixed_list": true,
+    "comparisons": [
+      [
+        "baseMLP",
+        "baseControl"
+      ],
+      [
+        "biolord",
+        "GeneCompass"
+      ]
+    ],
+    "original": [
+      "689/2398",
+      "905/3597"
+    ],
+    "post": [
+      "-115/7194",
+      "-16/1199"
+    ],
+    "exception_count": 268
+  },
+  {
+    "tag": "genetic_combo_100",
+    "case_count": 654,
+    "exception_dataset": "Norman",
+    "default_template": "baseControl",
+    "exception_template": "GEARS",
+    "criteria": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights": [
+      0,
+      0,
+      0,
+      0,
+      3,
+      14
+    ],
+    "in_fixed_list": true,
+    "comparisons": [
+      [
+        "baseMLP",
+        "baseControl"
+      ],
+      [
+        "biolord",
+        "GEARS"
+      ]
+    ],
+    "original": [
+      "3227/11118",
+      "2783/11118"
+    ],
+    "post": [
+      "-31/1853",
+      "-43/11118"
+    ],
+    "exception_count": 268
+  },
+  {
+    "tag": "genetic_combo_100",
+    "case_count": 654,
+    "exception_dataset": "Replogle_exp6",
+    "default_template": "scGPT",
+    "exception_template": "scouter",
+    "criteria": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      19
+    ],
+    "in_fixed_list": true,
+    "comparisons": [
+      [
+        "baseReg",
+        "scGPT"
+      ],
+      [
+        "baseReg",
+        "scouter"
+      ]
+    ],
+    "original": [
+      "2037/4360",
+      "3389/13080"
+    ],
+    "post": [
+      "-653/13080",
+      "-217/13080"
+    ],
+    "exception_count": 112
+  },
+  {
+    "tag": "genetic_combo_5000",
+    "case_count": 654,
+    "exception_dataset": "Norman",
+    "default_template": "scouter",
+    "exception_template": "scFoundation",
+    "criteria": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights": [
+      0,
+      1,
+      13,
+      0
+    ],
+    "in_fixed_list": true,
+    "comparisons": [
+      [
+        "baseMLP",
+        "scFoundation"
+      ],
+      [
+        "baseReg",
+        "scouter"
+      ]
+    ],
+    "original": [
+      "620/2289",
+      "425/1526"
+    ],
+    "post": [
+      "-11/3052",
+      "-23/327"
+    ],
+    "exception_count": 268
+  },
+  {
+    "tag": "genetic_combo_5000",
+    "case_count": 654,
+    "exception_dataset": "Norman",
+    "default_template": "biolord",
+    "exception_template": "linearModel",
+    "criteria": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights": [
+      0,
+      0,
+      41,
+      4
+    ],
+    "in_fixed_list": true,
+    "comparisons": [
+      [
+        "GEARS",
+        "biolord"
+      ],
+      [
+        "scouter",
+        "linearModel"
+      ]
+    ],
+    "original": [
+      "2509/9810",
+      "1432/4905"
+    ],
+    "post": [
+      "-277/9810",
+      "-19/9810"
+    ],
+    "exception_count": 268
+  },
+  {
+    "tag": "genetic_combo_5000",
+    "case_count": 654,
+    "exception_dataset": "Norman",
+    "default_template": "baseReg",
+    "exception_template": "scouter",
+    "criteria": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights": [
+      12,
+      11,
+      0,
+      0
+    ],
+    "in_fixed_list": true,
+    "comparisons": [
+      [
+        "AttentionPert",
+        "scouter"
+      ],
+      [
+        "linearModel",
+        "baseReg"
+      ]
+    ],
+    "original": [
+      "1936/7521",
+      "3943/15042"
+    ],
+    "post": [
+      "-6/109",
+      "-83/2507"
+    ],
+    "exception_count": 268
+  },
+  {
+    "tag": "genetic_single_100",
+    "case_count": 2181,
+    "exception_dataset": "Replogle_K562essential",
+    "default_template": "GEARS",
+    "exception_template": "scouter",
+    "criteria": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights": [
+      0,
+      12,
+      0,
+      0,
+      11,
+      0
+    ],
+    "in_fixed_list": true,
+    "comparisons": [
+      [
+        "GenePert",
+        "GEARS"
+      ],
+      [
+        "trainMean",
+        "scouter"
+      ]
+    ],
+    "original": [
+      "4639/16721",
+      "12649/50163"
+    ],
+    "post": [
+      "-1193/50163",
+      "-106/16721"
+    ],
+    "exception_count": 969
+  },
+  {
+    "tag": "genetic_single_100",
+    "case_count": 2181,
+    "exception_dataset": "Replogle_K562essential",
+    "default_template": "scGPT",
+    "exception_template": "scouter",
+    "criteria": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights": [
+      0,
+      9,
+      0,
+      0,
+      11,
+      0
+    ],
+    "in_fixed_list": true,
+    "comparisons": [
+      [
+        "GenePert",
+        "scGPT"
+      ],
+      [
+        "GenePert",
+        "scouter"
+      ]
+    ],
+    "original": [
+      "2851/10905",
+      "2269/8724"
+    ],
+    "post": [
+      "-1143/14540",
+      "-361/14540"
+    ],
+    "exception_count": 969
+  },
+  {
+    "tag": "genetic_single_100",
+    "case_count": 2181,
+    "exception_dataset": "Replogle_K562essential",
+    "default_template": "GEARS",
+    "exception_template": "scGPT",
+    "criteria": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights": [
+      0,
+      13,
+      0,
+      0,
+      12,
+      0
+    ],
+    "in_fixed_list": true,
+    "comparisons": [
+      [
+        "GenePert",
+        "GEARS"
+      ],
+      [
+        "trainMean",
+        "scGPT"
+      ]
+    ],
+    "original": [
+      "14797/54525",
+      "14002/54525"
+    ],
+    "post": [
+      "-1672/54525",
+      "-421/54525"
+    ],
+    "exception_count": 969
+  },
+  {
+    "tag": "genetic_single_5000",
+    "case_count": 2181,
+    "exception_dataset": "Replogle_K562essential",
+    "default_template": "biolord",
+    "exception_template": "scouter",
+    "criteria": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights": [
+      41,
+      0,
+      0,
+      6
+    ],
+    "in_fixed_list": true,
+    "comparisons": [
+      [
+        "GenePert",
+        "scouter"
+      ],
+      [
+        "linearModel",
+        "biolord"
+      ]
+    ],
+    "original": [
+      "9031/34169",
+      "25747/102507"
+    ],
+    "post": [
+      "-63/34169",
+      "-604/102507"
+    ],
+    "exception_count": 969
+  },
+  {
+    "tag": "genetic_single_5000",
+    "case_count": 2181,
+    "exception_dataset": "Replogle_K562essential",
+    "default_template": "trainMean",
+    "exception_template": "scFoundation",
+    "criteria": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights": [
+      0,
+      6,
+      0,
+      55
+    ],
+    "in_fixed_list": true,
+    "comparisons": [
+      [
+        "AttentionPert",
+        "scGPT"
+      ],
+      [
+        "GenePert",
+        "trainMean"
+      ]
+    ],
+    "original": [
+      "33275/133041",
+      "36224/133041"
+    ],
+    "post": [
+      "-100/133041",
+      "-2365/133041"
+    ],
+    "exception_count": 969
+  },
+  {
+    "tag": "genetic_single_5000",
+    "case_count": 2181,
+    "exception_dataset": "Replogle_K562essential",
+    "default_template": "trainMean",
+    "exception_template": "scouter",
+    "criteria": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights": [
+      23,
+      5,
+      0,
+      0
+    ],
+    "in_fixed_list": true,
+    "comparisons": [
+      [
+        "biolord",
+        "scouter"
+      ],
+      [
+        "biolord",
+        "trainMean"
+      ]
+    ],
+    "original": [
+      "8065/30534",
+      "2865/10178"
+    ],
+    "post": [
+      "-71/61068",
+      "-425/61068"
+    ],
+    "exception_count": 969
+  }
+]

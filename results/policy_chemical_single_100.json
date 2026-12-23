@@ -1,0 +1,2033 @@
+{
+ "names": [
+  "CPA",
+  "PRnet",
+  "baseControl",
+  "baseMLP",
+  "baseReg",
+  "biolord",
+  "chemCPA",
+  "cycleCDR",
+  "trainMean"
+ ],
+ "metrics": [
+  "Rank_pcc",
+  "Rank_edistance",
+  "Rank_mse",
+  "Rank_deg",
+  "Rank_was",
+  "Rank_sym"
+ ],
+ "chosen": [
+  "PRnet",
+  "baseControl",
+  "chemCPA",
+  "cycleCDR"
+ ],
+ "claims": [
+  {
+   "a": "CPA",
+   "b": "PRnet",
+   "lead_sums": [
+    -234,
+    -1585,
+    -330,
+    -110,
+    215,
+    3829
+   ],
+   "cases": 1008,
+   "certified": false,
+   "min_after": "-167057/682164",
+   "min_weights": [
+    0,
+    3577,
+    0,
+    0,
+    0,
+    1837
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "biolord",
+    "chemCPA",
+    "cycleCDR"
+   ]
+  },
+  {
+   "a": "CPA",
+   "b": "baseControl",
+   "lead_sums": [
+    113,
+    -5825,
+    -2712,
+    -2166,
+    -388,
+    3704
+   ],
+   "cases": 1008,
+   "certified": false,
+   "min_after": "-55897/164360",
+   "min_weights": [
+    0,
+    0,
+    0,
+    1726,
+    0,
+    1209
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "chemCPA",
+    "cycleCDR"
+   ]
+  },
+  {
+   "a": "CPA",
+   "b": "baseMLP",
+   "lead_sums": [
+    -1882,
+    -5667,
+    -3149,
+    -2448,
+    -219,
+    3410
+   ],
+   "cases": 1008,
+   "certified": false,
+   "min_after": "-56015/210888",
+   "min_weights": [
+    0,
+    0,
+    0,
+    1579,
+    0,
+    1350
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "baseMLP",
+    "chemCPA",
+    "cycleCDR"
+   ]
+  },
+  {
+   "a": "CPA",
+   "b": "baseReg",
+   "lead_sums": [
+    -2341,
+    -5925,
+    -3374,
+    11,
+    -393,
+    4182
+   ],
+   "cases": 1008,
+   "certified": false,
+   "min_after": "-266267/1131984",
+   "min_weights": [
+    0,
+    1310,
+    0,
+    0,
+    0,
+    2059
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "baseReg",
+    "biolord",
+    "chemCPA",
+    "cycleCDR"
+   ]
+  },
+  {
+   "a": "CPA",
+   "b": "biolord",
+   "lead_sums": [
+    -4678,
+    -1633,
+    -5680,
+    19,
+    -4369,
+    4149
+   ],
+   "cases": 1008,
+   "certified": false,
+   "min_after": "-383693/1457064",
+   "min_weights": [
+    0,
+    3897,
+    0,
+    0,
+    0,
+    1885
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "biolord",
+    "chemCPA",
+    "cycleCDR"
+   ]
+  },
+  {
+   "a": "CPA",
+   "b": "cycleCDR",
+   "lead_sums": [
+    -2594,
+    -3205,
+    -4086,
+    -1001,
+    -3817,
+    1572
+   ],
+   "cases": 1008,
+   "certified": false,
+   "min_after": "-362791/1605072",
+   "min_weights": [
+    0,
+    1320,
+    0,
+    0,
+    0,
+    3457
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "biolord",
+    "chemCPA",
+    "cycleCDR"
+   ]
+  },
+  {
+   "a": "CPA",
+   "b": "trainMean",
+   "lead_sums": [
+    -2923,
+    -7112,
+    -4720,
+    35,
+    -1323,
+    3540
+   ],
+   "cases": 1008,
+   "certified": true,
+   "min_after": "482857/6514704",
+   "min_weights": [
+    3288,
+    0,
+    0,
+    0,
+    0,
+    3175
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "baseReg",
+    "chemCPA",
+    "cycleCDR",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "PRnet",
+   "b": "CPA",
+   "lead_sums": [
+    234,
+    1585,
+    330,
+    110,
+    -215,
+    -3829
+   ],
+   "cases": 1008,
+   "certified": true,
+   "min_after": "1387/12600",
+   "min_weights": [
+    0,
+    467,
+    0,
+    0,
+    1333,
+    0
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "chemCPA",
+    "cycleCDR"
+   ]
+  },
+  {
+   "a": "PRnet",
+   "b": "baseControl",
+   "lead_sums": [
+    347,
+    -4240,
+    -2382,
+    -2056,
+    -603,
+    -125
+   ],
+   "cases": 1008,
+   "certified": true,
+   "min_after": "38459/807408",
+   "min_weights": [
+    2308,
+    0,
+    0,
+    95,
+    0,
+    0
+   ],
+   "min_roster": [
+    "PRnet",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "chemCPA",
+    "cycleCDR"
+   ]
+  },
+  {
+   "a": "PRnet",
+   "b": "baseReg",
+   "lead_sums": [
+    -2107,
+    -4340,
+    -3044,
+    121,
+    -608,
+    353
+   ],
+   "cases": 1008,
+   "certified": false,
+   "min_after": "-238855/4730544",
+   "min_weights": [
+    0,
+    101,
+    0,
+    0,
+    0,
+    4592
+   ],
+   "min_roster": [
+    "PRnet",
+    "baseControl",
+    "baseReg",
+    "biolord",
+    "chemCPA",
+    "cycleCDR"
+   ]
+  },
+  {
+   "a": "PRnet",
+   "b": "biolord",
+   "lead_sums": [
+    -4444,
+    -48,
+    -5350,
+    129,
+    -4584,
+    320
+   ],
+   "cases": 1008,
+   "certified": true,
+   "min_after": "6301/46368",
+   "min_weights": [
+    0,
+    17,
+    0,
+    0,
+    0,
+    75
+   ],
+   "min_roster": [
+    "PRnet",
+    "baseControl",
+    "biolord",
+    "chemCPA",
+    "cycleCDR"
+   ]
+  },
+  {
+   "a": "baseControl",
+   "b": "CPA",
+   "lead_sums": [
+    -113,
+    5825,
+    2712,
+    2166,
+    388,
+    -3704
+   ],
+   "cases": 1008,
+   "certified": false,
+   "min_after": "-26563/257796",
+   "min_weights": [
+    0,
+    0,
+    0,
+    0,
+    989,
+    34
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "biolord",
+    "chemCPA",
+    "cycleCDR",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseControl",
+   "b": "PRnet",
+   "lead_sums": [
+    -347,
+    4240,
+    2382,
+    2056,
+    603,
+    125
+   ],
+   "cases": 1008,
+   "certified": false,
+   "min_after": "-13483/106400",
+   "min_weights": [
+    351,
+    0,
+    0,
+    0,
+    599,
+    0
+   ],
+   "min_roster": [
+    "PRnet",
+    "baseControl",
+    "biolord",
+    "chemCPA",
+    "cycleCDR",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseControl",
+   "b": "baseReg",
+   "lead_sums": [
+    -2454,
+    -100,
+    -662,
+    2177,
+    -5,
+    478
+   ],
+   "cases": 1008,
+   "certified": true,
+   "min_after": "7127/61572",
+   "min_weights": [
+    113,
+    0,
+    0,
+    0,
+    0,
+    1353
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "baseReg",
+    "biolord",
+    "chemCPA",
+    "cycleCDR"
+   ]
+  },
+  {
+   "a": "baseControl",
+   "b": "biolord",
+   "lead_sums": [
+    -4791,
+    4192,
+    -2968,
+    2185,
+    -3981,
+    445
+   ],
+   "cases": 1008,
+   "certified": true,
+   "min_after": "2521/45108",
+   "min_weights": [
+    0,
+    161,
+    197,
+    0,
+    0,
+    0
+   ],
+   "min_roster": [
+    "PRnet",
+    "baseControl",
+    "biolord",
+    "chemCPA",
+    "cycleCDR",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseControl",
+   "b": "chemCPA",
+   "lead_sums": [
+    -5268,
+    3136,
+    -3322,
+    1407,
+    -4617,
+    -4680
+   ],
+   "cases": 1008,
+   "certified": false,
+   "min_after": "-136651/1627416",
+   "min_weights": [
+    0,
+    1787,
+    1442,
+    0,
+    0,
+    0
+   ],
+   "min_roster": [
+    "PRnet",
+    "baseControl",
+    "biolord",
+    "chemCPA",
+    "cycleCDR",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseControl",
+   "b": "cycleCDR",
+   "lead_sums": [
+    -2707,
+    2620,
+    -1374,
+    1165,
+    -3429,
+    -2132
+   ],
+   "cases": 1008,
+   "certified": false,
+   "min_after": "-780305/6097392",
+   "min_weights": [
+    0,
+    3681,
+    0,
+    0,
+    2368,
+    0
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "biolord",
+    "chemCPA",
+    "cycleCDR",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseControl",
+   "b": "trainMean",
+   "lead_sums": [
+    -3036,
+    -1287,
+    -2008,
+    2201,
+    -935,
+    -164
+   ],
+   "cases": 1008,
+   "certified": true,
+   "min_after": "28699/157136",
+   "min_weights": [
+    0,
+    0,
+    1949,
+    2260,
+    0,
+    0
+   ],
+   "min_roster": [
+    "PRnet",
+    "baseControl",
+    "baseReg",
+    "biolord",
+    "chemCPA",
+    "cycleCDR",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseMLP",
+   "b": "CPA",
+   "lead_sums": [
+    1882,
+    5667,
+    3149,
+    2448,
+    219,
+    -3410
+   ],
+   "cases": 1008,
+   "certified": true,
+   "min_after": "265163/2287404",
+   "min_weights": [
+    0,
+    3662,
+    0,
+    0,
+    0,
+    5415
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "baseMLP",
+    "chemCPA",
+    "cycleCDR",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseMLP",
+   "b": "PRnet",
+   "lead_sums": [
+    1648,
+    4082,
+    2819,
+    2338,
+    434,
+    419
+   ],
+   "cases": 1008,
+   "certified": true,
+   "min_after": "83/1008",
+   "min_weights": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "min_roster": [
+    "PRnet",
+    "baseControl",
+    "baseMLP",
+    "biolord",
+    "chemCPA",
+    "cycleCDR",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseMLP",
+   "b": "baseControl",
+   "lead_sums": [
+    1995,
+    -158,
+    437,
+    282,
+    -169,
+    294
+   ],
+   "cases": 1008,
+   "certified": false,
+   "min_after": "-845/13328",
+   "min_weights": [
+    0,
+    37,
+    82,
+    0,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "chemCPA",
+    "cycleCDR"
+   ]
+  },
+  {
+   "a": "baseMLP",
+   "b": "baseReg",
+   "lead_sums": [
+    -459,
+    -258,
+    -225,
+    2459,
+    -174,
+    772
+   ],
+   "cases": 1008,
+   "certified": true,
+   "min_after": "46691/310212",
+   "min_weights": [
+    520,
+    0,
+    0,
+    0,
+    0,
+    711
+   ],
+   "min_roster": [
+    "PRnet",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "chemCPA",
+    "cycleCDR"
+   ]
+  },
+  {
+   "a": "baseMLP",
+   "b": "biolord",
+   "lead_sums": [
+    -2796,
+    4034,
+    -2531,
+    2467,
+    -4150,
+    739
+   ],
+   "cases": 1008,
+   "certified": true,
+   "min_after": "200761/4928112",
+   "min_weights": [
+    0,
+    0,
+    0,
+    0,
+    487,
+    4402
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "baseMLP",
+    "biolord",
+    "chemCPA",
+    "cycleCDR"
+   ]
+  },
+  {
+   "a": "baseMLP",
+   "b": "chemCPA",
+   "lead_sums": [
+    -3273,
+    2978,
+    -2885,
+    1689,
+    -4786,
+    -4386
+   ],
+   "cases": 1008,
+   "certified": true,
+   "min_after": "36051/412384",
+   "min_weights": [
+    0,
+    2319,
+    0,
+    0,
+    0,
+    1363
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "baseMLP",
+    "biolord",
+    "chemCPA",
+    "cycleCDR",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseMLP",
+   "b": "cycleCDR",
+   "lead_sums": [
+    -712,
+    2462,
+    -937,
+    1447,
+    -3598,
+    -1838
+   ],
+   "cases": 1008,
+   "certified": true,
+   "min_after": "1683/24080",
+   "min_weights": [
+    0,
+    209,
+    0,
+    0,
+    0,
+    221
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "baseMLP",
+    "biolord",
+    "chemCPA",
+    "cycleCDR"
+   ]
+  },
+  {
+   "a": "baseMLP",
+   "b": "trainMean",
+   "lead_sums": [
+    -1041,
+    -1445,
+    -1571,
+    2483,
+    -1104,
+    130
+   ],
+   "cases": 1008,
+   "certified": true,
+   "min_after": "179531/790608",
+   "min_weights": [
+    0,
+    0,
+    0,
+    122,
+    0,
+    2231
+   ],
+   "min_roster": [
+    "PRnet",
+    "baseControl",
+    "baseMLP",
+    "biolord",
+    "chemCPA",
+    "cycleCDR",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseReg",
+   "b": "CPA",
+   "lead_sums": [
+    2341,
+    5925,
+    3374,
+    -11,
+    393,
+    -4182
+   ],
+   "cases": 1008,
+   "certified": true,
+   "min_after": "13145/242568",
+   "min_weights": [
+    0,
+    1478,
+    0,
+    0,
+    0,
+    1891
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "chemCPA",
+    "cycleCDR",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseReg",
+   "b": "PRnet",
+   "lead_sums": [
+    2107,
+    4340,
+    3044,
+    -121,
+    608,
+    -353
+   ],
+   "cases": 1008,
+   "certified": true,
+   "min_after": "4621/122472",
+   "min_weights": [
+    0,
+    0,
+    0,
+    356,
+    373,
+    0
+   ],
+   "min_roster": [
+    "PRnet",
+    "baseControl",
+    "baseReg",
+    "biolord",
+    "chemCPA",
+    "cycleCDR",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseReg",
+   "b": "baseControl",
+   "lead_sums": [
+    2454,
+    100,
+    662,
+    -2177,
+    5,
+    -478
+   ],
+   "cases": 1008,
+   "certified": false,
+   "min_after": "-937589/4668048",
+   "min_weights": [
+    2429,
+    0,
+    0,
+    2202,
+    0,
+    0
+   ],
+   "min_roster": [
+    "PRnet",
+    "baseControl",
+    "baseReg",
+    "chemCPA",
+    "cycleCDR"
+   ]
+  },
+  {
+   "a": "baseReg",
+   "b": "baseMLP",
+   "lead_sums": [
+    459,
+    258,
+    225,
+    -2459,
+    174,
+    -772
+   ],
+   "cases": 1008,
+   "certified": true,
+   "min_after": "494885/2941344",
+   "min_weights": [
+    2711,
+    0,
+    0,
+    207,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "chemCPA",
+    "cycleCDR"
+   ]
+  },
+  {
+   "a": "baseReg",
+   "b": "biolord",
+   "lead_sums": [
+    -2337,
+    4292,
+    -2306,
+    8,
+    -3976,
+    -33
+   ],
+   "cases": 1008,
+   "certified": true,
+   "min_after": "1281281/6682032",
+   "min_weights": [
+    4040,
+    2589,
+    0,
+    0,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "baseReg",
+    "biolord",
+    "chemCPA",
+    "cycleCDR",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseReg",
+   "b": "chemCPA",
+   "lead_sums": [
+    -2814,
+    3236,
+    -2660,
+    -770,
+    -4612,
+    -5158
+   ],
+   "cases": 1008,
+   "certified": true,
+   "min_after": "75785/1009512",
+   "min_weights": [
+    0,
+    511,
+    0,
+    1492,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "baseReg",
+    "biolord",
+    "chemCPA",
+    "cycleCDR"
+   ]
+  },
+  {
+   "a": "baseReg",
+   "b": "cycleCDR",
+   "lead_sums": [
+    -253,
+    2720,
+    -712,
+    -1012,
+    -3424,
+    -2610
+   ],
+   "cases": 1008,
+   "certified": false,
+   "min_after": "-17531/940464",
+   "min_weights": [
+    0,
+    316,
+    0,
+    617,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "baseReg",
+    "chemCPA",
+    "cycleCDR"
+   ]
+  },
+  {
+   "a": "biolord",
+   "b": "CPA",
+   "lead_sums": [
+    4678,
+    1633,
+    5680,
+    -19,
+    4369,
+    -4149
+   ],
+   "cases": 1008,
+   "certified": true,
+   "min_after": "2077/38331",
+   "min_weights": [
+    0,
+    0,
+    0,
+    0,
+    4401,
+    4117
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "biolord",
+    "chemCPA",
+    "cycleCDR"
+   ]
+  },
+  {
+   "a": "biolord",
+   "b": "PRnet",
+   "lead_sums": [
+    4444,
+    48,
+    5350,
+    -129,
+    4584,
+    -320
+   ],
+   "cases": 1008,
+   "certified": true,
+   "min_after": "21229/395892",
+   "min_weights": [
+    0,
+    0,
+    0,
+    1444,
+    127,
+    0
+   ],
+   "min_roster": [
+    "PRnet",
+    "baseControl",
+    "biolord",
+    "chemCPA",
+    "cycleCDR"
+   ]
+  },
+  {
+   "a": "biolord",
+   "b": "baseControl",
+   "lead_sums": [
+    4791,
+    -4192,
+    2968,
+    -2185,
+    3981,
+    -445
+   ],
+   "cases": 1008,
+   "certified": false,
+   "min_after": "-2330219/6215328",
+   "min_weights": [
+    0,
+    0,
+    0,
+    3729,
+    2437,
+    0
+   ],
+   "min_roster": [
+    "PRnet",
+    "baseControl",
+    "biolord",
+    "chemCPA",
+    "cycleCDR"
+   ]
+  },
+  {
+   "a": "biolord",
+   "b": "baseMLP",
+   "lead_sums": [
+    2796,
+    -4034,
+    2531,
+    -2467,
+    4150,
+    -739
+   ],
+   "cases": 1008,
+   "certified": false,
+   "min_after": "-1321511/3334968",
+   "min_weights": [
+    0,
+    0,
+    0,
+    3898,
+    2719,
+    0
+   ],
+   "min_roster": [
+    "PRnet",
+    "baseControl",
+    "baseMLP",
+    "biolord",
+    "chemCPA",
+    "cycleCDR"
+   ]
+  },
+  {
+   "a": "biolord",
+   "b": "baseReg",
+   "lead_sums": [
+    2337,
+    -4292,
+    2306,
+    -8,
+    3976,
+    33
+   ],
+   "cases": 1008,
+   "certified": false,
+   "min_after": "-219679/1041768",
+   "min_weights": [
+    0,
+    931,
+    0,
+    0,
+    1136,
+    0
+   ],
+   "min_roster": [
+    "PRnet",
+    "baseControl",
+    "baseReg",
+    "biolord",
+    "chemCPA",
+    "cycleCDR"
+   ]
+  },
+  {
+   "a": "biolord",
+   "b": "cycleCDR",
+   "lead_sums": [
+    2084,
+    -1572,
+    1594,
+    -1020,
+    552,
+    -2577
+   ],
+   "cases": 1008,
+   "certified": false,
+   "min_after": "-34879/178416",
+   "min_weights": [
+    0,
+    25,
+    0,
+    0,
+    152,
+    0
+   ],
+   "min_roster": [
+    "PRnet",
+    "baseControl",
+    "biolord",
+    "chemCPA",
+    "cycleCDR"
+   ]
+  },
+  {
+   "a": "biolord",
+   "b": "trainMean",
+   "lead_sums": [
+    1755,
+    -5479,
+    960,
+    16,
+    3046,
+    -609
+   ],
+   "cases": 1008,
+   "certified": true,
+   "min_after": "329/9300",
+   "min_weights": [
+    0,
+    254,
+    0,
+    0,
+    521,
+    0
+   ],
+   "min_roster": [
+    "PRnet",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "chemCPA",
+    "cycleCDR",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "chemCPA",
+   "b": "CPA",
+   "lead_sums": [
+    5155,
+    2689,
+    6034,
+    759,
+    5005,
+    976
+   ],
+   "cases": 1008,
+   "certified": true,
+   "min_after": "725/1008",
+   "min_weights": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "chemCPA",
+    "cycleCDR"
+   ]
+  },
+  {
+   "a": "chemCPA",
+   "b": "PRnet",
+   "lead_sums": [
+    4921,
+    1104,
+    5704,
+    649,
+    5220,
+    4805
+   ],
+   "cases": 1008,
+   "certified": true,
+   "min_after": "401/1008",
+   "min_weights": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "min_roster": [
+    "PRnet",
+    "baseControl",
+    "chemCPA",
+    "cycleCDR",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "chemCPA",
+   "b": "baseControl",
+   "lead_sums": [
+    5268,
+    -3136,
+    3322,
+    -1407,
+    4617,
+    4680
+   ],
+   "cases": 1008,
+   "certified": false,
+   "min_after": "-617645/1116432",
+   "min_weights": [
+    0,
+    4365,
+    0,
+    0,
+    3388,
+    0
+   ],
+   "min_roster": [
+    "PRnet",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "chemCPA",
+    "cycleCDR"
+   ]
+  },
+  {
+   "a": "chemCPA",
+   "b": "baseMLP",
+   "lead_sums": [
+    3273,
+    -2978,
+    2885,
+    -1689,
+    4786,
+    4386
+   ],
+   "cases": 1008,
+   "certified": false,
+   "min_after": "-250931/543900",
+   "min_weights": [
+    0,
+    0,
+    0,
+    4534,
+    1941,
+    0
+   ],
+   "min_roster": [
+    "PRnet",
+    "baseControl",
+    "baseMLP",
+    "chemCPA",
+    "cycleCDR"
+   ]
+  },
+  {
+   "a": "chemCPA",
+   "b": "baseReg",
+   "lead_sums": [
+    2814,
+    -3236,
+    2660,
+    770,
+    4612,
+    5158
+   ],
+   "cases": 1008,
+   "certified": false,
+   "min_after": "-3623/9072",
+   "min_weights": [
+    0,
+    5,
+    0,
+    0,
+    4,
+    0
+   ],
+   "min_roster": [
+    "PRnet",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "chemCPA",
+    "cycleCDR"
+   ]
+  },
+  {
+   "a": "chemCPA",
+   "b": "biolord",
+   "lead_sums": [
+    477,
+    1056,
+    354,
+    778,
+    636,
+    5125
+   ],
+   "cases": 1008,
+   "certified": true,
+   "min_after": "253/1008",
+   "min_weights": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "biolord",
+    "chemCPA",
+    "cycleCDR"
+   ]
+  },
+  {
+   "a": "chemCPA",
+   "b": "cycleCDR",
+   "lead_sums": [
+    2561,
+    -516,
+    1948,
+    -242,
+    1188,
+    2548
+   ],
+   "cases": 1008,
+   "certified": false,
+   "min_after": "-655955/3101616",
+   "min_weights": [
+    768,
+    2309,
+    0,
+    0,
+    0,
+    0
+   ],
+   "min_roster": [
+    "PRnet",
+    "baseControl",
+    "chemCPA",
+    "cycleCDR"
+   ]
+  },
+  {
+   "a": "chemCPA",
+   "b": "trainMean",
+   "lead_sums": [
+    2232,
+    -4423,
+    1314,
+    794,
+    3682,
+    4516
+   ],
+   "cases": 1008,
+   "certified": false,
+   "min_after": "-1703551/4505256",
+   "min_weights": [
+    0,
+    4264,
+    0,
+    0,
+    0,
+    4675
+   ],
+   "min_roster": [
+    "PRnet",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "chemCPA",
+    "cycleCDR",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "cycleCDR",
+   "b": "CPA",
+   "lead_sums": [
+    2594,
+    3205,
+    4086,
+    1001,
+    3817,
+    -1572
+   ],
+   "cases": 1008,
+   "certified": true,
+   "min_after": "1669/35406",
+   "min_weights": [
+    0,
+    1824,
+    0,
+    0,
+    0,
+    2953
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "chemCPA",
+    "cycleCDR",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "cycleCDR",
+   "b": "PRnet",
+   "lead_sums": [
+    2360,
+    1620,
+    3756,
+    891,
+    4032,
+    2257
+   ],
+   "cases": 1008,
+   "certified": true,
+   "min_after": "823/1008",
+   "min_weights": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "min_roster": [
+    "PRnet",
+    "baseControl",
+    "chemCPA",
+    "cycleCDR"
+   ]
+  },
+  {
+   "a": "cycleCDR",
+   "b": "baseControl",
+   "lead_sums": [
+    2707,
+    -2620,
+    1374,
+    -1165,
+    3429,
+    2132
+   ],
+   "cases": 1008,
+   "certified": false,
+   "min_after": "-274909/871056",
+   "min_weights": [
+    0,
+    3177,
+    0,
+    0,
+    2872,
+    0
+   ],
+   "min_roster": [
+    "PRnet",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "chemCPA",
+    "cycleCDR"
+   ]
+  },
+  {
+   "a": "cycleCDR",
+   "b": "baseMLP",
+   "lead_sums": [
+    712,
+    -2462,
+    937,
+    -1447,
+    3598,
+    1838
+   ],
+   "cases": 1008,
+   "certified": false,
+   "min_after": "-1649657/5085360",
+   "min_weights": [
+    0,
+    0,
+    0,
+    3346,
+    1699,
+    0
+   ],
+   "min_roster": [
+    "PRnet",
+    "baseControl",
+    "baseMLP",
+    "chemCPA",
+    "cycleCDR"
+   ]
+  },
+  {
+   "a": "cycleCDR",
+   "b": "baseReg",
+   "lead_sums": [
+    253,
+    -2720,
+    712,
+    1012,
+    3424,
+    2610
+   ],
+   "cases": 1008,
+   "certified": false,
+   "min_after": "-127417/774144",
+   "min_weights": [
+    0,
+    793,
+    0,
+    0,
+    743,
+    0
+   ],
+   "min_roster": [
+    "PRnet",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "chemCPA",
+    "cycleCDR"
+   ]
+  },
+  {
+   "a": "cycleCDR",
+   "b": "biolord",
+   "lead_sums": [
+    -2084,
+    1572,
+    -1594,
+    1020,
+    -552,
+    2577
+   ],
+   "cases": 1008,
+   "certified": true,
+   "min_after": "5293/200208",
+   "min_weights": [
+    0,
+    0,
+    2325,
+    0,
+    0,
+    1846
+   ],
+   "min_roster": [
+    "PRnet",
+    "baseControl",
+    "biolord",
+    "chemCPA",
+    "cycleCDR",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "cycleCDR",
+   "b": "chemCPA",
+   "lead_sums": [
+    -2561,
+    516,
+    -1948,
+    242,
+    -1188,
+    -2548
+   ],
+   "cases": 1008,
+   "certified": true,
+   "min_after": "10393/46032",
+   "min_weights": [
+    0,
+    5,
+    0,
+    132,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "baseReg",
+    "biolord",
+    "chemCPA",
+    "cycleCDR",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "cycleCDR",
+   "b": "trainMean",
+   "lead_sums": [
+    -329,
+    -3907,
+    -634,
+    1036,
+    2494,
+    1968
+   ],
+   "cases": 1008,
+   "certified": false,
+   "min_after": "-162143/921744",
+   "min_weights": [
+    0,
+    2242,
+    0,
+    0,
+    4159,
+    0
+   ],
+   "min_roster": [
+    "PRnet",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "chemCPA",
+    "cycleCDR",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "trainMean",
+   "b": "CPA",
+   "lead_sums": [
+    2923,
+    7112,
+    4720,
+    -35,
+    1323,
+    -3540
+   ],
+   "cases": 1008,
+   "certified": false,
+   "min_after": "-72607/816984",
+   "min_weights": [
+    0,
+    0,
+    0,
+    0,
+    1264,
+    357
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "biolord",
+    "chemCPA",
+    "cycleCDR",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "trainMean",
+   "b": "PRnet",
+   "lead_sums": [
+    2689,
+    5527,
+    4390,
+    -145,
+    1538,
+    289
+   ],
+   "cases": 1008,
+   "certified": true,
+   "min_after": "9241/212058",
+   "min_weights": [
+    0,
+    0,
+    0,
+    1286,
+    397,
+    0
+   ],
+   "min_roster": [
+    "PRnet",
+    "baseControl",
+    "biolord",
+    "chemCPA",
+    "cycleCDR",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "trainMean",
+   "b": "baseControl",
+   "lead_sums": [
+    3036,
+    1287,
+    2008,
+    -2201,
+    935,
+    164
+   ],
+   "cases": 1008,
+   "certified": false,
+   "min_after": "-982463/5278896",
+   "min_weights": [
+    2453,
+    0,
+    0,
+    2784,
+    0,
+    0
+   ],
+   "min_roster": [
+    "PRnet",
+    "baseControl",
+    "chemCPA",
+    "cycleCDR",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "trainMean",
+   "b": "baseMLP",
+   "lead_sums": [
+    1041,
+    1445,
+    1571,
+    -2483,
+    1104,
+    -130
+   ],
+   "cases": 1008,
+   "certified": true,
+   "min_after": "12637/510804",
+   "min_weights": [
+    0,
+    0,
+    2735,
+    1319,
+    0,
+    0
+   ],
+   "min_roster": [
+    "PRnet",
+    "baseControl",
+    "baseMLP",
+    "chemCPA",
+    "cycleCDR",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "trainMean",
+   "b": "baseReg",
+   "lead_sums": [
+    582,
+    1187,
+    1346,
+    -24,
+    930,
+    642
+   ],
+   "cases": 1008,
+   "certified": true,
+   "min_after": "403/2072",
+   "min_weights": [
+    0,
+    0,
+    0,
+    65,
+    0,
+    46
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "baseReg",
+    "biolord",
+    "chemCPA",
+    "cycleCDR",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "trainMean",
+   "b": "biolord",
+   "lead_sums": [
+    -1755,
+    5479,
+    -960,
+    -16,
+    -3046,
+    609
+   ],
+   "cases": 1008,
+   "certified": true,
+   "min_after": "8323/122760",
+   "min_weights": [
+    0,
+    3298,
+    0,
+    0,
+    5227,
+    0
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "biolord",
+    "chemCPA",
+    "cycleCDR",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "trainMean",
+   "b": "chemCPA",
+   "lead_sums": [
+    -2232,
+    4423,
+    -1314,
+    -794,
+    -3682,
+    -4516
+   ],
+   "cases": 1008,
+   "certified": false,
+   "min_after": "-342539/2723280",
+   "min_weights": [
+    0,
+    3934,
+    0,
+    0,
+    4171,
+    0
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "biolord",
+    "chemCPA",
+    "cycleCDR",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "trainMean",
+   "b": "cycleCDR",
+   "lead_sums": [
+    329,
+    3907,
+    634,
+    -1036,
+    -2494,
+    -1968
+   ],
+   "cases": 1008,
+   "certified": false,
+   "min_after": "-3593/21798",
+   "min_weights": [
+    0,
+    2746,
+    0,
+    0,
+    3655,
+    0
+   ],
+   "min_roster": [
+    "CPA",
+    "PRnet",
+    "baseControl",
+    "biolord",
+    "chemCPA",
+    "cycleCDR",
+    "trainMean"
+   ]
+  }
+ ]
+}

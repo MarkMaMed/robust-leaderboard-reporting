@@ -1,0 +1,16 @@
+source,space,N,optimal,first,min,max,mean
+cellular_ood_100,uniform,83,82,80,77,82,80.61992136304063
+cellular_ood_100,near,106,93,86,86,86,86.0
+cellular_ood_100,simplex,150,79,65,65,65,65.0
+chemical_combo_100,uniform,15,15,15,15,15,15.0
+chemical_combo_100,near,15,15,14,14,15,14.285714285714286
+chemical_combo_100,simplex,22,21,18,18,21,19.5
+chemical_single_100,uniform,35,35,32,31,35,32.924528301886795
+chemical_single_100,near,43,36,33,33,33,33.0
+chemical_single_100,simplex,58,37,32,28,32,29.666666666666668
+genetic_combo_100,uniform,81,81,81,76,81,79.95783351508543
+genetic_combo_100,near,102,87,72,69,73,71.33333333333333
+genetic_combo_100,simplex,142,91,73,73,73,73.0
+genetic_single_100,uniform,75,75,75,70,75,74.59110396570203
+genetic_single_100,near,102,96,78,78,78,78.0
+genetic_single_100,simplex,130,105,85,85,85,85.0

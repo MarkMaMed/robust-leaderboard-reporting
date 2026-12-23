@@ -1,0 +1,15 @@
+Eight-case strict example verified
+view,eligible,groups,k2_lower,k2_upper,k3_lower,k3_upper
+cellular_iid_100,152,38,23,31,25,36
+cellular_iid_5000,150,54,29,33,31,37
+cellular_ood_100,171,54,10,15,12,20
+cellular_ood_5000,150,51,31,36,33,40
+chemical_combo_100,26,17,7,8,8,10
+chemical_combo_5000,22,2,11,12,12,14
+chemical_single_100,64,36,7,10,8,12
+chemical_single_5000,58,26,16,18,18,21
+genetic_combo_100,166,57,15,21,17,25
+genetic_combo_5000,142,39,30,37,32,42
+genetic_single_100,149,44,20,25,22,30
+genetic_single_5000,130,35,40,49,42,55
+total,1380,453,239,295,260,342

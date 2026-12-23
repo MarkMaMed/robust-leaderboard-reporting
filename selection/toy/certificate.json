@@ -1,0 +1,2431 @@
+{
+  "examples": {
+    "three_incumbents_two_cases": {
+      "incumbent_ranks_by_metric_case_then_incumbent": [
+        [
+          [
+            1,
+            2,
+            0
+          ],
+          [
+            0,
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            0,
+            2
+          ]
+        ]
+      ],
+      "strict_held_out_insertion_positions_by_metric_case": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "qualification_vectors": {
+        "AB": [
+          10,
+          -2
+        ],
+        "AC": [
+          -2,
+          10
+        ],
+        "BC": [
+          -14,
+          10
+        ],
+        "CB": [
+          10,
+          -14
+        ]
+      },
+      "all_clone_proofs_by_incumbent": {
+        "A": {
+          "AB": {
+            "post": [
+              5,
+              1
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "AC": {
+            "post": [
+              1,
+              5
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "BC": {
+            "post": [
+              -4,
+              4
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "CB": {
+            "post": [
+              4,
+              -4
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          }
+        },
+        "B": {
+          "AB": {
+            "post": [
+              3,
+              -1
+            ],
+            "weak": "1/6",
+            "strict": "5/24",
+            "strict_q": "1/2",
+            "strict_post": "-1/6"
+          },
+          "AC": {
+            "post": [
+              0,
+              4
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "BC": {
+            "post": [
+              -3,
+              5
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "CB": {
+            "post": [
+              3,
+              -5
+            ],
+            "weak": "7/12",
+            "strict": "29/48",
+            "strict_q": "1/2",
+            "strict_post": "-1/6"
+          }
+        },
+        "C": {
+          "AB": {
+            "post": [
+              4,
+              0
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "AC": {
+            "post": [
+              -1,
+              3
+            ],
+            "weak": "3/4",
+            "strict": "19/24",
+            "strict_q": "1/2",
+            "strict_post": "-1/6"
+          },
+          "BC": {
+            "post": [
+              -5,
+              3
+            ],
+            "weak": "3/8",
+            "strict": "19/48",
+            "strict_q": "1/2",
+            "strict_post": "-1/6"
+          },
+          "CB": {
+            "post": [
+              5,
+              -3
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          }
+        }
+      },
+      "held_out_proof": {
+        "AB": {
+          "post": [
+            4,
+            -1
+          ],
+          "weak": "1/6",
+          "strict": "11/60",
+          "strict_q": "1/5",
+          "strict_post": "-1/12"
+        },
+        "AC": {
+          "post": [
+            -1,
+            4
+          ],
+          "weak": "4/5",
+          "strict": "49/60",
+          "strict_q": "1/5",
+          "strict_post": "-1/12"
+        },
+        "BC": {
+          "post": [
+            -5,
+            5
+          ],
+          "weak": null,
+          "strict": null,
+          "strict_q": null,
+          "strict_post": null
+        },
+        "CB": {
+          "post": [
+            5,
+            -5
+          ],
+          "weak": null,
+          "strict": null,
+          "strict_q": null,
+          "strict_post": null
+        }
+      },
+      "training_edges": [
+        [
+          "AB",
+          "CB"
+        ],
+        [
+          "AC",
+          "BC"
+        ]
+      ],
+      "held_out_edges": [
+        [
+          "AB",
+          "AC"
+        ]
+      ],
+      "equal_qualified": [
+        "AB",
+        "AC"
+      ],
+      "equal_fragile": [],
+      "all_longest_lists": [
+        {
+          "list": [
+            "AB",
+            "AC"
+          ],
+          "secondary_score": 2,
+          "equal_qualified_count": 2,
+          "raw_coverage_optimal": true,
+          "lex_optimal": true,
+          "held_out_violation": true
+        },
+        {
+          "list": [
+            "AB",
+            "BC"
+          ],
+          "secondary_score": 1,
+          "equal_qualified_count": 1,
+          "raw_coverage_optimal": false,
+          "lex_optimal": false,
+          "held_out_violation": false
+        },
+        {
+          "list": [
+            "AC",
+            "CB"
+          ],
+          "secondary_score": 1,
+          "equal_qualified_count": 1,
+          "raw_coverage_optimal": false,
+          "lex_optimal": false,
+          "held_out_violation": false
+        },
+        {
+          "list": [
+            "BC",
+            "CB"
+          ],
+          "secondary_score": 0,
+          "equal_qualified_count": 0,
+          "raw_coverage_optimal": false,
+          "lex_optimal": false,
+          "held_out_violation": false
+        }
+      ],
+      "all_strict_held_out_placement_counts_by_risk_change": {
+        "0/4 -> 0/1": 247,
+        "1/4 -> 1/1": 9
+      }
+    },
+    "four_incumbents_one_case": {
+      "incumbent_ranks_by_metric_case_then_incumbent": [
+        [
+          [
+            0,
+            3,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            2,
+            3
+          ]
+        ]
+      ],
+      "strict_held_out_insertion_positions_by_metric_case": [
+        [
+          3
+        ],
+        [
+          1
+        ]
+      ],
+      "qualification_vectors": {
+        "AB": [
+          11,
+          -5
+        ],
+        "AC": [
+          3,
+          3
+        ],
+        "AD": [
+          7,
+          7
+        ],
+        "BA": [
+          -13,
+          3
+        ],
+        "BC": [
+          -9,
+          7
+        ],
+        "BD": [
+          -5,
+          11
+        ],
+        "CB": [
+          7,
+          -9
+        ],
+        "CD": [
+          3,
+          3
+        ],
+        "DB": [
+          3,
+          -13
+        ]
+      },
+      "all_clone_proofs_by_incumbent": {
+        "A": {
+          "AB": {
+            "post": [
+              4,
+              -1
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "AC": {
+            "post": [
+              2,
+              2
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "AD": {
+            "post": [
+              3,
+              3
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "BA": {
+            "post": [
+              -4,
+              1
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "BC": {
+            "post": [
+              -2,
+              3
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "BD": {
+            "post": [
+              -1,
+              4
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "CB": {
+            "post": [
+              2,
+              -3
+            ],
+            "weak": "9/16",
+            "strict": "93/160",
+            "strict_q": "3/10",
+            "strict_post": "-3/32"
+          },
+          "CD": {
+            "post": [
+              1,
+              1
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "DB": {
+            "post": [
+              1,
+              -4
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          }
+        },
+        "B": {
+          "AB": {
+            "post": [
+              3,
+              -2
+            ],
+            "weak": "5/16",
+            "strict": "57/160",
+            "strict_q": "7/10",
+            "strict_post": "-7/32"
+          },
+          "AC": {
+            "post": [
+              1,
+              1
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "AD": {
+            "post": [
+              2,
+              2
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "BA": {
+            "post": [
+              -3,
+              2
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "BC": {
+            "post": [
+              -2,
+              3
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "BD": {
+            "post": [
+              -1,
+              4
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "CB": {
+            "post": [
+              2,
+              -3
+            ],
+            "weak": "9/16",
+            "strict": "93/160",
+            "strict_q": "3/10",
+            "strict_post": "-3/32"
+          },
+          "CD": {
+            "post": [
+              1,
+              1
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "DB": {
+            "post": [
+              1,
+              -4
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          }
+        },
+        "C": {
+          "AB": {
+            "post": [
+              4,
+              -1
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "AC": {
+            "post": [
+              1,
+              1
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "AD": {
+            "post": [
+              3,
+              3
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "BA": {
+            "post": [
+              -4,
+              1
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "BC": {
+            "post": [
+              -3,
+              2
+            ],
+            "weak": "2/5",
+            "strict": "67/160",
+            "strict_q": "3/10",
+            "strict_post": "-3/32"
+          },
+          "BD": {
+            "post": [
+              -1,
+              4
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "CB": {
+            "post": [
+              3,
+              -2
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "CD": {
+            "post": [
+              2,
+              2
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "DB": {
+            "post": [
+              1,
+              -4
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          }
+        },
+        "D": {
+          "AB": {
+            "post": [
+              4,
+              -1
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "AC": {
+            "post": [
+              1,
+              1
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "AD": {
+            "post": [
+              2,
+              2
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "BA": {
+            "post": [
+              -4,
+              1
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "BC": {
+            "post": [
+              -3,
+              2
+            ],
+            "weak": "2/5",
+            "strict": "67/160",
+            "strict_q": "3/10",
+            "strict_post": "-3/32"
+          },
+          "BD": {
+            "post": [
+              -2,
+              3
+            ],
+            "weak": "3/5",
+            "strict": "103/160",
+            "strict_q": "7/10",
+            "strict_post": "-7/32"
+          },
+          "CB": {
+            "post": [
+              3,
+              -2
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "CD": {
+            "post": [
+              1,
+              1
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "DB": {
+            "post": [
+              2,
+              -3
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          }
+        }
+      },
+      "held_out_proof": {
+        "AB": {
+          "post": [
+            4,
+            -2
+          ],
+          "weak": "5/16",
+          "strict": "31/96",
+          "strict_q": "1/6",
+          "strict_post": "-1/16"
+        },
+        "AC": {
+          "post": [
+            1,
+            1
+          ],
+          "weak": null,
+          "strict": null,
+          "strict_q": null,
+          "strict_post": null
+        },
+        "AD": {
+          "post": [
+            2,
+            2
+          ],
+          "weak": null,
+          "strict": null,
+          "strict_q": null,
+          "strict_post": null
+        },
+        "BA": {
+          "post": [
+            -4,
+            2
+          ],
+          "weak": null,
+          "strict": null,
+          "strict_q": null,
+          "strict_post": null
+        },
+        "BC": {
+          "post": [
+            -3,
+            3
+          ],
+          "weak": null,
+          "strict": null,
+          "strict_q": null,
+          "strict_post": null
+        },
+        "BD": {
+          "post": [
+            -2,
+            4
+          ],
+          "weak": "2/3",
+          "strict": "65/96",
+          "strict_q": "1/6",
+          "strict_post": "-1/16"
+        },
+        "CB": {
+          "post": [
+            3,
+            -3
+          ],
+          "weak": null,
+          "strict": null,
+          "strict_q": null,
+          "strict_post": null
+        },
+        "CD": {
+          "post": [
+            1,
+            1
+          ],
+          "weak": null,
+          "strict": null,
+          "strict_q": null,
+          "strict_post": null
+        },
+        "DB": {
+          "post": [
+            2,
+            -4
+          ],
+          "weak": null,
+          "strict": null,
+          "strict_q": null,
+          "strict_post": null
+        }
+      },
+      "training_edges": [
+        [
+          "AB",
+          "CB"
+        ],
+        [
+          "BC",
+          "BD"
+        ]
+      ],
+      "held_out_edges": [
+        [
+          "AB",
+          "BD"
+        ]
+      ],
+      "equal_qualified": [
+        "AB",
+        "AC",
+        "AD",
+        "BD",
+        "CD"
+      ],
+      "equal_fragile": [],
+      "all_longest_lists": [
+        {
+          "list": [
+            "AB",
+            "AC",
+            "AD",
+            "BA",
+            "BC",
+            "CD",
+            "DB"
+          ],
+          "secondary_score": 4,
+          "equal_qualified_count": 4,
+          "raw_coverage_optimal": false,
+          "lex_optimal": false,
+          "held_out_violation": false
+        },
+        {
+          "list": [
+            "AB",
+            "AC",
+            "AD",
+            "BA",
+            "BD",
+            "CD",
+            "DB"
+          ],
+          "secondary_score": 5,
+          "equal_qualified_count": 5,
+          "raw_coverage_optimal": true,
+          "lex_optimal": true,
+          "held_out_violation": true
+        },
+        {
+          "list": [
+            "AC",
+            "AD",
+            "BA",
+            "BC",
+            "CB",
+            "CD",
+            "DB"
+          ],
+          "secondary_score": 3,
+          "equal_qualified_count": 3,
+          "raw_coverage_optimal": false,
+          "lex_optimal": false,
+          "held_out_violation": false
+        },
+        {
+          "list": [
+            "AC",
+            "AD",
+            "BA",
+            "BD",
+            "CB",
+            "CD",
+            "DB"
+          ],
+          "secondary_score": 4,
+          "equal_qualified_count": 4,
+          "raw_coverage_optimal": false,
+          "lex_optimal": false,
+          "held_out_violation": false
+        }
+      ],
+      "all_strict_held_out_placement_counts_by_risk_change": {
+        "0/4 -> 0/1": 24,
+        "1/4 -> 1/1": 1
+      }
+    },
+    "three_incumbents_three_cases": {
+      "incumbent_ranks_by_metric_case_then_incumbent": [
+        [
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            2,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            2,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            2
+          ]
+        ]
+      ],
+      "strict_held_out_insertion_positions_by_metric_case": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "qualification_vectors": {
+        "AC": [
+          -3,
+          1
+        ],
+        "BA": [
+          -3,
+          13
+        ],
+        "BC": [
+          -3,
+          17
+        ]
+      },
+      "all_clone_proofs_by_incumbent": {
+        "A": {
+          "AC": {
+            "post": [
+              2,
+              3
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "BA": {
+            "post": [
+              -1,
+              4
+            ],
+            "weak": "4/5",
+            "strict": "129/160",
+            "strict_q": "1/10",
+            "strict_post": "-1/32"
+          },
+          "BC": {
+            "post": [
+              1,
+              7
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          }
+        },
+        "B": {
+          "AC": {
+            "post": [
+              -1,
+              1
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "BA": {
+            "post": [
+              2,
+              7
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "BC": {
+            "post": [
+              1,
+              8
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          }
+        },
+        "C": {
+          "AC": {
+            "post": [
+              -1,
+              0
+            ],
+            "weak": "0",
+            "strict": "1/8",
+            "strict_q": "1/2",
+            "strict_post": "-1/8"
+          },
+          "BA": {
+            "post": [
+              -1,
+              5
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "BC": {
+            "post": [
+              -2,
+              5
+            ],
+            "weak": "5/7",
+            "strict": "219/280",
+            "strict_q": "19/14",
+            "strict_post": "-19/40"
+          }
+        }
+      },
+      "held_out_proof": {
+        "AC": {
+          "post": [
+            0,
+            1
+          ],
+          "weak": null,
+          "strict": null,
+          "strict_q": null,
+          "strict_post": null
+        },
+        "BA": {
+          "post": [
+            -1,
+            4
+          ],
+          "weak": "4/5",
+          "strict": "129/160",
+          "strict_q": "1/10",
+          "strict_post": "-1/32"
+        },
+        "BC": {
+          "post": [
+            -1,
+            5
+          ],
+          "weak": "5/6",
+          "strict": "101/120",
+          "strict_q": "1/6",
+          "strict_post": "-1/20"
+        }
+      },
+      "training_edges": [
+        [
+          "AC",
+          "BC"
+        ]
+      ],
+      "held_out_edges": [
+        [
+          "BA",
+          "BC"
+        ]
+      ],
+      "equal_qualified": [
+        "BA",
+        "BC"
+      ],
+      "equal_fragile": [],
+      "all_longest_lists": [
+        {
+          "list": [
+            "AC",
+            "BA"
+          ],
+          "secondary_score": 1,
+          "equal_qualified_count": 1,
+          "raw_coverage_optimal": false,
+          "lex_optimal": false,
+          "held_out_violation": false
+        },
+        {
+          "list": [
+            "BA",
+            "BC"
+          ],
+          "secondary_score": 2,
+          "equal_qualified_count": 2,
+          "raw_coverage_optimal": true,
+          "lex_optimal": true,
+          "held_out_violation": true
+        }
+      ],
+      "all_strict_held_out_placement_counts_by_risk_change": {
+        "0/2 -> 0/1": 4004,
+        "1/2 -> 1/1": 92
+      }
+    },
+    "three_incumbents_four_cases_active_penalty": {
+      "incumbent_ranks_by_metric_case_then_incumbent": [
+        [
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            0
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            0
+          ],
+          [
+            1,
+            2,
+            0
+          ],
+          [
+            2,
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            1
+          ]
+        ]
+      ],
+      "strict_held_out_insertion_positions_by_metric_case": [
+        [
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          0,
+          2,
+          2
+        ]
+      ],
+      "qualification_vectors": {
+        "AB": [
+          16,
+          -12
+        ],
+        "AC": [
+          12,
+          -20
+        ],
+        "BA": [
+          -24,
+          4
+        ],
+        "CA": [
+          -20,
+          12
+        ],
+        "CB": [
+          0,
+          4
+        ]
+      },
+      "all_clone_proofs_by_incumbent": {
+        "A": {
+          "AB": {
+            "post": [
+              9,
+              0
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "AC": {
+            "post": [
+              7,
+              -4
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "BA": {
+            "post": [
+              -9,
+              0
+            ],
+            "weak": "0",
+            "strict": "1/14",
+            "strict_q": "2",
+            "strict_post": "-9/14"
+          },
+          "CA": {
+            "post": [
+              -7,
+              4
+            ],
+            "weak": "4/11",
+            "strict": "65/176",
+            "strict_q": "2/11",
+            "strict_post": "-1/16"
+          },
+          "CB": {
+            "post": [
+              2,
+              4
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          }
+        },
+        "B": {
+          "AB": {
+            "post": [
+              5,
+              -4
+            ],
+            "weak": "3/7",
+            "strict": "55/126",
+            "strict_q": "2/9",
+            "strict_post": "-1/14"
+          },
+          "AC": {
+            "post": [
+              6,
+              -4
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "BA": {
+            "post": [
+              -5,
+              4
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "CA": {
+            "post": [
+              -6,
+              4
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "CB": {
+            "post": [
+              -1,
+              0
+            ],
+            "weak": "0",
+            "strict": "1/2",
+            "strict_q": "2",
+            "strict_post": "-1/2"
+          }
+        },
+        "C": {
+          "AB": {
+            "post": [
+              6,
+              -4
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "AC": {
+            "post": [
+              3,
+              -8
+            ],
+            "weak": "5/8",
+            "strict": "119/176",
+            "strict_q": "18/11",
+            "strict_post": "-9/16"
+          },
+          "BA": {
+            "post": [
+              -6,
+              4
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "CA": {
+            "post": [
+              -3,
+              8
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "CB": {
+            "post": [
+              3,
+              4
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          }
+        }
+      },
+      "held_out_proof": {
+        "AB": {
+          "post": [
+            5,
+            -4
+          ],
+          "weak": "3/7",
+          "strict": "55/126",
+          "strict_q": "2/9",
+          "strict_post": "-1/14"
+        },
+        "AC": {
+          "post": [
+            4,
+            -7
+          ],
+          "weak": "5/8",
+          "strict": "111/176",
+          "strict_q": "2/11",
+          "strict_post": "-1/16"
+        },
+        "BA": {
+          "post": [
+            -5,
+            4
+          ],
+          "weak": null,
+          "strict": null,
+          "strict_q": null,
+          "strict_post": null
+        },
+        "CA": {
+          "post": [
+            -4,
+            7
+          ],
+          "weak": null,
+          "strict": null,
+          "strict_q": null,
+          "strict_post": null
+        },
+        "CB": {
+          "post": [
+            1,
+            3
+          ],
+          "weak": null,
+          "strict": null,
+          "strict_q": null,
+          "strict_post": null
+        }
+      },
+      "training_edges": [
+        [
+          "AB",
+          "CB"
+        ],
+        [
+          "BA",
+          "CA"
+        ]
+      ],
+      "held_out_edges": [
+        [
+          "AB",
+          "AC"
+        ]
+      ],
+      "equal_qualified": [
+        "AB",
+        "CB"
+      ],
+      "equal_fragile": [
+        "CB"
+      ],
+      "all_longest_lists": [
+        {
+          "list": [
+            "AB",
+            "AC",
+            "BA"
+          ],
+          "secondary_score": 1,
+          "equal_qualified_count": 1,
+          "raw_coverage_optimal": true,
+          "lex_optimal": true,
+          "held_out_violation": true
+        },
+        {
+          "list": [
+            "AB",
+            "AC",
+            "CA"
+          ],
+          "secondary_score": 1,
+          "equal_qualified_count": 1,
+          "raw_coverage_optimal": true,
+          "lex_optimal": true,
+          "held_out_violation": true
+        },
+        {
+          "list": [
+            "AC",
+            "BA",
+            "CB"
+          ],
+          "secondary_score": 0,
+          "equal_qualified_count": 1,
+          "raw_coverage_optimal": true,
+          "lex_optimal": false,
+          "held_out_violation": false
+        },
+        {
+          "list": [
+            "AC",
+            "CA",
+            "CB"
+          ],
+          "secondary_score": 0,
+          "equal_qualified_count": 1,
+          "raw_coverage_optimal": true,
+          "lex_optimal": false,
+          "held_out_violation": false
+        }
+      ],
+      "all_strict_held_out_placement_counts_by_risk_change": null
+    },
+    "four_incumbents_three_cases": {
+      "incumbent_ranks_by_metric_case_then_incumbent": [
+        [
+          [
+            3,
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            0,
+            2,
+            3
+          ],
+          [
+            2,
+            0,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            3,
+            0
+          ],
+          [
+            0,
+            2,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            3,
+            1
+          ]
+        ]
+      ],
+      "strict_held_out_insertion_positions_by_metric_case": [
+        [
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "qualification_vectors": {
+        "AB": [
+          -27,
+          9
+        ],
+        "AC": [
+          -11,
+          17
+        ],
+        "AD": [
+          5,
+          5
+        ],
+        "BA": [
+          21,
+          -15
+        ],
+        "BC": [
+          13,
+          5
+        ],
+        "BD": [
+          29,
+          -7
+        ],
+        "CA": [
+          5,
+          -23
+        ],
+        "CD": [
+          13,
+          -15
+        ],
+        "DB": [
+          -35,
+          1
+        ],
+        "DC": [
+          -19,
+          9
+        ]
+      },
+      "all_clone_proofs_by_incumbent": {
+        "A": {
+          "AB": {
+            "post": [
+              -6,
+              5
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "AC": {
+            "post": [
+              -1,
+              8
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "AD": {
+            "post": [
+              4,
+              4
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "BA": {
+            "post": [
+              6,
+              -5
+            ],
+            "weak": "5/12",
+            "strict": "115/264",
+            "strict_q": "15/22",
+            "strict_post": "-5/24"
+          },
+          "BC": {
+            "post": [
+              5,
+              3
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "BD": {
+            "post": [
+              10,
+              -1
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "CA": {
+            "post": [
+              1,
+              -8
+            ],
+            "weak": "23/28",
+            "strict": "431/504",
+            "strict_q": "17/18",
+            "strict_post": "-17/56"
+          },
+          "CD": {
+            "post": [
+              5,
+              -4
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "DB": {
+            "post": [
+              -10,
+              1
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "DC": {
+            "post": [
+              -5,
+              4
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          }
+        },
+        "B": {
+          "AB": {
+            "post": [
+              -9,
+              2
+            ],
+            "weak": "2/11",
+            "strict": "19/88",
+            "strict_q": "27/22",
+            "strict_post": "-3/8"
+          },
+          "AC": {
+            "post": [
+              -2,
+              6
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "AD": {
+            "post": [
+              2,
+              2
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "BA": {
+            "post": [
+              9,
+              -2
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "BC": {
+            "post": [
+              7,
+              4
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "BD": {
+            "post": [
+              11,
+              0
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "CA": {
+            "post": [
+              2,
+              -6
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "CD": {
+            "post": [
+              4,
+              -4
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "DB": {
+            "post": [
+              -11,
+              0
+            ],
+            "weak": "0",
+            "strict": "1/72",
+            "strict_q": "1/2",
+            "strict_post": "-11/72"
+          },
+          "DC": {
+            "post": [
+              -4,
+              4
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          }
+        },
+        "C": {
+          "AB": {
+            "post": [
+              -8,
+              4
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "AC": {
+            "post": [
+              -4,
+              5
+            ],
+            "weak": "5/9",
+            "strict": "293/504",
+            "strict_q": "13/18",
+            "strict_post": "-13/56"
+          },
+          "AD": {
+            "post": [
+              3,
+              3
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "BA": {
+            "post": [
+              8,
+              -4
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "BC": {
+            "post": [
+              4,
+              1
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "BD": {
+            "post": [
+              11,
+              -1
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "CA": {
+            "post": [
+              4,
+              -5
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "CD": {
+            "post": [
+              7,
+              -2
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "DB": {
+            "post": [
+              -11,
+              1
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "DC": {
+            "post": [
+              -7,
+              2
+            ],
+            "weak": "2/9",
+            "strict": "137/504",
+            "strict_q": "25/18",
+            "strict_post": "-25/56"
+          }
+        },
+        "D": {
+          "AB": {
+            "post": [
+              -7,
+              4
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "AC": {
+            "post": [
+              -3,
+              6
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "AD": {
+            "post": [
+              1,
+              1
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "BA": {
+            "post": [
+              7,
+              -4
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "BC": {
+            "post": [
+              4,
+              2
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "BD": {
+            "post": [
+              8,
+              -3
+            ],
+            "weak": "7/36",
+            "strict": "185/792",
+            "strict_q": "31/22",
+            "strict_post": "-31/72"
+          },
+          "CA": {
+            "post": [
+              3,
+              -6
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "CD": {
+            "post": [
+              4,
+              -5
+            ],
+            "weak": "15/28",
+            "strict": "275/504",
+            "strict_q": "5/18",
+            "strict_post": "-5/56"
+          },
+          "DB": {
+            "post": [
+              -8,
+              3
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          },
+          "DC": {
+            "post": [
+              -4,
+              5
+            ],
+            "weak": null,
+            "strict": null,
+            "strict_q": null,
+            "strict_post": null
+          }
+        }
+      },
+      "held_out_proof": {
+        "AB": {
+          "post": [
+            -6,
+            5
+          ],
+          "weak": null,
+          "strict": null,
+          "strict_q": null,
+          "strict_post": null
+        },
+        "AC": {
+          "post": [
+            -2,
+            7
+          ],
+          "weak": null,
+          "strict": null,
+          "strict_q": null,
+          "strict_post": null
+        },
+        "AD": {
+          "post": [
+            2,
+            3
+          ],
+          "weak": null,
+          "strict": null,
+          "strict_q": null,
+          "strict_post": null
+        },
+        "BA": {
+          "post": [
+            6,
+            -5
+          ],
+          "weak": "5/12",
+          "strict": "115/264",
+          "strict_q": "15/22",
+          "strict_post": "-5/24"
+        },
+        "BC": {
+          "post": [
+            4,
+            2
+          ],
+          "weak": null,
+          "strict": null,
+          "strict_q": null,
+          "strict_post": null
+        },
+        "BD": {
+          "post": [
+            8,
+            -2
+          ],
+          "weak": "7/36",
+          "strict": "71/360",
+          "strict_q": "1/10",
+          "strict_post": "-1/36"
+        },
+        "CA": {
+          "post": [
+            2,
+            -7
+          ],
+          "weak": null,
+          "strict": null,
+          "strict_q": null,
+          "strict_post": null
+        },
+        "CD": {
+          "post": [
+            4,
+            -4
+          ],
+          "weak": null,
+          "strict": null,
+          "strict_q": null,
+          "strict_post": null
+        },
+        "DB": {
+          "post": [
+            -8,
+            2
+          ],
+          "weak": null,
+          "strict": null,
+          "strict_q": null,
+          "strict_post": null
+        },
+        "DC": {
+          "post": [
+            -4,
+            4
+          ],
+          "weak": null,
+          "strict": null,
+          "strict_q": null,
+          "strict_post": null
+        }
+      },
+      "training_edges": [
+        [
+          "AB",
+          "DB"
+        ],
+        [
+          "AC",
+          "DC"
+        ],
+        [
+          "BA",
+          "CA"
+        ],
+        [
+          "BD",
+          "CD"
+        ]
+      ],
+      "held_out_edges": [
+        [
+          "BA",
+          "BD"
+        ]
+      ],
+      "equal_qualified": [
+        "AC",
+        "AD",
+        "BA",
+        "BC",
+        "BD"
+      ],
+      "equal_fragile": [],
+      "all_longest_lists": [
+        {
+          "list": [
+            "AB",
+            "AC",
+            "AD",
+            "BA",
+            "BC",
+            "BD"
+          ],
+          "secondary_score": 5,
+          "equal_qualified_count": 5,
+          "raw_coverage_optimal": true,
+          "lex_optimal": true,
+          "held_out_violation": true
+        },
+        {
+          "list": [
+            "AB",
+            "AC",
+            "AD",
+            "BA",
+            "BC",
+            "CD"
+          ],
+          "secondary_score": 4,
+          "equal_qualified_count": 4,
+          "raw_coverage_optimal": false,
+          "lex_optimal": false,
+          "held_out_violation": false
+        },
+        {
+          "list": [
+            "AB",
+            "AC",
+            "AD",
+            "BC",
+            "BD",
+            "CA"
+          ],
+          "secondary_score": 4,
+          "equal_qualified_count": 4,
+          "raw_coverage_optimal": false,
+          "lex_optimal": false,
+          "held_out_violation": false
+        },
+        {
+          "list": [
+            "AB",
+            "AC",
+            "AD",
+            "BC",
+            "CA",
+            "CD"
+          ],
+          "secondary_score": 3,
+          "equal_qualified_count": 3,
+          "raw_coverage_optimal": false,
+          "lex_optimal": false,
+          "held_out_violation": false
+        },
+        {
+          "list": [
+            "AB",
+            "AD",
+            "BA",
+            "BC",
+            "BD",
+            "DC"
+          ],
+          "secondary_score": 4,
+          "equal_qualified_count": 4,
+          "raw_coverage_optimal": false,
+          "lex_optimal": false,
+          "held_out_violation": true
+        },
+        {
+          "list": [
+            "AB",
+            "AD",
+            "BA",
+            "BC",
+            "CD",
+            "DC"
+          ],
+          "secondary_score": 3,
+          "equal_qualified_count": 3,
+          "raw_coverage_optimal": false,
+          "lex_optimal": false,
+          "held_out_violation": false
+        },
+        {
+          "list": [
+            "AB",
+            "AD",
+            "BC",
+            "BD",
+            "CA",
+            "DC"
+          ],
+          "secondary_score": 3,
+          "equal_qualified_count": 3,
+          "raw_coverage_optimal": false,
+          "lex_optimal": false,
+          "held_out_violation": false
+        },
+        {
+          "list": [
+            "AB",
+            "AD",
+            "BC",
+            "CA",
+            "CD",
+            "DC"
+          ],
+          "secondary_score": 2,
+          "equal_qualified_count": 2,
+          "raw_coverage_optimal": false,
+          "lex_optimal": false,
+          "held_out_violation": false
+        },
+        {
+          "list": [
+            "AC",
+            "AD",
+            "BA",
+            "BC",
+            "BD",
+            "DB"
+          ],
+          "secondary_score": 5,
+          "equal_qualified_count": 5,
+          "raw_coverage_optimal": true,
+          "lex_optimal": true,
+          "held_out_violation": true
+        },
+        {
+          "list": [
+            "AC",
+            "AD",
+            "BA",
+            "BC",
+            "CD",
+            "DB"
+          ],
+          "secondary_score": 4,
+          "equal_qualified_count": 4,
+          "raw_coverage_optimal": false,
+          "lex_optimal": false,
+          "held_out_violation": false
+        },
+        {
+          "list": [
+            "AC",
+            "AD",
+            "BC",
+            "BD",
+            "CA",
+            "DB"
+          ],
+          "secondary_score": 4,
+          "equal_qualified_count": 4,
+          "raw_coverage_optimal": false,
+          "lex_optimal": false,
+          "held_out_violation": false
+        },
+        {
+          "list": [
+            "AC",
+            "AD",
+            "BC",
+            "CA",
+            "CD",
+            "DB"
+          ],
+          "secondary_score": 3,
+          "equal_qualified_count": 3,
+          "raw_coverage_optimal": false,
+          "lex_optimal": false,
+          "held_out_violation": false
+        },
+        {
+          "list": [
+            "AD",
+            "BA",
+            "BC",
+            "BD",
+            "DB",
+            "DC"
+          ],
+          "secondary_score": 4,
+          "equal_qualified_count": 4,
+          "raw_coverage_optimal": false,
+          "lex_optimal": false,
+          "held_out_violation": true
+        },
+        {
+          "list": [
+            "AD",
+            "BA",
+            "BC",
+            "CD",
+            "DB",
+            "DC"
+          ],
+          "secondary_score": 3,
+          "equal_qualified_count": 3,
+          "raw_coverage_optimal": false,
+          "lex_optimal": false,
+          "held_out_violation": false
+        },
+        {
+          "list": [
+            "AD",
+            "BC",
+            "BD",
+            "CA",
+            "DB",
+            "DC"
+          ],
+          "secondary_score": 3,
+          "equal_qualified_count": 3,
+          "raw_coverage_optimal": false,
+          "lex_optimal": false,
+          "held_out_violation": false
+        },
+        {
+          "list": [
+            "AD",
+            "BC",
+            "CA",
+            "CD",
+            "DB",
+            "DC"
+          ],
+          "secondary_score": 2,
+          "equal_qualified_count": 2,
+          "raw_coverage_optimal": false,
+          "lex_optimal": false,
+          "held_out_violation": false
+        }
+      ],
+      "all_strict_held_out_placement_counts_by_risk_change": {
+        "0/16 -> 0/2": 14079,
+        "4/16 -> 2/2": 224,
+        "8/16 -> 2/2": 84,
+        "4/16 -> 0/2": 917,
+        "8/16 -> 0/2": 115,
+        "16/16 -> 2/2": 18,
+        "8/16 -> 1/2": 45,
+        "4/16 -> 1/2": 143
+      }
+    }
+  },
+  "exhaustive_smaller_dimension": {
+    "boards": 36,
+    "evaluated_releases": 576,
+    "boards_with_changed_optima": 12,
+    "raises": 0,
+    "forces": 0
+  }
+}

@@ -1,0 +1,3 @@
+tag,space,policy,claim1_a,claim1_b,claim2_a,claim2_b,weak_witness_exit,strict_scenarios_excluded
+cellular_iid_5000,simplex,addition,CellOT,scGen,scGen,inVAE,,1
+cellular_ood_5000,simplex,both,biolord,CellOT,scGen,biolord,inVAE,12

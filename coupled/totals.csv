@@ -1,0 +1,3 @@
+space,budget,eligible,J_unanchored,J_shared_min,I_unanchored,I_shared_min,U_unanchored,U_shared_min,J_separate_exits_unanchored,J_separate_exits_shared_min,I_separate_exits_unanchored,I_separate_exits_shared_min,J_independent_min,I_when_J_min,I_when_J_max,U_when_J_min,U_when_J_max,I_independent_min,J_when_I_min,J_when_I_max,U_when_I_min,U_when_I_max,U_independent_min,J_when_U_min,J_when_U_max,I_when_U_min,I_when_U_max
+near,28,750,24,7,69,12,173,26,29,7,83,13,7,12,19,29,58,11,7,7,33,41,19,10,10,17,17
+simplex,28,1078,51,30,168,92,594,272,57,32,182,105,25,97,142,301,426,90,33,35,355,391,248,35,35,122,122

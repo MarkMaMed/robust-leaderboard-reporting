@@ -1,0 +1,9 @@
+space,policy,mode,eligible,zero,one,upper,edges,greedy,search_nodes
+simplex,addition,shared,1380,204,693,693,3165,692,9
+simplex,addition,separate,1380,204,364,364,37862,360,80
+simplex,both,shared,1380,193,520,520,15271,517,207
+simplex,both,separate,1380,193,333,333,41088,332,92
+near,addition,shared,958,507,775,775,403,775,0
+near,addition,separate,958,507,591,591,4894,591,0
+near,both,shared,958,480,694,694,1351,694,1
+near,both,separate,958,480,561,561,5896,560,2

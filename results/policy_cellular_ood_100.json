@@ -1,0 +1,6012 @@
+{
+ "names": [
+  "CellOT",
+  "SCREEN",
+  "baseControl",
+  "baseMLP",
+  "baseReg",
+  "biolord",
+  "inVAE",
+  "scDisInFact",
+  "scGen",
+  "scPRAM",
+  "scPreGAN",
+  "scVIDR",
+  "trVAE",
+  "trainMean"
+ ],
+ "metrics": [
+  "Rank_pcc",
+  "Rank_edistance",
+  "Rank_mse",
+  "Rank_deg",
+  "Rank_was",
+  "Rank_sym"
+ ],
+ "chosen": [
+  "baseMLP",
+  "baseReg",
+  "biolord",
+  "scDisInFact",
+  "scPRAM",
+  "trVAE",
+  "trainMean"
+ ],
+ "claims": [
+  {
+   "a": "CellOT",
+   "b": "SCREEN",
+   "lead_sums": [
+    683,
+    873,
+    583,
+    -697,
+    436,
+    1375
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-13593/220160",
+   "min_weights": [
+    0,
+    0,
+    3003,
+    2117,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CellOT",
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "CellOT",
+   "b": "baseControl",
+   "lead_sums": [
+    1519,
+    -81,
+    433,
+    83,
+    1224,
+    692
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-1513/141040",
+   "min_weights": [
+    0,
+    117,
+    0,
+    539,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "CellOT",
+   "b": "baseMLP",
+   "lead_sums": [
+    1188,
+    1362,
+    1249,
+    -458,
+    1051,
+    1721
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-70191/1415560",
+   "min_weights": [
+    2047,
+    0,
+    0,
+    4537,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "CellOT",
+   "b": "baseReg",
+   "lead_sums": [
+    1193,
+    1277,
+    1034,
+    248,
+    803,
+    628
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "113/215",
+   "min_weights": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "CellOT",
+   "b": "biolord",
+   "lead_sums": [
+    402,
+    369,
+    -117,
+    334,
+    -255,
+    -156
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-119/29756",
+   "min_weights": [
+    683,
+    0,
+    1393,
+    0,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CellOT",
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "CellOT",
+   "b": "inVAE",
+   "lead_sums": [
+    233,
+    136,
+    -166,
+    -119,
+    -219,
+    25
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "1959/89440",
+   "min_weights": [
+    115,
+    0,
+    0,
+    0,
+    0,
+    717
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "CellOT",
+   "b": "scDisInFact",
+   "lead_sums": [
+    1114,
+    1775,
+    1668,
+    499,
+    1634,
+    -158
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "711/220160",
+   "min_weights": [
+    0,
+    0,
+    0,
+    0,
+    121,
+    903
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "CellOT",
+   "b": "scGen",
+   "lead_sums": [
+    65,
+    62,
+    -144,
+    158,
+    -211,
+    -60
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "6019/79120",
+   "min_weights": [
+    353,
+    0,
+    0,
+    0,
+    15,
+    0
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "CellOT",
+   "b": "scPRAM",
+   "lead_sums": [
+    298,
+    -537,
+    -99,
+    -1001,
+    232,
+    1138
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-13597/212076",
+   "min_weights": [
+    0,
+    0,
+    0,
+    713,
+    4219,
+    0
+   ],
+   "min_roster": [
+    "CellOT",
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "CellOT",
+   "b": "scPreGAN",
+   "lead_sums": [
+    476,
+    271,
+    721,
+    -966,
+    1065,
+    740
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-189/88580",
+   "min_weights": [
+    4079,
+    0,
+    0,
+    1689,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CellOT",
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "CellOT",
+   "b": "scVIDR",
+   "lead_sums": [
+    197,
+    91,
+    -125,
+    188,
+    -123,
+    -100
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "9689/85140",
+   "min_weights": [
+    205,
+    0,
+    0,
+    0,
+    0,
+    191
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "CellOT",
+   "b": "trVAE",
+   "lead_sums": [
+    -129,
+    276,
+    -216,
+    -367,
+    -340,
+    268
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "17691/522880",
+   "min_weights": [
+    0,
+    0,
+    0,
+    0,
+    857,
+    1575
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "CellOT",
+   "b": "trainMean",
+   "lead_sums": [
+    122,
+    -142,
+    332,
+    220,
+    1275,
+    711
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "4207/62264",
+   "min_weights": [
+    0,
+    665,
+    0,
+    783,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CellOT",
+    "SCREEN",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "SCREEN",
+   "b": "CellOT",
+   "lead_sums": [
+    -683,
+    -873,
+    -583,
+    697,
+    -436,
+    -1375
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "937/11868",
+   "min_weights": [
+    2573,
+    0,
+    0,
+    2947,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CellOT",
+    "SCREEN",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scPreGAN",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "SCREEN",
+   "b": "baseControl",
+   "lead_sums": [
+    836,
+    -954,
+    -150,
+    780,
+    788,
+    -683
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-5447/89870",
+   "min_weights": [
+    0,
+    0,
+    0,
+    421,
+    0,
+    415
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "SCREEN",
+   "b": "baseMLP",
+   "lead_sums": [
+    505,
+    489,
+    666,
+    239,
+    615,
+    346
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "23/43",
+   "min_weights": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "SCREEN",
+   "b": "baseReg",
+   "lead_sums": [
+    510,
+    404,
+    451,
+    945,
+    367,
+    -747
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-243571/1455120",
+   "min_weights": [
+    0,
+    0,
+    0,
+    3203,
+    0,
+    3565
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "SCREEN",
+   "b": "biolord",
+   "lead_sums": [
+    -281,
+    -504,
+    -700,
+    1031,
+    -691,
+    -1531
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "20029/367220",
+   "min_weights": [
+    0,
+    0,
+    0,
+    2113,
+    0,
+    1303
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "SCREEN",
+   "b": "inVAE",
+   "lead_sums": [
+    -450,
+    -737,
+    -749,
+    578,
+    -655,
+    -1350
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "5687/58910",
+   "min_weights": [
+    0,
+    0,
+    0,
+    315,
+    233,
+    0
+   ],
+   "min_roster": [
+    "CellOT",
+    "SCREEN",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "SCREEN",
+   "b": "scDisInFact",
+   "lead_sums": [
+    431,
+    902,
+    1085,
+    1196,
+    1198,
+    -1533
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "13814/586735",
+   "min_weights": [
+    0,
+    0,
+    0,
+    6347,
+    0,
+    4569
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "SCREEN",
+   "b": "scGen",
+   "lead_sums": [
+    -618,
+    -811,
+    -727,
+    855,
+    -647,
+    -1435
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "14329/1266780",
+   "min_weights": [
+    3205,
+    0,
+    0,
+    2687,
+    0,
+    0
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scPreGAN",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "SCREEN",
+   "b": "scPreGAN",
+   "lead_sums": [
+    -207,
+    -602,
+    138,
+    -269,
+    629,
+    -635
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "6521/96535",
+   "min_weights": [
+    0,
+    0,
+    0,
+    2301,
+    1291,
+    0
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "SCREEN",
+   "b": "scVIDR",
+   "lead_sums": [
+    -486,
+    -782,
+    -708,
+    885,
+    -559,
+    -1475
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "14317/393020",
+   "min_weights": [
+    3325,
+    0,
+    0,
+    2159,
+    0,
+    0
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scPreGAN",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "SCREEN",
+   "b": "trVAE",
+   "lead_sums": [
+    -812,
+    -597,
+    -799,
+    330,
+    -776,
+    -1107
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "21879/951160",
+   "min_weights": [
+    0,
+    0,
+    0,
+    3319,
+    1105,
+    0
+   ],
+   "min_roster": [
+    "CellOT",
+    "SCREEN",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "SCREEN",
+   "b": "trainMean",
+   "lead_sums": [
+    -561,
+    -1015,
+    -251,
+    917,
+    839,
+    -664
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-1639/26660",
+   "min_weights": [
+    0,
+    0,
+    0,
+    957,
+    0,
+    1151
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseControl",
+   "b": "CellOT",
+   "lead_sums": [
+    -1519,
+    81,
+    -433,
+    -83,
+    -1224,
+    -692
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "175123/1376000",
+   "min_weights": [
+    109,
+    6291,
+    0,
+    0,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CellOT",
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseControl",
+   "b": "SCREEN",
+   "lead_sums": [
+    -836,
+    954,
+    150,
+    -780,
+    -788,
+    683
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-372691/1539400",
+   "min_weights": [
+    3601,
+    3559,
+    0,
+    0,
+    0,
+    0
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseControl",
+   "b": "baseMLP",
+   "lead_sums": [
+    -331,
+    1443,
+    816,
+    -541,
+    -173,
+    1029
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-26297/190705",
+   "min_weights": [
+    5557,
+    1539,
+    0,
+    0,
+    0,
+    0
+   ],
+   "min_roster": [
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseControl",
+   "b": "baseReg",
+   "lead_sums": [
+    -326,
+    1358,
+    601,
+    165,
+    -421,
+    -64
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-91559/509980",
+   "min_weights": [
+    0,
+    633,
+    0,
+    0,
+    1739,
+    0
+   ],
+   "min_roster": [
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseControl",
+   "b": "biolord",
+   "lead_sums": [
+    -1117,
+    450,
+    -550,
+    251,
+    -1479,
+    -848
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-285361/1347620",
+   "min_weights": [
+    1585,
+    4683,
+    0,
+    0,
+    0,
+    0
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseControl",
+   "b": "inVAE",
+   "lead_sums": [
+    -1286,
+    217,
+    -599,
+    -202,
+    -1443,
+    -667
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "535/14362",
+   "min_weights": [
+    653,
+    5359,
+    0,
+    0,
+    0,
+    0
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseControl",
+   "b": "scDisInFact",
+   "lead_sums": [
+    -405,
+    1856,
+    1235,
+    416,
+    410,
+    -850
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-359421/1944460",
+   "min_weights": [
+    7209,
+    1835,
+    0,
+    0,
+    0,
+    0
+   ],
+   "min_roster": [
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseControl",
+   "b": "scGen",
+   "lead_sums": [
+    -1454,
+    143,
+    -577,
+    75,
+    -1435,
+    -752
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "36936/328735",
+   "min_weights": [
+    85,
+    0,
+    0,
+    6031,
+    0,
+    0
+   ],
+   "min_roster": [
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseControl",
+   "b": "scPRAM",
+   "lead_sums": [
+    -1221,
+    -456,
+    -532,
+    -1084,
+    -992,
+    446
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "46167/358405",
+   "min_weights": [
+    1569,
+    0,
+    0,
+    0,
+    0,
+    5099
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseControl",
+   "b": "scPreGAN",
+   "lead_sums": [
+    -1043,
+    352,
+    288,
+    -1049,
+    -159,
+    48
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "12433/599850",
+   "min_weights": [
+    1193,
+    4387,
+    0,
+    0,
+    0,
+    0
+   ],
+   "min_roster": [
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseControl",
+   "b": "scVIDR",
+   "lead_sums": [
+    -1322,
+    172,
+    -558,
+    105,
+    -1347,
+    -792
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "127371/1227220",
+   "min_weights": [
+    205,
+    0,
+    0,
+    5503,
+    0,
+    0
+   ],
+   "min_roster": [
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scPreGAN",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseControl",
+   "b": "trVAE",
+   "lead_sums": [
+    -1648,
+    357,
+    -649,
+    -450,
+    -1564,
+    -424
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-166309/1724300",
+   "min_weights": [
+    1213,
+    6807,
+    0,
+    0,
+    0,
+    0
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseControl",
+   "b": "trainMean",
+   "lead_sums": [
+    -1397,
+    -61,
+    -101,
+    137,
+    51,
+    19
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "3117/73960",
+   "min_weights": [
+    0,
+    0,
+    0,
+    11,
+    333,
+    0
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseMLP",
+   "b": "CellOT",
+   "lead_sums": [
+    -1188,
+    -1362,
+    -1249,
+    458,
+    -1051,
+    -1721
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "3759/176945",
+   "min_weights": [
+    1617,
+    0,
+    0,
+    4967,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scPreGAN",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseMLP",
+   "b": "baseControl",
+   "lead_sums": [
+    331,
+    -1443,
+    -816,
+    541,
+    173,
+    -1029
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-27199/675100",
+   "min_weights": [
+    0,
+    0,
+    0,
+    4331,
+    0,
+    1949
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseMLP",
+   "b": "baseReg",
+   "lead_sums": [
+    5,
+    -85,
+    -215,
+    706,
+    -248,
+    -1093
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-247679/1547140",
+   "min_weights": [
+    0,
+    0,
+    0,
+    4587,
+    0,
+    2609
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseMLP",
+   "b": "biolord",
+   "lead_sums": [
+    -786,
+    -993,
+    -1366,
+    792,
+    -1306,
+    -1877
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-7775/90472",
+   "min_weights": [
+    2953,
+    0,
+    0,
+    3359,
+    0,
+    0
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseMLP",
+   "b": "inVAE",
+   "lead_sums": [
+    -955,
+    -1226,
+    -1415,
+    339,
+    -1270,
+    -1696
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "28801/556420",
+   "min_weights": [
+    1141,
+    0,
+    0,
+    4035,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scPreGAN",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseMLP",
+   "b": "scDisInFact",
+   "lead_sums": [
+    -74,
+    413,
+    419,
+    957,
+    583,
+    -1879
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-6538/152435",
+   "min_weights": [
+    0,
+    0,
+    0,
+    7731,
+    0,
+    3613
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseMLP",
+   "b": "scGen",
+   "lead_sums": [
+    -1123,
+    -1300,
+    -1393,
+    616,
+    -1262,
+    -1781
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-119119/1495540",
+   "min_weights": [
+    2249,
+    0,
+    0,
+    4707,
+    0,
+    0
+   ],
+   "min_roster": [
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scPreGAN",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseMLP",
+   "b": "scVIDR",
+   "lead_sums": [
+    -991,
+    -1271,
+    -1374,
+    646,
+    -1174,
+    -1821
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-50339/703910",
+   "min_weights": [
+    2369,
+    0,
+    0,
+    4179,
+    0,
+    0
+   ],
+   "min_roster": [
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scPreGAN",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseMLP",
+   "b": "trVAE",
+   "lead_sums": [
+    -1317,
+    -1086,
+    -1465,
+    91,
+    -1391,
+    -1453
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "25483/637260",
+   "min_weights": [
+    0,
+    0,
+    0,
+    5779,
+    149,
+    0
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseMLP",
+   "b": "trainMean",
+   "lead_sums": [
+    -1066,
+    -1504,
+    -917,
+    678,
+    224,
+    -1010
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-16569/132655",
+   "min_weights": [
+    0,
+    0,
+    0,
+    0,
+    4255,
+    681
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseReg",
+   "b": "SCREEN",
+   "lead_sums": [
+    -510,
+    -404,
+    -451,
+    -945,
+    -367,
+    747
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "149/7740",
+   "min_weights": [
+    0,
+    0,
+    0,
+    59,
+    0,
+    85
+   ],
+   "min_roster": [
+    "CellOT",
+    "SCREEN",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseReg",
+   "b": "baseControl",
+   "lead_sums": [
+    326,
+    -1358,
+    -601,
+    -165,
+    421,
+    64
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-6107/305730",
+   "min_weights": [
+    0,
+    41,
+    0,
+    0,
+    0,
+    5647
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseReg",
+   "b": "baseMLP",
+   "lead_sums": [
+    -5,
+    85,
+    215,
+    -706,
+    248,
+    1093
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-108851/1547140",
+   "min_weights": [
+    0,
+    0,
+    0,
+    4157,
+    0,
+    3039
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseReg",
+   "b": "biolord",
+   "lead_sums": [
+    -791,
+    -908,
+    -1151,
+    86,
+    -1058,
+    -784
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "3894/37711",
+   "min_weights": [
+    129,
+    0,
+    0,
+    3379,
+    0,
+    0
+   ],
+   "min_roster": [
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scPreGAN",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseReg",
+   "b": "scDisInFact",
+   "lead_sums": [
+    -79,
+    498,
+    634,
+    251,
+    831,
+    -786
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-24869/231770",
+   "min_weights": [
+    0,
+    0,
+    0,
+    0,
+    3359,
+    3109
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseReg",
+   "b": "scPRAM",
+   "lead_sums": [
+    -895,
+    -1814,
+    -1133,
+    -1249,
+    -571,
+    510
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-85867/1998640",
+   "min_weights": [
+    0,
+    1825,
+    0,
+    0,
+    0,
+    7471
+   ],
+   "min_roster": [
+    "CellOT",
+    "SCREEN",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseReg",
+   "b": "scPreGAN",
+   "lead_sums": [
+    -717,
+    -1006,
+    -313,
+    -1214,
+    262,
+    112
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "32821/841940",
+   "min_weights": [
+    833,
+    0,
+    0,
+    0,
+    3083,
+    0
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scPreGAN",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "baseReg",
+   "b": "trainMean",
+   "lead_sums": [
+    -1071,
+    -1419,
+    -702,
+    -28,
+    472,
+    83
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-63851/992440",
+   "min_weights": [
+    117,
+    0,
+    0,
+    0,
+    0,
+    4499
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "biolord",
+   "b": "CellOT",
+   "lead_sums": [
+    -402,
+    -369,
+    117,
+    -334,
+    255,
+    156
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-991/148780",
+   "min_weights": [
+    253,
+    0,
+    1823,
+    0,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scPreGAN",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "biolord",
+   "b": "SCREEN",
+   "lead_sums": [
+    281,
+    504,
+    700,
+    -1031,
+    691,
+    1531
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-16033/493640",
+   "min_weights": [
+    0,
+    0,
+    0,
+    2549,
+    4339,
+    0
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "biolord",
+   "b": "baseControl",
+   "lead_sums": [
+    1117,
+    -450,
+    550,
+    -251,
+    1479,
+    848
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "7607/945140",
+   "min_weights": [
+    0,
+    0,
+    0,
+    3177,
+    0,
+    1219
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "biolord",
+   "b": "baseMLP",
+   "lead_sums": [
+    786,
+    993,
+    1366,
+    -792,
+    1306,
+    1877
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-28471/902140",
+   "min_weights": [
+    0,
+    0,
+    0,
+    5009,
+    3383,
+    0
+   ],
+   "min_roster": [
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "biolord",
+   "b": "baseReg",
+   "lead_sums": [
+    791,
+    908,
+    1151,
+    -86,
+    1058,
+    784
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "173/15136",
+   "min_weights": [
+    0,
+    0,
+    0,
+    309,
+    43,
+    0
+   ],
+   "min_roster": [
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "biolord",
+   "b": "inVAE",
+   "lead_sums": [
+    -169,
+    -233,
+    -49,
+    -453,
+    36,
+    181
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "3509/27262",
+   "min_weights": [
+    0,
+    0,
+    0,
+    509,
+    0,
+    2027
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "biolord",
+   "b": "scDisInFact",
+   "lead_sums": [
+    712,
+    1406,
+    1785,
+    165,
+    1889,
+    -2
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "8927/71810",
+   "min_weights": [
+    0,
+    0,
+    0,
+    223,
+    0,
+    445
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "biolord",
+   "b": "scGen",
+   "lead_sums": [
+    -337,
+    -307,
+    -27,
+    -176,
+    44,
+    96
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "83/688",
+   "min_weights": [
+    0,
+    0,
+    0,
+    0,
+    13,
+    3
+   ],
+   "min_roster": [
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "biolord",
+   "b": "scPRAM",
+   "lead_sums": [
+    -104,
+    -906,
+    18,
+    -1335,
+    487,
+    1294
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-76491/783460",
+   "min_weights": [
+    0,
+    0,
+    0,
+    1733,
+    5555,
+    0
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "biolord",
+   "b": "scPreGAN",
+   "lead_sums": [
+    74,
+    -98,
+    838,
+    -1300,
+    1320,
+    896
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "311/112660",
+   "min_weights": [
+    0,
+    0,
+    0,
+    1013,
+    1083,
+    0
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "biolord",
+   "b": "scVIDR",
+   "lead_sums": [
+    -205,
+    -278,
+    -8,
+    -146,
+    132,
+    56
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "35231/239080",
+   "min_weights": [
+    0,
+    0,
+    0,
+    313,
+    799,
+    0
+   ],
+   "min_roster": [
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "biolord",
+   "b": "trVAE",
+   "lead_sums": [
+    -531,
+    -93,
+    -99,
+    -701,
+    -85,
+    424
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "1027/89956",
+   "min_weights": [
+    0,
+    0,
+    1481,
+    0,
+    0,
+    611
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "biolord",
+   "b": "trainMean",
+   "lead_sums": [
+    -280,
+    -511,
+    449,
+    -114,
+    1530,
+    867
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-609/55040",
+   "min_weights": [
+    0,
+    527,
+    753,
+    0,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "inVAE",
+   "b": "CellOT",
+   "lead_sums": [
+    -233,
+    -136,
+    166,
+    119,
+    219,
+    -25
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "34427/343140",
+   "min_weights": [
+    449,
+    0,
+    1147,
+    0,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "inVAE",
+   "b": "SCREEN",
+   "lead_sums": [
+    450,
+    737,
+    749,
+    -578,
+    655,
+    1350
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-113119/1060380",
+   "min_weights": [
+    0,
+    0,
+    0,
+    2405,
+    2527,
+    0
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "inVAE",
+   "b": "baseControl",
+   "lead_sums": [
+    1286,
+    -217,
+    599,
+    202,
+    1443,
+    667
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "30461/430860",
+   "min_weights": [
+    361,
+    1643,
+    0,
+    0,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "inVAE",
+   "b": "baseMLP",
+   "lead_sums": [
+    955,
+    1226,
+    1415,
+    -339,
+    1270,
+    1696
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-11476/345935",
+   "min_weights": [
+    0,
+    0,
+    0,
+    4865,
+    1571,
+    0
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "inVAE",
+   "b": "baseReg",
+   "lead_sums": [
+    960,
+    1141,
+    1200,
+    367,
+    1022,
+    603
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "189/215",
+   "min_weights": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "min_roster": [
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "inVAE",
+   "b": "biolord",
+   "lead_sums": [
+    169,
+    233,
+    49,
+    453,
+    -36,
+    -181
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-173/173720",
+   "min_weights": [
+    0,
+    0,
+    1597,
+    19,
+    0,
+    0
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scPRAM",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "inVAE",
+   "b": "scDisInFact",
+   "lead_sums": [
+    881,
+    1639,
+    1834,
+    618,
+    1853,
+    -183
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "6157/344430",
+   "min_weights": [
+    0,
+    0,
+    0,
+    947,
+    0,
+    2257
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "inVAE",
+   "b": "scGen",
+   "lead_sums": [
+    -168,
+    -74,
+    22,
+    277,
+    8,
+    -85
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "10223/219300",
+   "min_weights": [
+    0,
+    0,
+    893,
+    127,
+    0,
+    0
+   ],
+   "min_roster": [
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "inVAE",
+   "b": "scPRAM",
+   "lead_sums": [
+    65,
+    -673,
+    67,
+    -882,
+    451,
+    1113
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-178103/1146380",
+   "min_weights": [
+    0,
+    0,
+    0,
+    1589,
+    3743,
+    0
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "inVAE",
+   "b": "scPreGAN",
+   "lead_sums": [
+    243,
+    135,
+    887,
+    -847,
+    1284,
+    715
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-48169/366532",
+   "min_weights": [
+    0,
+    0,
+    0,
+    4921,
+    3603,
+    0
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "inVAE",
+   "b": "scVIDR",
+   "lead_sums": [
+    -36,
+    -45,
+    41,
+    307,
+    96,
+    -125
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "201/11438",
+   "min_weights": [
+    0,
+    0,
+    1013,
+    51,
+    0,
+    0
+   ],
+   "min_roster": [
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scPRAM",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "inVAE",
+   "b": "trVAE",
+   "lead_sums": [
+    -362,
+    140,
+    -50,
+    -248,
+    -121,
+    243
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "801/62995",
+   "min_weights": [
+    0,
+    0,
+    757,
+    0,
+    0,
+    415
+   ],
+   "min_roster": [
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "inVAE",
+   "b": "trainMean",
+   "lead_sums": [
+    -111,
+    -278,
+    498,
+    339,
+    1494,
+    686
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "545/104748",
+   "min_weights": [
+    1777,
+    0,
+    659,
+    0,
+    0,
+    0
+   ],
+   "min_roster": [
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scDisInFact",
+   "b": "CellOT",
+   "lead_sums": [
+    -1114,
+    -1775,
+    -1668,
+    -499,
+    -1634,
+    158
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-75807/1541120",
+   "min_weights": [
+    0,
+    0,
+    0,
+    0,
+    417,
+    6751
+   ],
+   "min_roster": [
+    "CellOT",
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scDisInFact",
+   "b": "SCREEN",
+   "lead_sums": [
+    -431,
+    -902,
+    -1085,
+    -1196,
+    -1198,
+    1533
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-583033/2094100",
+   "min_weights": [
+    0,
+    5917,
+    0,
+    0,
+    0,
+    3823
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scDisInFact",
+   "b": "baseControl",
+   "lead_sums": [
+    405,
+    -1856,
+    -1235,
+    -416,
+    -410,
+    850
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-893/3870",
+   "min_weights": [
+    0,
+    0,
+    0,
+    0,
+    91,
+    53
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scDisInFact",
+   "b": "baseMLP",
+   "lead_sums": [
+    74,
+    -413,
+    -419,
+    -957,
+    -583,
+    1879
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-234979/985560",
+   "min_weights": [
+    0,
+    7301,
+    0,
+    0,
+    0,
+    1867
+   ],
+   "min_roster": [
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scDisInFact",
+   "b": "baseReg",
+   "lead_sums": [
+    79,
+    -498,
+    -634,
+    -251,
+    -831,
+    786
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-567101/1390620",
+   "min_weights": [
+    0,
+    0,
+    0,
+    0,
+    2929,
+    3539
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scDisInFact",
+   "b": "inVAE",
+   "lead_sums": [
+    -881,
+    -1639,
+    -1834,
+    -618,
+    -1853,
+    183
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "3799/688860",
+   "min_weights": [
+    0,
+    0,
+    0,
+    517,
+    0,
+    2687
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scDisInFact",
+   "b": "scGen",
+   "lead_sums": [
+    -1049,
+    -1713,
+    -1812,
+    -341,
+    -1845,
+    98
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "5949/94385",
+   "min_weights": [
+    0,
+    0,
+    0,
+    177,
+    0,
+    1579
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scDisInFact",
+   "b": "scPRAM",
+   "lead_sums": [
+    -816,
+    -2312,
+    -1767,
+    -1500,
+    -1402,
+    1296
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-278557/1160140",
+   "min_weights": [
+    0,
+    0,
+    0,
+    0,
+    4969,
+    5823
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scDisInFact",
+   "b": "scPreGAN",
+   "lead_sums": [
+    -638,
+    -1504,
+    -947,
+    -1465,
+    -569,
+    898
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-62288/315405",
+   "min_weights": [
+    0,
+    0,
+    0,
+    0,
+    3377,
+    2491
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scDisInFact",
+   "b": "scVIDR",
+   "lead_sums": [
+    -917,
+    -1684,
+    -1793,
+    -311,
+    -1757,
+    58
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "3667/31734",
+   "min_weights": [
+    0,
+    0,
+    0,
+    17,
+    0,
+    1459
+   ],
+   "min_roster": [
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scPRAM",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scDisInFact",
+   "b": "trVAE",
+   "lead_sums": [
+    -1243,
+    -1499,
+    -1884,
+    -866,
+    -1974,
+    426
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "2392/82775",
+   "min_weights": [
+    0,
+    1489,
+    0,
+    0,
+    0,
+    6211
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scDisInFact",
+   "b": "trainMean",
+   "lead_sums": [
+    -992,
+    -1917,
+    -1336,
+    -279,
+    -359,
+    869
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-113989/528040",
+   "min_weights": [
+    0,
+    0,
+    0,
+    0,
+    3261,
+    1651
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scGen",
+   "b": "CellOT",
+   "lead_sums": [
+    -65,
+    -62,
+    144,
+    -158,
+    211,
+    60
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "751/10492",
+   "min_weights": [
+    0,
+    25,
+    0,
+    0,
+    0,
+    463
+   ],
+   "min_roster": [
+    "CellOT",
+    "SCREEN",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scGen",
+   "b": "SCREEN",
+   "lead_sums": [
+    618,
+    811,
+    727,
+    -855,
+    647,
+    1435
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "31061/633390",
+   "min_weights": [
+    3635,
+    0,
+    0,
+    2257,
+    0,
+    0
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scGen",
+   "b": "baseControl",
+   "lead_sums": [
+    1454,
+    -143,
+    577,
+    -75,
+    1435,
+    752
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "49273/711220",
+   "min_weights": [
+    0,
+    0,
+    0,
+    2793,
+    0,
+    515
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scGen",
+   "b": "baseMLP",
+   "lead_sums": [
+    1123,
+    1300,
+    1393,
+    -616,
+    1262,
+    1781
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "843/31820",
+   "min_weights": [
+    57,
+    0,
+    0,
+    91,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scGen",
+   "b": "baseReg",
+   "lead_sums": [
+    1128,
+    1215,
+    1178,
+    90,
+    1014,
+    688
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "47/215",
+   "min_weights": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "min_roster": [
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scGen",
+   "b": "biolord",
+   "lead_sums": [
+    337,
+    307,
+    27,
+    176,
+    -44,
+    -96
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "788/17329",
+   "min_weights": [
+    0,
+    599,
+    0,
+    0,
+    0,
+    1013
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scGen",
+   "b": "inVAE",
+   "lead_sums": [
+    168,
+    74,
+    -22,
+    -277,
+    -8,
+    85
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "69/1118",
+   "min_weights": [
+    0,
+    49,
+    0,
+    3,
+    0,
+    0
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scGen",
+   "b": "scDisInFact",
+   "lead_sums": [
+    1049,
+    1713,
+    1812,
+    341,
+    1845,
+    -98
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "8481/94385",
+   "min_weights": [
+    0,
+    0,
+    0,
+    607,
+    0,
+    1149
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scGen",
+   "b": "scPRAM",
+   "lead_sums": [
+    233,
+    -599,
+    45,
+    -1159,
+    443,
+    1198
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "1859/76540",
+   "min_weights": [
+    0,
+    0,
+    0,
+    173,
+    539,
+    0
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scGen",
+   "b": "scPreGAN",
+   "lead_sums": [
+    411,
+    209,
+    865,
+    -1124,
+    1276,
+    800
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "26067/827320",
+   "min_weights": [
+    0,
+    0,
+    0,
+    2985,
+    0,
+    4711
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scGen",
+   "b": "scVIDR",
+   "lead_sums": [
+    132,
+    29,
+    19,
+    30,
+    88,
+    -40
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "2059/13760",
+   "min_weights": [
+    0,
+    0,
+    0,
+    0,
+    375,
+    137
+   ],
+   "min_roster": [
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scGen",
+   "b": "trVAE",
+   "lead_sums": [
+    -194,
+    214,
+    -72,
+    -525,
+    -129,
+    328
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-10443/635540",
+   "min_weights": [
+    0,
+    2315,
+    0,
+    641,
+    0,
+    0
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scGen",
+   "b": "trainMean",
+   "lead_sums": [
+    57,
+    -204,
+    476,
+    62,
+    1486,
+    771
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "5863/228760",
+   "min_weights": [
+    0,
+    33,
+    0,
+    1031,
+    0,
+    0
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scPRAM",
+   "b": "CellOT",
+   "lead_sums": [
+    -298,
+    537,
+    99,
+    1001,
+    -232,
+    -1138
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-198109/1440500",
+   "min_weights": [
+    0,
+    4767,
+    0,
+    0,
+    0,
+    1933
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scPRAM",
+   "b": "SCREEN",
+   "lead_sums": [
+    385,
+    1410,
+    682,
+    304,
+    204,
+    237
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "96/215",
+   "min_weights": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scPRAM",
+   "b": "baseControl",
+   "lead_sums": [
+    1221,
+    456,
+    532,
+    1084,
+    992,
+    -446
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-122151/775720",
+   "min_weights": [
+    0,
+    1999,
+    0,
+    0,
+    0,
+    1609
+   ],
+   "min_roster": [
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scPRAM",
+   "b": "baseMLP",
+   "lead_sums": [
+    890,
+    1899,
+    1348,
+    543,
+    819,
+    583
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "224/215",
+   "min_weights": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "min_roster": [
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scPRAM",
+   "b": "baseReg",
+   "lead_sums": [
+    895,
+    1814,
+    1133,
+    1249,
+    571,
+    -510
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-710641/1998640",
+   "min_weights": [
+    0,
+    2255,
+    0,
+    0,
+    0,
+    7041
+   ],
+   "min_roster": [
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scPRAM",
+   "b": "biolord",
+   "lead_sums": [
+    104,
+    906,
+    -18,
+    1335,
+    -487,
+    -1294
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-29947/118250",
+   "min_weights": [
+    0,
+    5391,
+    0,
+    0,
+    0,
+    3409
+   ],
+   "min_roster": [
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scPRAM",
+   "b": "inVAE",
+   "lead_sums": [
+    -65,
+    673,
+    -67,
+    882,
+    -451,
+    -1113
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-22961/142975",
+   "min_weights": [
+    0,
+    0,
+    0,
+    4667,
+    0,
+    3313
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scPRAM",
+   "b": "scDisInFact",
+   "lead_sums": [
+    816,
+    2312,
+    1767,
+    1500,
+    1402,
+    -1296
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-20719/160304",
+   "min_weights": [
+    0,
+    0,
+    0,
+    5399,
+    0,
+    5785
+   ],
+   "min_roster": [
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scPreGAN",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scPRAM",
+   "b": "scGen",
+   "lead_sums": [
+    -233,
+    599,
+    -45,
+    1159,
+    -443,
+    -1198
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-349359/2027020",
+   "min_weights": [
+    0,
+    0,
+    0,
+    5007,
+    0,
+    4421
+   ],
+   "min_roster": [
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scPRAM",
+   "b": "scPreGAN",
+   "lead_sums": [
+    178,
+    808,
+    820,
+    35,
+    833,
+    -398
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-28699/259290",
+   "min_weights": [
+    0,
+    1807,
+    0,
+    0,
+    0,
+    3017
+   ],
+   "min_roster": [
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scPRAM",
+   "b": "scVIDR",
+   "lead_sums": [
+    -101,
+    628,
+    -26,
+    1189,
+    -355,
+    -1238
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-186917/1043610",
+   "min_weights": [
+    0,
+    0,
+    0,
+    5167,
+    0,
+    4541
+   ],
+   "min_roster": [
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scPRAM",
+   "b": "trVAE",
+   "lead_sums": [
+    -427,
+    813,
+    -117,
+    634,
+    -572,
+    -870
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-210043/1037160",
+   "min_weights": [
+    0,
+    0,
+    0,
+    2503,
+    2321,
+    0
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scPRAM",
+   "b": "trainMean",
+   "lead_sums": [
+    -176,
+    395,
+    431,
+    1221,
+    1043,
+    -427
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-34667/235640",
+   "min_weights": [
+    0,
+    641,
+    0,
+    0,
+    0,
+    455
+   ],
+   "min_roster": [
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scPreGAN",
+   "b": "CellOT",
+   "lead_sums": [
+    -476,
+    -271,
+    -721,
+    966,
+    -1065,
+    -740
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-16083/366790",
+   "min_weights": [
+    0,
+    0,
+    0,
+    3175,
+    0,
+    3649
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scPreGAN",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scPreGAN",
+   "b": "SCREEN",
+   "lead_sums": [
+    207,
+    602,
+    -138,
+    269,
+    -629,
+    635
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-18933/159100",
+   "min_weights": [
+    0,
+    767,
+    2193,
+    0,
+    0,
+    0
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scPreGAN",
+   "b": "baseControl",
+   "lead_sums": [
+    1043,
+    -352,
+    -288,
+    1049,
+    159,
+    -48
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-2837/164260",
+   "min_weights": [
+    0,
+    0,
+    3981,
+    1367,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scPreGAN",
+   "b": "baseMLP",
+   "lead_sums": [
+    712,
+    1091,
+    528,
+    508,
+    -14,
+    981
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "1553/27950",
+   "min_weights": [
+    0,
+    271,
+    0,
+    0,
+    4149,
+    0
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scPreGAN",
+   "b": "baseReg",
+   "lead_sums": [
+    717,
+    1006,
+    313,
+    1214,
+    -262,
+    -112
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-81273/494500",
+   "min_weights": [
+    0,
+    0,
+    1263,
+    0,
+    1037,
+    0
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scPreGAN",
+   "b": "biolord",
+   "lead_sums": [
+    -74,
+    98,
+    -838,
+    1300,
+    -1320,
+    -896
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-76291/609740",
+   "min_weights": [
+    0,
+    5495,
+    0,
+    0,
+    177,
+    0
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scPreGAN",
+   "b": "inVAE",
+   "lead_sums": [
+    -243,
+    -135,
+    -887,
+    847,
+    -1284,
+    -715
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "3029/134332",
+   "min_weights": [
+    0,
+    0,
+    0,
+    3075,
+    0,
+    3173
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scPreGAN",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scPreGAN",
+   "b": "scDisInFact",
+   "lead_sums": [
+    638,
+    1504,
+    947,
+    1465,
+    569,
+    -898
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-26018/508045",
+   "min_weights": [
+    0,
+    0,
+    0,
+    3807,
+    0,
+    5645
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scPreGAN",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scPreGAN",
+   "b": "scGen",
+   "lead_sums": [
+    -411,
+    -209,
+    -865,
+    1124,
+    -1276,
+    -800
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-37773/660050",
+   "min_weights": [
+    4281,
+    0,
+    0,
+    1859,
+    0,
+    0
+   ],
+   "min_roster": [
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scPreGAN",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scPreGAN",
+   "b": "scPRAM",
+   "lead_sums": [
+    -178,
+    -808,
+    -820,
+    -35,
+    -833,
+    398
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "15601/349160",
+   "min_weights": [
+    0,
+    0,
+    459,
+    0,
+    0,
+    1165
+   ],
+   "min_roster": [
+    "CellOT",
+    "SCREEN",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scPreGAN",
+   "b": "scVIDR",
+   "lead_sums": [
+    -279,
+    -180,
+    -846,
+    1154,
+    -1188,
+    -840
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-63929/1714840",
+   "min_weights": [
+    0,
+    0,
+    0,
+    3575,
+    0,
+    4401
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scPreGAN",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scPreGAN",
+   "b": "trVAE",
+   "lead_sums": [
+    -605,
+    5,
+    -937,
+    599,
+    -1405,
+    -472
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "689/147920",
+   "min_weights": [
+    2181,
+    0,
+    0,
+    2635,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scPreGAN",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scPreGAN",
+   "b": "trainMean",
+   "lead_sums": [
+    -354,
+    -413,
+    -389,
+    1186,
+    210,
+    -29
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-5269/96750",
+   "min_weights": [
+    0,
+    0,
+    647,
+    253,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scVIDR",
+   "b": "CellOT",
+   "lead_sums": [
+    -197,
+    -91,
+    125,
+    -188,
+    123,
+    100
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "227/255420",
+   "min_weights": [
+    185,
+    0,
+    0,
+    0,
+    0,
+    1003
+   ],
+   "min_roster": [
+    "CellOT",
+    "SCREEN",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scVIDR",
+   "b": "SCREEN",
+   "lead_sums": [
+    486,
+    782,
+    708,
+    -885,
+    559,
+    1475
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "9595/235812",
+   "min_weights": [
+    3755,
+    0,
+    0,
+    1729,
+    0,
+    0
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scPRAM",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scVIDR",
+   "b": "baseControl",
+   "lead_sums": [
+    1322,
+    -172,
+    558,
+    -105,
+    1347,
+    792
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "43093/771420",
+   "min_weights": [
+    0,
+    0,
+    0,
+    2953,
+    0,
+    635
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scVIDR",
+   "b": "baseMLP",
+   "lead_sums": [
+    991,
+    1271,
+    1374,
+    -646,
+    1174,
+    1821
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "7607/703910",
+   "min_weights": [
+    2799,
+    0,
+    0,
+    3749,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scPRAM",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scVIDR",
+   "b": "baseReg",
+   "lead_sums": [
+    996,
+    1186,
+    1159,
+    60,
+    926,
+    728
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "29/215",
+   "min_weights": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scPRAM",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scVIDR",
+   "b": "biolord",
+   "lead_sums": [
+    205,
+    278,
+    8,
+    146,
+    -132,
+    -56
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "702/35905",
+   "min_weights": [
+    0,
+    439,
+    0,
+    0,
+    0,
+    897
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scVIDR",
+   "b": "inVAE",
+   "lead_sums": [
+    36,
+    45,
+    -41,
+    -307,
+    -96,
+    125
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "333/3440",
+   "min_weights": [
+    0,
+    57,
+    0,
+    0,
+    0,
+    7
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scVIDR",
+   "b": "scDisInFact",
+   "lead_sums": [
+    917,
+    1684,
+    1793,
+    311,
+    1757,
+    -58
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "1399/26445",
+   "min_weights": [
+    0,
+    0,
+    0,
+    149,
+    0,
+    343
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scVIDR",
+   "b": "scPRAM",
+   "lead_sums": [
+    101,
+    -628,
+    26,
+    -1189,
+    355,
+    1238
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "10/387",
+   "min_weights": [
+    101,
+    7,
+    0,
+    0,
+    0,
+    0
+   ],
+   "min_roster": [
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scVIDR",
+   "b": "scPreGAN",
+   "lead_sums": [
+    279,
+    180,
+    846,
+    -1154,
+    1188,
+    840
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "47447/1714840",
+   "min_weights": [
+    0,
+    0,
+    0,
+    3145,
+    0,
+    4831
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scVIDR",
+   "b": "trVAE",
+   "lead_sums": [
+    -326,
+    185,
+    -91,
+    -555,
+    -217,
+    368
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-1061/31820",
+   "min_weights": [
+    0,
+    487,
+    0,
+    105,
+    0,
+    0
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "scVIDR",
+   "b": "trainMean",
+   "lead_sums": [
+    -75,
+    -233,
+    457,
+    32,
+    1398,
+    811
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "9891/197800",
+   "min_weights": [
+    0,
+    1613,
+    1147,
+    0,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "trVAE",
+   "b": "CellOT",
+   "lead_sums": [
+    129,
+    -276,
+    216,
+    367,
+    340,
+    -268
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "3123/136525",
+   "min_weights": [
+    0,
+    0,
+    0,
+    1287,
+    0,
+    1253
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "trVAE",
+   "b": "SCREEN",
+   "lead_sums": [
+    812,
+    597,
+    799,
+    -330,
+    776,
+    1107
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-73711/475580",
+   "min_weights": [
+    0,
+    0,
+    0,
+    2889,
+    1535,
+    0
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "trVAE",
+   "b": "baseControl",
+   "lead_sums": [
+    1648,
+    -357,
+    649,
+    450,
+    1564,
+    424
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "29047/865160",
+   "min_weights": [
+    0,
+    2381,
+    1643,
+    0,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "trVAE",
+   "b": "baseMLP",
+   "lead_sums": [
+    1317,
+    1086,
+    1465,
+    -91,
+    1391,
+    1453
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-6013/42484",
+   "min_weights": [
+    0,
+    0,
+    0,
+    1783,
+    193,
+    0
+   ],
+   "min_roster": [
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "trVAE",
+   "b": "baseReg",
+   "lead_sums": [
+    1322,
+    1001,
+    1250,
+    615,
+    1143,
+    360
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "142/215",
+   "min_weights": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "trVAE",
+   "b": "biolord",
+   "lead_sums": [
+    531,
+    93,
+    99,
+    701,
+    85,
+    -424
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-2835/44978",
+   "min_weights": [
+    0,
+    0,
+    1911,
+    0,
+    0,
+    181
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "trVAE",
+   "b": "inVAE",
+   "lead_sums": [
+    362,
+    -140,
+    50,
+    248,
+    121,
+    -243
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "689/30530",
+   "min_weights": [
+    0,
+    0,
+    269,
+    0,
+    15,
+    0
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "trVAE",
+   "b": "scDisInFact",
+   "lead_sums": [
+    1243,
+    1499,
+    1884,
+    866,
+    1974,
+    -426
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-433/29240",
+   "min_weights": [
+    0,
+    0,
+    0,
+    101,
+    0,
+    171
+   ],
+   "min_roster": [
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "trVAE",
+   "b": "scGen",
+   "lead_sums": [
+    194,
+    -214,
+    72,
+    525,
+    129,
+    -328
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-7707/344000",
+   "min_weights": [
+    0,
+    0,
+    1527,
+    0,
+    0,
+    73
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "trVAE",
+   "b": "scPRAM",
+   "lead_sums": [
+    427,
+    -813,
+    117,
+    -634,
+    572,
+    870
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-31621/115240",
+   "min_weights": [
+    0,
+    0,
+    0,
+    691,
+    917,
+    0
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "trVAE",
+   "b": "scPreGAN",
+   "lead_sums": [
+    605,
+    -5,
+    937,
+    -599,
+    1405,
+    472
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-361067/1723440",
+   "min_weights": [
+    0,
+    0,
+    0,
+    5405,
+    2611,
+    0
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "trVAE",
+   "b": "scVIDR",
+   "lead_sums": [
+    326,
+    -185,
+    91,
+    555,
+    217,
+    -368
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-14/1161",
+   "min_weights": [
+    0,
+    0,
+    1687,
+    0,
+    0,
+    149
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "trVAE",
+   "b": "trainMean",
+   "lead_sums": [
+    251,
+    -418,
+    548,
+    587,
+    1615,
+    443
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "161/4300",
+   "min_weights": [
+    0,
+    711,
+    0,
+    629,
+    0,
+    0
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "trainMean",
+   "b": "CellOT",
+   "lead_sums": [
+    -122,
+    142,
+    -332,
+    -220,
+    -1275,
+    -711
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "28927/733580",
+   "min_weights": [
+    0,
+    3059,
+    0,
+    0,
+    0,
+    353
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "trainMean",
+   "b": "SCREEN",
+   "lead_sums": [
+    561,
+    1015,
+    251,
+    -917,
+    -839,
+    664
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-24254/117175",
+   "min_weights": [
+    0,
+    0,
+    3571,
+    0,
+    789,
+    0
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "trainMean",
+   "b": "baseControl",
+   "lead_sums": [
+    1397,
+    61,
+    101,
+    -137,
+    -51,
+    -19
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-1767/29240",
+   "min_weights": [
+    0,
+    0,
+    109,
+    27,
+    0,
+    0
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "trainMean",
+   "b": "baseMLP",
+   "lead_sums": [
+    1066,
+    1504,
+    917,
+    -678,
+    -224,
+    1010
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-219939/1876520",
+   "min_weights": [
+    0,
+    2927,
+    0,
+    5801,
+    0,
+    0
+   ],
+   "min_roster": [
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "trainMean",
+   "b": "baseReg",
+   "lead_sums": [
+    1071,
+    1419,
+    702,
+    28,
+    -472,
+    -83
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-341867/1626260",
+   "min_weights": [
+    0,
+    2103,
+    0,
+    0,
+    5461,
+    0
+   ],
+   "min_roster": [
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "trainMean",
+   "b": "biolord",
+   "lead_sums": [
+    280,
+    511,
+    -449,
+    114,
+    -1530,
+    -867
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-279469/1755260",
+   "min_weights": [
+    0,
+    6335,
+    0,
+    0,
+    1829,
+    0
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "trainMean",
+   "b": "inVAE",
+   "lead_sums": [
+    111,
+    278,
+    -498,
+    -339,
+    -1494,
+    -686
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "42397/1523920",
+   "min_weights": [
+    0,
+    6191,
+    0,
+    0,
+    897,
+    0
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "inVAE",
+    "scDisInFact",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "trainMean",
+   "b": "scDisInFact",
+   "lead_sums": [
+    992,
+    1917,
+    1336,
+    279,
+    359,
+    -869
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "19583/800230",
+   "min_weights": [
+    3691,
+    0,
+    0,
+    0,
+    0,
+    3753
+   ],
+   "min_roster": [
+    "CellOT",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "trainMean",
+   "b": "scGen",
+   "lead_sums": [
+    -57,
+    204,
+    -476,
+    -62,
+    -1486,
+    -771
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "5641/114380",
+   "min_weights": [
+    0,
+    463,
+    0,
+    601,
+    0,
+    0
+   ],
+   "min_roster": [
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "trainMean",
+   "b": "scPRAM",
+   "lead_sums": [
+    176,
+    -395,
+    -431,
+    -1221,
+    -1043,
+    427
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-2319/104404",
+   "min_weights": [
+    1939,
+    0,
+    489,
+    0,
+    0,
+    0
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "trainMean",
+   "b": "scPreGAN",
+   "lead_sums": [
+    354,
+    413,
+    389,
+    -1186,
+    -210,
+    29
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "5829/114595",
+   "min_weights": [
+    0,
+    1653,
+    0,
+    479,
+    0,
+    0
+   ],
+   "min_roster": [
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "scPreGAN",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "trainMean",
+   "b": "scVIDR",
+   "lead_sums": [
+    75,
+    233,
+    -457,
+    -32,
+    -1398,
+    -811
+   ],
+   "cases": 215,
+   "certified": true,
+   "min_after": "11767/227900",
+   "min_weights": [
+    0,
+    343,
+    0,
+    717,
+    0,
+    0
+   ],
+   "min_roster": [
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scGen",
+    "scPRAM",
+    "scVIDR",
+    "trVAE",
+    "trainMean"
+   ]
+  },
+  {
+   "a": "trainMean",
+   "b": "trVAE",
+   "lead_sums": [
+    -251,
+    418,
+    -548,
+    -587,
+    -1615,
+    -443
+   ],
+   "cases": 215,
+   "certified": false,
+   "min_after": "-63609/874190",
+   "min_weights": [
+    0,
+    6675,
+    0,
+    0,
+    1457,
+    0
+   ],
+   "min_roster": [
+    "SCREEN",
+    "baseControl",
+    "baseMLP",
+    "baseReg",
+    "biolord",
+    "scDisInFact",
+    "scPRAM",
+    "trVAE",
+    "trainMean"
+   ]
+  }
+ ]
+}

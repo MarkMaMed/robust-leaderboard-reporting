@@ -1,0 +1,5 @@
+reader_rule,template_policy,equal_qualified,equal_vulnerable,longest,coverage_free,coverage_at_length,proof_nodes,coverage_free_fraction,coverage_at_length_fraction
+per_reader,fixed,750,48,693,436,428,435812,218/375,214/375
+per_reader,exception,750,48,639,404,388,61910,202/375,194/375
+across_reader,fixed,750,48,345,309,309,128,103/250,103/250
+across_reader,exception,750,48,342,292,288,7036,146/375,48/125

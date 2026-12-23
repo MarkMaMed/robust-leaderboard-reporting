@@ -1,0 +1,109 @@
+CHECK cellular_iid_100 0.25 ties_fail: 96 / 61
+CHECK cellular_iid_100 0.25 strict_reversal: 96 / 61
+CHECK cellular_iid_100 0.26 ties_fail: 101 / 62
+CHECK cellular_iid_100 0.26 strict_reversal: 101 / 62
+CHECK cellular_iid_100 0.30 ties_fail: 114 / 74
+CHECK cellular_iid_100 0.30 strict_reversal: 114 / 74
+CHECK cellular_iid_100 0.50 ties_fail: 146 / 138
+CHECK cellular_iid_100 0.50 strict_reversal: 146 / 138
+PASS cellular_iid_100 (1.3s) 0.25/ties_fail: 96/61  0.25/strict_reversal: 96/61  0.26/ties_fail: 101/62  0.26/strict_reversal: 101/62  0.30/ties_fail: 114/74  0.30/strict_reversal: 114/74  0.50/ties_fail: 146/138  0.50/strict_reversal: 146/138
+CHECK cellular_iid_5000 0.25 ties_fail: 83 / 50
+CHECK cellular_iid_5000 0.25 strict_reversal: 83 / 50
+CHECK cellular_iid_5000 0.26 ties_fail: 85 / 53
+CHECK cellular_iid_5000 0.26 strict_reversal: 85 / 53
+CHECK cellular_iid_5000 0.30 ties_fail: 96 / 61
+CHECK cellular_iid_5000 0.30 strict_reversal: 96 / 61
+CHECK cellular_iid_5000 0.50 ties_fail: 133 / 110
+CHECK cellular_iid_5000 0.50 strict_reversal: 133 / 110
+PASS cellular_iid_5000 (2.6s) 0.25/ties_fail: 83/50  0.25/strict_reversal: 83/50  0.26/ties_fail: 85/53  0.26/strict_reversal: 85/53  0.30/ties_fail: 96/61  0.30/strict_reversal: 96/61  0.50/ties_fail: 133/110  0.50/strict_reversal: 133/110
+CHECK cellular_ood_100 0.25 ties_fail: 116 / 79
+CHECK cellular_ood_100 0.25 strict_reversal: 116 / 79
+CHECK cellular_ood_100 0.26 ties_fail: 119 / 87
+CHECK cellular_ood_100 0.26 strict_reversal: 119 / 87
+CHECK cellular_ood_100 0.30 ties_fail: 126 / 103
+CHECK cellular_ood_100 0.30 strict_reversal: 126 / 103
+CHECK cellular_ood_100 0.50 ties_fail: 160 / 153
+CHECK cellular_ood_100 0.50 strict_reversal: 160 / 153
+PASS cellular_ood_100 (3.7s) 0.25/ties_fail: 116/79  0.25/strict_reversal: 116/79  0.26/ties_fail: 119/87  0.26/strict_reversal: 119/87  0.30/ties_fail: 126/103  0.30/strict_reversal: 126/103  0.50/ties_fail: 160/153  0.50/strict_reversal: 160/153
+CHECK cellular_ood_5000 0.25 ties_fail: 96 / 68
+CHECK cellular_ood_5000 0.25 strict_reversal: 96 / 68
+CHECK cellular_ood_5000 0.26 ties_fail: 97 / 70
+CHECK cellular_ood_5000 0.26 strict_reversal: 97 / 70
+CHECK cellular_ood_5000 0.30 ties_fail: 108 / 78
+CHECK cellular_ood_5000 0.30 strict_reversal: 108 / 78
+CHECK cellular_ood_5000 0.50 ties_fail: 133 / 111
+CHECK cellular_ood_5000 0.50 strict_reversal: 133 / 111
+PASS cellular_ood_5000 (4.5s) 0.25/ties_fail: 96/68  0.25/strict_reversal: 96/68  0.26/ties_fail: 97/70  0.26/strict_reversal: 97/70  0.30/ties_fail: 108/78  0.30/strict_reversal: 108/78  0.50/ties_fail: 133/111  0.50/strict_reversal: 133/111
+CHECK chemical_combo_100 0.25 ties_fail: 21 / 16
+CHECK chemical_combo_100 0.25 strict_reversal: 21 / 16
+CHECK chemical_combo_100 0.26 ties_fail: 21 / 18
+CHECK chemical_combo_100 0.26 strict_reversal: 21 / 18
+CHECK chemical_combo_100 0.30 ties_fail: 22 / 18
+CHECK chemical_combo_100 0.30 strict_reversal: 22 / 18
+CHECK chemical_combo_100 0.50 ties_fail: 23 / 23
+CHECK chemical_combo_100 0.50 strict_reversal: 23 / 23
+PASS chemical_combo_100 (4.6s) 0.25/ties_fail: 21/16  0.25/strict_reversal: 21/16  0.26/ties_fail: 21/18  0.26/strict_reversal: 21/18  0.30/ties_fail: 22/18  0.30/strict_reversal: 22/18  0.50/ties_fail: 23/23  0.50/strict_reversal: 23/23
+CHECK chemical_combo_5000 0.25 ties_fail: 21 / 19
+CHECK chemical_combo_5000 0.25 strict_reversal: 21 / 19
+CHECK chemical_combo_5000 0.26 ties_fail: 19 / 18
+CHECK chemical_combo_5000 0.26 strict_reversal: 19 / 18
+CHECK chemical_combo_5000 0.30 ties_fail: 19 / 18
+CHECK chemical_combo_5000 0.30 strict_reversal: 19 / 18
+CHECK chemical_combo_5000 0.50 ties_fail: 19 / 19
+CHECK chemical_combo_5000 0.50 strict_reversal: 19 / 19
+PASS chemical_combo_5000 (4.6s) 0.25/ties_fail: 21/19  0.25/strict_reversal: 21/19  0.26/ties_fail: 19/18  0.26/strict_reversal: 19/18  0.30/ties_fail: 19/18  0.30/strict_reversal: 19/18  0.50/ties_fail: 19/19  0.50/strict_reversal: 19/19
+CHECK chemical_single_100 0.25 ties_fail: 37 / 24
+CHECK chemical_single_100 0.25 strict_reversal: 37 / 24
+CHECK chemical_single_100 0.26 ties_fail: 37 / 25
+CHECK chemical_single_100 0.26 strict_reversal: 37 / 25
+CHECK chemical_single_100 0.30 ties_fail: 41 / 28
+CHECK chemical_single_100 0.30 strict_reversal: 41 / 28
+CHECK chemical_single_100 0.50 ties_fail: 53 / 46
+CHECK chemical_single_100 0.50 strict_reversal: 53 / 46
+PASS chemical_single_100 (4.9s) 0.25/ties_fail: 37/24  0.25/strict_reversal: 37/24  0.26/ties_fail: 37/25  0.26/strict_reversal: 37/25  0.30/ties_fail: 41/28  0.30/strict_reversal: 41/28  0.50/ties_fail: 53/46  0.50/strict_reversal: 53/46
+CHECK chemical_single_5000 0.25 ties_fail: 42 / 29
+CHECK chemical_single_5000 0.25 strict_reversal: 42 / 29
+CHECK chemical_single_5000 0.26 ties_fail: 43 / 31
+CHECK chemical_single_5000 0.26 strict_reversal: 43 / 31
+CHECK chemical_single_5000 0.30 ties_fail: 46 / 35
+CHECK chemical_single_5000 0.30 strict_reversal: 46 / 35
+CHECK chemical_single_5000 0.50 ties_fail: 48 / 43
+CHECK chemical_single_5000 0.50 strict_reversal: 48 / 43
+PASS chemical_single_5000 (5.0s) 0.25/ties_fail: 42/29  0.25/strict_reversal: 42/29  0.26/ties_fail: 43/31  0.26/strict_reversal: 43/31  0.30/ties_fail: 46/35  0.30/strict_reversal: 46/35  0.50/ties_fail: 48/43  0.50/strict_reversal: 48/43
+CHECK genetic_combo_100 0.25 ties_fail: 112 / 87
+CHECK genetic_combo_100 0.25 strict_reversal: 112 / 87
+CHECK genetic_combo_100 0.26 ties_fail: 116 / 90
+CHECK genetic_combo_100 0.26 strict_reversal: 116 / 90
+CHECK genetic_combo_100 0.30 ties_fail: 123 / 97
+CHECK genetic_combo_100 0.30 strict_reversal: 123 / 97
+CHECK genetic_combo_100 0.50 ties_fail: 150 / 141
+CHECK genetic_combo_100 0.50 strict_reversal: 150 / 141
+PASS genetic_combo_100 (6.1s) 0.25/ties_fail: 112/87  0.25/strict_reversal: 112/87  0.26/ties_fail: 116/90  0.26/strict_reversal: 116/90  0.30/ties_fail: 123/97  0.30/strict_reversal: 123/97  0.50/ties_fail: 150/141  0.50/strict_reversal: 150/141
+CHECK genetic_combo_5000 0.25 ties_fail: 93 / 75
+CHECK genetic_combo_5000 0.25 strict_reversal: 93 / 75
+CHECK genetic_combo_5000 0.26 ties_fail: 94 / 76
+CHECK genetic_combo_5000 0.26 strict_reversal: 94 / 76
+CHECK genetic_combo_5000 0.30 ties_fail: 101 / 84
+CHECK genetic_combo_5000 0.30 strict_reversal: 101 / 84
+CHECK genetic_combo_5000 0.50 ties_fail: 126 / 113
+CHECK genetic_combo_5000 0.50 strict_reversal: 126 / 113
+PASS genetic_combo_5000 (6.8s) 0.25/ties_fail: 93/75  0.25/strict_reversal: 93/75  0.26/ties_fail: 94/76  0.26/strict_reversal: 94/76  0.30/ties_fail: 101/84  0.30/strict_reversal: 101/84  0.50/ties_fail: 126/113  0.50/strict_reversal: 126/113
+CHECK genetic_single_100 0.25 ties_fail: 112 / 91
+CHECK genetic_single_100 0.25 strict_reversal: 112 / 91
+CHECK genetic_single_100 0.26 ties_fail: 111 / 93
+CHECK genetic_single_100 0.26 strict_reversal: 111 / 93
+CHECK genetic_single_100 0.30 ties_fail: 119 / 110
+CHECK genetic_single_100 0.30 strict_reversal: 119 / 110
+CHECK genetic_single_100 0.50 ties_fail: 134 / 129
+CHECK genetic_single_100 0.50 strict_reversal: 134 / 129
+PASS genetic_single_100 (7.4s) 0.25/ties_fail: 112/91  0.25/strict_reversal: 112/91  0.26/ties_fail: 111/93  0.26/strict_reversal: 111/93  0.30/ties_fail: 119/110  0.30/strict_reversal: 119/110  0.50/ties_fail: 134/129  0.50/strict_reversal: 134/129
+CHECK genetic_single_5000 0.25 ties_fail: 98 / 88
+CHECK genetic_single_5000 0.25 strict_reversal: 98 / 88
+CHECK genetic_single_5000 0.26 ties_fail: 99 / 88
+CHECK genetic_single_5000 0.26 strict_reversal: 99 / 88
+CHECK genetic_single_5000 0.30 ties_fail: 101 / 87
+CHECK genetic_single_5000 0.30 strict_reversal: 101 / 87
+CHECK genetic_single_5000 0.50 ties_fail: 110 / 105
+CHECK genetic_single_5000 0.50 strict_reversal: 110 / 105
+PASS genetic_single_5000 (7.8s) 0.25/ties_fail: 98/88  0.25/strict_reversal: 98/88  0.26/ties_fail: 99/88  0.26/strict_reversal: 99/88  0.30/ties_fail: 101/87  0.30/strict_reversal: 101/87  0.50/ties_fail: 110/105  0.50/strict_reversal: 110/105
+Verified 96 configurations and 7776 release-policy cases in 8.3s.

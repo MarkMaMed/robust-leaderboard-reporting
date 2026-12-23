@@ -1,0 +1,9 @@
+tag,space,oracle,max_regret,common_mask,common_value,transfer2,transfer1_twice,held_out_masks,held_out_J
+genetic_combo_100,near,0,0,1371,0,1,2,1371|1371|1311,0|0|1
+genetic_combo_100,simplex,9,1,11378,10,12,24,375|1371|11378,4|4|4
+genetic_combo_5000,near,5,1,1897,6,7,16,1897|1897|3403,3|1|3
+genetic_combo_5000,simplex,11,1,1387,12,15,28,1371|1387|367,5|4|6
+genetic_single_100,near,0,0,127,0,0,0,127|127|127,0|0|0
+genetic_single_100,simplex,7,1,8255,8,9,19,8255|8763|8255,3|3|3
+genetic_single_5000,near,2,0,12649,2,4,10,12649|12649|8940,1|1|2
+genetic_single_5000,simplex,6,1,9192,8,14,26,1016|8681|3000,4|6|4

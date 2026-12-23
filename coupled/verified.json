@@ -1,0 +1,2885 @@
+{
+  "verified_rows": 1524,
+  "results": [
+    {
+      "space": "near",
+      "pair": "cellular_ood",
+      "checks": {
+        "J": {
+          "1": {
+            "min_anchors": 8,
+            "one_minimum_set": [
+              "SCREEN",
+              "baseControl",
+              "baseMLP",
+              "inVAE",
+              "scDisInFact",
+              "scGen",
+              "scPRAM",
+              "scPreGAN"
+            ],
+            "threats": 39
+          },
+          "2": {
+            "min_anchors": 4,
+            "one_minimum_set": [
+              "SCREEN",
+              "baseMLP",
+              "baseReg",
+              "inVAE"
+            ],
+            "threats": 18
+          }
+        },
+        "I": {
+          "2": {
+            "min_anchors": 8,
+            "one_minimum_set": [
+              "SCREEN",
+              "baseControl",
+              "baseMLP",
+              "baseReg",
+              "inVAE",
+              "scGen",
+              "scPRAM",
+              "scPreGAN"
+            ],
+            "threats": 40
+          },
+          "3": {
+            "min_anchors": 7,
+            "one_minimum_set": [
+              "SCREEN",
+              "baseMLP",
+              "baseReg",
+              "inVAE",
+              "scGen",
+              "scPRAM",
+              "scPreGAN"
+            ],
+            "threats": 29
+          }
+        }
+      },
+      "witnesses": {
+        "J": {
+          "exit_names": [
+            "CellOT",
+            "baseControl"
+          ],
+          "views": {
+            "cellular_ood_100": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_deg",
+                "Rank_was",
+                "Rank_sym"
+              ],
+              "weights": [
+                3,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "joint_ls": []
+            },
+            "cellular_ood_5000": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_sym"
+              ],
+              "weights": [
+                338678,
+                269205,
+                196716,
+                244553
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "scDisInFact",
+                    "SCREEN"
+                  ],
+                  "before": "1/4",
+                  "after": "-1549671/56916496"
+                },
+                {
+                  "direction": [
+                    "scDisInFact",
+                    "baseReg"
+                  ],
+                  "before": "1/4",
+                  "after": "-833301/32523712"
+                }
+              ]
+            }
+          }
+        },
+        "I": {
+          "exit_names": [
+            "CellOT",
+            "baseControl"
+          ],
+          "views": {
+            "cellular_ood_100": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_deg",
+                "Rank_was",
+                "Rank_sym"
+              ],
+              "weights": [
+                3,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "joint_ls": []
+            },
+            "cellular_ood_5000": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_sym"
+              ],
+              "weights": [
+                338678,
+                269205,
+                196716,
+                244553
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "scDisInFact",
+                    "SCREEN"
+                  ],
+                  "before": "1/4",
+                  "after": "-1549671/56916496"
+                },
+                {
+                  "direction": [
+                    "scDisInFact",
+                    "baseReg"
+                  ],
+                  "before": "1/4",
+                  "after": "-833301/32523712"
+                }
+              ]
+            }
+          }
+        },
+        "U": {
+          "exit_names": [
+            "inVAE",
+            "scGen"
+          ],
+          "views": {
+            "cellular_ood_100": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_deg",
+                "Rank_was",
+                "Rank_sym"
+              ],
+              "weights": [
+                3,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "joint_ls": []
+            },
+            "cellular_ood_5000": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_sym"
+              ],
+              "weights": [
+                1707742,
+                2708049,
+                1993617,
+                2478548
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "baseControl",
+                    "CellOT"
+                  ],
+                  "before": "1/4",
+                  "after": "-10955965/964343226"
+                },
+                {
+                  "direction": [
+                    "scDisInFact",
+                    "baseReg"
+                  ],
+                  "before": "124076294/482171613",
+                  "after": "-47770741/642895484"
+                },
+                {
+                  "direction": [
+                    "scPRAM",
+                    "trVAE"
+                  ],
+                  "before": "1/4",
+                  "after": "0"
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "space": "near",
+      "pair": "chemical_combo",
+      "checks": {
+        "J": {
+          "-1": {
+            "min_anchors": 6,
+            "one_minimum_set": [
+              "CPA",
+              "PRnet",
+              "baseControl",
+              "baseMLP",
+              "baseReg",
+              "trainMean"
+            ],
+            "threats": 21
+          },
+          "0": {
+            "min_anchors": 3,
+            "one_minimum_set": [
+              "CPA",
+              "PRnet",
+              "trainMean"
+            ],
+            "threats": 8
+          }
+        },
+        "I": {
+          "-1": {
+            "min_anchors": 6,
+            "one_minimum_set": [
+              "CPA",
+              "PRnet",
+              "baseControl",
+              "baseMLP",
+              "baseReg",
+              "trainMean"
+            ],
+            "threats": 21
+          },
+          "0": {
+            "min_anchors": 3,
+            "one_minimum_set": [
+              "CPA",
+              "PRnet",
+              "trainMean"
+            ],
+            "threats": 8
+          }
+        }
+      },
+      "witnesses": {
+        "J": {
+          "exit_names": [
+            "baseControl"
+          ],
+          "views": {
+            "chemical_combo_100": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_deg",
+                "Rank_was",
+                "Rank_sym"
+              ],
+              "weights": [
+                3,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "joint_ls": []
+            },
+            "chemical_combo_5000": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_sym"
+              ],
+              "weights": [
+                7,
+                3,
+                3,
+                3
+              ],
+              "joint_ls": []
+            }
+          }
+        },
+        "I": {
+          "exit_names": [
+            "baseControl"
+          ],
+          "views": {
+            "chemical_combo_100": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_deg",
+                "Rank_was",
+                "Rank_sym"
+              ],
+              "weights": [
+                3,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "joint_ls": []
+            },
+            "chemical_combo_5000": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_sym"
+              ],
+              "weights": [
+                7,
+                3,
+                3,
+                3
+              ],
+              "joint_ls": []
+            }
+          }
+        },
+        "U": {
+          "exit_names": [
+            "baseControl"
+          ],
+          "views": {
+            "chemical_combo_100": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_deg",
+                "Rank_was",
+                "Rank_sym"
+              ],
+              "weights": [
+                3,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "joint_ls": []
+            },
+            "chemical_combo_5000": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_sym"
+              ],
+              "weights": [
+                7,
+                3,
+                3,
+                3
+              ],
+              "joint_ls": []
+            }
+          }
+        }
+      }
+    },
+    {
+      "space": "near",
+      "pair": "chemical_single",
+      "checks": {
+        "J": {
+          "2": {
+            "min_anchors": 5,
+            "one_minimum_set": [
+              "baseControl",
+              "baseMLP",
+              "biolord",
+              "chemCPA",
+              "trainMean"
+            ],
+            "threats": 17
+          },
+          "3": {
+            "min_anchors": 3,
+            "one_minimum_set": [
+              "baseControl",
+              "chemCPA",
+              "trainMean"
+            ],
+            "threats": 10
+          }
+        },
+        "I": {
+          "3": {
+            "min_anchors": 5,
+            "one_minimum_set": [
+              "baseControl",
+              "baseReg",
+              "biolord",
+              "chemCPA",
+              "trainMean"
+            ],
+            "threats": 19
+          },
+          "4": {
+            "min_anchors": 3,
+            "one_minimum_set": [
+              "baseControl",
+              "chemCPA",
+              "trainMean"
+            ],
+            "threats": 12
+          }
+        }
+      },
+      "witnesses": {
+        "J": {
+          "exit_names": [
+            "baseMLP",
+            "baseReg"
+          ],
+          "views": {
+            "chemical_single_100": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_deg",
+                "Rank_was",
+                "Rank_sym"
+              ],
+              "weights": [
+                4943,
+                9659,
+                4943,
+                10113,
+                4943,
+                4943
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "trainMean",
+                    "cycleCDR"
+                  ],
+                  "before": "1/4",
+                  "after": "-38393/1245636"
+                }
+              ]
+            },
+            "chemical_single_5000": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_sym"
+              ],
+              "weights": [
+                11886,
+                15129,
+                24491,
+                11886
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "baseControl",
+                    "biolord"
+                  ],
+                  "before": "1/4",
+                  "after": "-1838807/15974784"
+                },
+                {
+                  "direction": [
+                    "trainMean",
+                    "chemCPA"
+                  ],
+                  "before": "1706021/3993696",
+                  "after": "-33477/253568"
+                }
+              ]
+            }
+          }
+        },
+        "I": {
+          "exit_names": [
+            "baseMLP",
+            "baseReg"
+          ],
+          "views": {
+            "chemical_single_100": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_deg",
+                "Rank_was",
+                "Rank_sym"
+              ],
+              "weights": [
+                4943,
+                9659,
+                4943,
+                10113,
+                4943,
+                4943
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "trainMean",
+                    "cycleCDR"
+                  ],
+                  "before": "1/4",
+                  "after": "-38393/1245636"
+                }
+              ]
+            },
+            "chemical_single_5000": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_sym"
+              ],
+              "weights": [
+                11886,
+                15129,
+                24491,
+                11886
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "baseControl",
+                    "biolord"
+                  ],
+                  "before": "1/4",
+                  "after": "-1838807/15974784"
+                },
+                {
+                  "direction": [
+                    "trainMean",
+                    "chemCPA"
+                  ],
+                  "before": "1706021/3993696",
+                  "after": "-33477/253568"
+                }
+              ]
+            }
+          }
+        },
+        "U": {
+          "exit_names": [
+            "baseMLP",
+            "baseReg"
+          ],
+          "views": {
+            "chemical_single_100": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_deg",
+                "Rank_was",
+                "Rank_sym"
+              ],
+              "weights": [
+                4943,
+                9659,
+                4943,
+                10113,
+                4943,
+                4943
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "trainMean",
+                    "cycleCDR"
+                  ],
+                  "before": "1/4",
+                  "after": "-38393/1245636"
+                }
+              ]
+            },
+            "chemical_single_5000": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_sym"
+              ],
+              "weights": [
+                11886,
+                15129,
+                24491,
+                11886
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "baseControl",
+                    "biolord"
+                  ],
+                  "before": "1/4",
+                  "after": "-1838807/15974784"
+                },
+                {
+                  "direction": [
+                    "trainMean",
+                    "chemCPA"
+                  ],
+                  "before": "1706021/3993696",
+                  "after": "-33477/253568"
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "space": "near",
+      "pair": "genetic_combo",
+      "checks": {
+        "J": {
+          "1": {
+            "min_anchors": 10,
+            "one_minimum_set": [
+              "AttentionPert",
+              "GEARS",
+              "GeneCompass",
+              "GenePert",
+              "baseControl",
+              "baseMLP",
+              "baseReg",
+              "linearModel",
+              "scFoundation",
+              "trainMean"
+            ],
+            "threats": 38
+          },
+          "2": {
+            "min_anchors": 7,
+            "one_minimum_set": [
+              "AttentionPert",
+              "GenePert",
+              "baseControl",
+              "baseReg",
+              "linearModel",
+              "scFoundation",
+              "scGPT"
+            ],
+            "threats": 19
+          }
+        },
+        "I": {
+          "4": {
+            "min_anchors": 8,
+            "one_minimum_set": [
+              "AttentionPert",
+              "GEARS",
+              "baseControl",
+              "baseReg",
+              "linearModel",
+              "scFoundation",
+              "scGPT",
+              "trainMean"
+            ],
+            "threats": 30
+          },
+          "5": {
+            "min_anchors": 7,
+            "one_minimum_set": [
+              "AttentionPert",
+              "GenePert",
+              "baseControl",
+              "baseReg",
+              "linearModel",
+              "scFoundation",
+              "scGPT"
+            ],
+            "threats": 25
+          }
+        }
+      },
+      "witnesses": {
+        "J": {
+          "exit_names": [
+            "GEARS",
+            "GeneCompass"
+          ],
+          "views": {
+            "genetic_combo_100": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_deg",
+                "Rank_was",
+                "Rank_sym"
+              ],
+              "weights": [
+                3,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "joint_ls": []
+            },
+            "genetic_combo_5000": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_sym"
+              ],
+              "weights": [
+                7608,
+                7975,
+                7608,
+                17385
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "GenePert",
+                    "scGPT"
+                  ],
+                  "before": "3829499/13268352",
+                  "after": "0"
+                },
+                {
+                  "direction": [
+                    "trainMean",
+                    "scGPT"
+                  ],
+                  "before": "72915/276424",
+                  "after": "-234681/8845568"
+                }
+              ]
+            }
+          }
+        },
+        "I": {
+          "exit_names": [
+            "GEARS",
+            "GeneCompass"
+          ],
+          "views": {
+            "genetic_combo_100": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_deg",
+                "Rank_was",
+                "Rank_sym"
+              ],
+              "weights": [
+                3,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "joint_ls": []
+            },
+            "genetic_combo_5000": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_sym"
+              ],
+              "weights": [
+                7608,
+                7975,
+                7608,
+                17385
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "GenePert",
+                    "scGPT"
+                  ],
+                  "before": "3829499/13268352",
+                  "after": "0"
+                },
+                {
+                  "direction": [
+                    "trainMean",
+                    "scGPT"
+                  ],
+                  "before": "72915/276424",
+                  "after": "-234681/8845568"
+                }
+              ]
+            }
+          }
+        },
+        "U": {
+          "exit_names": [
+            "AttentionPert",
+            "GEARS"
+          ],
+          "views": {
+            "genetic_combo_100": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_deg",
+                "Rank_was",
+                "Rank_sym"
+              ],
+              "weights": [
+                3,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "joint_ls": []
+            },
+            "genetic_combo_5000": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_sym"
+              ],
+              "weights": [
+                18948,
+                18948,
+                22423,
+                40737
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "GeneCompass",
+                    "baseMLP"
+                  ],
+                  "before": "17850809/66090624",
+                  "after": "0"
+                },
+                {
+                  "direction": [
+                    "GenePert",
+                    "scGPT"
+                  ],
+                  "before": "391647/1376888",
+                  "after": "-854153/66090624"
+                },
+                {
+                  "direction": [
+                    "scELMo",
+                    "baseMLP"
+                  ],
+                  "before": "8407597/33045312",
+                  "after": "-11093/344222"
+                },
+                {
+                  "direction": [
+                    "trainMean",
+                    "scGPT"
+                  ],
+                  "before": "5844167/22030208",
+                  "after": "-2494219/66090624"
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "space": "near",
+      "pair": "genetic_single",
+      "checks": {
+        "J": {
+          "-1": {
+            "min_anchors": 14,
+            "one_minimum_set": [
+              "AttentionPert",
+              "GEARS",
+              "GeneCompass",
+              "GenePert",
+              "baseControl",
+              "baseMLP",
+              "baseReg",
+              "biolord",
+              "linearModel",
+              "scELMo",
+              "scFoundation",
+              "scGPT",
+              "scouter",
+              "trainMean"
+            ],
+            "threats": 105
+          },
+          "0": {
+            "min_anchors": 7,
+            "one_minimum_set": [
+              "AttentionPert",
+              "GenePert",
+              "baseMLP",
+              "baseReg",
+              "linearModel",
+              "scouter",
+              "trainMean"
+            ],
+            "threats": 49
+          }
+        },
+        "I": {
+          "-1": {
+            "min_anchors": 14,
+            "one_minimum_set": [
+              "AttentionPert",
+              "GEARS",
+              "GeneCompass",
+              "GenePert",
+              "baseControl",
+              "baseMLP",
+              "baseReg",
+              "biolord",
+              "linearModel",
+              "scELMo",
+              "scFoundation",
+              "scGPT",
+              "scouter",
+              "trainMean"
+            ],
+            "threats": 105
+          },
+          "0": {
+            "min_anchors": 7,
+            "one_minimum_set": [
+              "AttentionPert",
+              "GenePert",
+              "baseMLP",
+              "baseReg",
+              "linearModel",
+              "scouter",
+              "trainMean"
+            ],
+            "threats": 49
+          }
+        }
+      },
+      "witnesses": {
+        "J": {
+          "exit_names": [
+            "GEARS"
+          ],
+          "views": {
+            "genetic_single_100": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_deg",
+                "Rank_was",
+                "Rank_sym"
+              ],
+              "weights": [
+                3,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "joint_ls": []
+            },
+            "genetic_single_5000": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_sym"
+              ],
+              "weights": [
+                7,
+                3,
+                3,
+                3
+              ],
+              "joint_ls": []
+            }
+          }
+        },
+        "I": {
+          "exit_names": [
+            "GEARS"
+          ],
+          "views": {
+            "genetic_single_100": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_deg",
+                "Rank_was",
+                "Rank_sym"
+              ],
+              "weights": [
+                3,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "joint_ls": []
+            },
+            "genetic_single_5000": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_sym"
+              ],
+              "weights": [
+                7,
+                3,
+                3,
+                3
+              ],
+              "joint_ls": []
+            }
+          }
+        },
+        "U": {
+          "exit_names": [
+            "GEARS"
+          ],
+          "views": {
+            "genetic_single_100": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_deg",
+                "Rank_was",
+                "Rank_sym"
+              ],
+              "weights": [
+                3,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "joint_ls": []
+            },
+            "genetic_single_5000": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_sym"
+              ],
+              "weights": [
+                7,
+                3,
+                3,
+                3
+              ],
+              "joint_ls": []
+            }
+          }
+        }
+      }
+    },
+    {
+      "space": "simplex",
+      "pair": "cellular_ood",
+      "checks": {
+        "J": {
+          "4": {
+            "min_anchors": 10,
+            "one_minimum_set": [
+              "CellOT",
+              "SCREEN",
+              "baseMLP",
+              "baseReg",
+              "biolord",
+              "inVAE",
+              "scDisInFact",
+              "scGen",
+              "scPRAM",
+              "trainMean"
+            ],
+            "threats": 54
+          },
+          "5": {
+            "min_anchors": 7,
+            "one_minimum_set": [
+              "SCREEN",
+              "baseMLP",
+              "baseReg",
+              "biolord",
+              "scDisInFact",
+              "scGen",
+              "scPRAM"
+            ],
+            "threats": 33
+          }
+        },
+        "I": {
+          "27": {
+            "min_anchors": 8,
+            "one_minimum_set": [
+              "SCREEN",
+              "baseMLP",
+              "baseReg",
+              "biolord",
+              "inVAE",
+              "scGen",
+              "scPRAM",
+              "trainMean"
+            ],
+            "threats": 31
+          },
+          "28": {
+            "min_anchors": 7,
+            "one_minimum_set": [
+              "SCREEN",
+              "baseMLP",
+              "baseReg",
+              "biolord",
+              "scGen",
+              "scPRAM",
+              "trainMean"
+            ],
+            "threats": 28
+          }
+        }
+      },
+      "witnesses": {
+        "J": {
+          "exit_names": [
+            "CellOT",
+            "scVIDR"
+          ],
+          "views": {
+            "cellular_ood_100": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_deg",
+                "Rank_was",
+                "Rank_sym"
+              ],
+              "weights": [
+                94187,
+                0,
+                0,
+                1252890,
+                566811,
+                0
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "trVAE",
+                    "SCREEN"
+                  ],
+                  "before": "1/4",
+                  "after": "-2219383/205742960"
+                },
+                {
+                  "direction": [
+                    "trVAE",
+                    "scPreGAN"
+                  ],
+                  "before": "1/4",
+                  "after": "-2575923/41148592"
+                }
+              ]
+            },
+            "cellular_ood_5000": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_sym"
+              ],
+              "weights": [
+                5031470769,
+                1509330855,
+                6631660466,
+                14263002286
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "scDisInFact",
+                    "baseControl"
+                  ],
+                  "before": "1/4",
+                  "after": "-549190619461/5953495769592"
+                },
+                {
+                  "direction": [
+                    "scDisInFact",
+                    "trVAE"
+                  ],
+                  "before": "1/4",
+                  "after": "-31118291887/496124647466"
+                },
+                {
+                  "direction": [
+                    "scPRAM",
+                    "baseReg"
+                  ],
+                  "before": "1/4",
+                  "after": "-3241752685/744186971199"
+                }
+              ]
+            }
+          }
+        },
+        "I": {
+          "exit_names": [
+            "scDisInFact",
+            "scPreGAN"
+          ],
+          "views": {
+            "cellular_ood_100": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_deg",
+                "Rank_was",
+                "Rank_sym"
+              ],
+              "weights": [
+                0,
+                3213,
+                0,
+                111296,
+                0,
+                81267
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "baseReg",
+                    "baseMLP"
+                  ],
+                  "before": "1/4",
+                  "after": "0"
+                },
+                {
+                  "direction": [
+                    "biolord",
+                    "SCREEN"
+                  ],
+                  "before": "1613279/6013120",
+                  "after": "-297657/21045920"
+                }
+              ]
+            },
+            "cellular_ood_5000": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_sym"
+              ],
+              "weights": [
+                68626,
+                64315,
+                65435,
+                0
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "biolord",
+                    "baseControl"
+                  ],
+                  "before": "1/4",
+                  "after": "-1007303/43047592"
+                },
+                {
+                  "direction": [
+                    "trVAE",
+                    "baseControl"
+                  ],
+                  "before": "11370439/43047592",
+                  "after": "-3604437/43047592"
+                },
+                {
+                  "direction": [
+                    "trainMean",
+                    "baseControl"
+                  ],
+                  "before": "15964967/43047592",
+                  "after": "0"
+                }
+              ]
+            }
+          }
+        },
+        "U": {
+          "exit_names": [
+            "biolord",
+            "trVAE"
+          ],
+          "views": {
+            "cellular_ood_100": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_deg",
+                "Rank_was",
+                "Rank_sym"
+              ],
+              "weights": [
+                545043521,
+                10859283791,
+                0,
+                330962238,
+                21594681314,
+                25748002516
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "baseControl",
+                    "baseReg"
+                  ],
+                  "before": "971149743846/3175441069175",
+                  "after": "0"
+                },
+                {
+                  "direction": [
+                    "scDisInFact",
+                    "SCREEN"
+                  ],
+                  "before": "1/4",
+                  "after": "-139692935009/6350882138350"
+                },
+                {
+                  "direction": [
+                    "scPreGAN",
+                    "baseReg"
+                  ],
+                  "before": "1/4",
+                  "after": "0"
+                },
+                {
+                  "direction": [
+                    "trainMean",
+                    "baseReg"
+                  ],
+                  "before": "918139616012/3175441069175",
+                  "after": "-364931821941/12701764276700"
+                }
+              ]
+            },
+            "cellular_ood_5000": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_sym"
+              ],
+              "weights": [
+                2690106463,
+                334862193,
+                15440816913,
+                7341284263
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "baseControl",
+                    "CellOT"
+                  ],
+                  "before": "1/4",
+                  "after": "-60975298739/1400033538386"
+                },
+                {
+                  "direction": [
+                    "scDisInFact",
+                    "SCREEN"
+                  ],
+                  "before": "1/4",
+                  "after": "-164352071087/5600134153544"
+                },
+                {
+                  "direction": [
+                    "scDisInFact",
+                    "scPreGAN"
+                  ],
+                  "before": "1/4",
+                  "after": "-183404575707/5600134153544"
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "space": "simplex",
+      "pair": "chemical_combo",
+      "checks": {
+        "J": {
+          "2": {
+            "min_anchors": 4,
+            "one_minimum_set": [
+              "CPA",
+              "PRnet",
+              "baseMLP",
+              "baseReg"
+            ],
+            "threats": 7
+          },
+          "3": {
+            "min_anchors": 1,
+            "one_minimum_set": [
+              "baseMLP"
+            ],
+            "threats": 2
+          }
+        },
+        "I": {
+          "3": {
+            "min_anchors": 4,
+            "one_minimum_set": [
+              "CPA",
+              "PRnet",
+              "baseMLP",
+              "baseReg"
+            ],
+            "threats": 11
+          },
+          "4": {
+            "min_anchors": 2,
+            "one_minimum_set": [
+              "baseReg",
+              "trainMean"
+            ],
+            "threats": 5
+          }
+        }
+      },
+      "witnesses": {
+        "J": {
+          "exit_names": [
+            "PRnet"
+          ],
+          "views": {
+            "chemical_combo_100": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_deg",
+                "Rank_was",
+                "Rank_sym"
+              ],
+              "weights": [
+                0,
+                0,
+                0,
+                0,
+                3,
+                34
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "baseControl",
+                    "CPA"
+                  ],
+                  "before": "759/2183",
+                  "after": "-220/2183"
+                },
+                {
+                  "direction": [
+                    "baseMLP",
+                    "CPA"
+                  ],
+                  "before": "946/2183",
+                  "after": "0"
+                }
+              ]
+            },
+            "chemical_combo_5000": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_sym"
+              ],
+              "weights": [
+                467,
+                513,
+                0,
+                0
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "baseMLP",
+                    "baseControl"
+                  ],
+                  "before": "1/4",
+                  "after": "-1389/28910"
+                }
+              ]
+            }
+          }
+        },
+        "I": {
+          "exit_names": [
+            "PRnet"
+          ],
+          "views": {
+            "chemical_combo_100": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_deg",
+                "Rank_was",
+                "Rank_sym"
+              ],
+              "weights": [
+                0,
+                0,
+                0,
+                0,
+                3,
+                34
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "baseControl",
+                    "CPA"
+                  ],
+                  "before": "759/2183",
+                  "after": "-220/2183"
+                },
+                {
+                  "direction": [
+                    "baseMLP",
+                    "CPA"
+                  ],
+                  "before": "946/2183",
+                  "after": "0"
+                }
+              ]
+            },
+            "chemical_combo_5000": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_sym"
+              ],
+              "weights": [
+                467,
+                513,
+                0,
+                0
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "baseMLP",
+                    "baseControl"
+                  ],
+                  "before": "1/4",
+                  "after": "-1389/28910"
+                }
+              ]
+            }
+          }
+        },
+        "U": {
+          "exit_names": [
+            "PRnet"
+          ],
+          "views": {
+            "chemical_combo_100": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_deg",
+                "Rank_was",
+                "Rank_sym"
+              ],
+              "weights": [
+                0,
+                0,
+                0,
+                0,
+                3,
+                34
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "baseControl",
+                    "CPA"
+                  ],
+                  "before": "759/2183",
+                  "after": "-220/2183"
+                },
+                {
+                  "direction": [
+                    "baseMLP",
+                    "CPA"
+                  ],
+                  "before": "946/2183",
+                  "after": "0"
+                }
+              ]
+            },
+            "chemical_combo_5000": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_sym"
+              ],
+              "weights": [
+                467,
+                513,
+                0,
+                0
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "baseMLP",
+                    "baseControl"
+                  ],
+                  "before": "1/4",
+                  "after": "-1389/28910"
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "space": "simplex",
+      "pair": "chemical_single",
+      "checks": {
+        "J": {
+          "5": {
+            "min_anchors": 5,
+            "one_minimum_set": [
+              "CPA",
+              "PRnet",
+              "baseControl",
+              "chemCPA",
+              "trainMean"
+            ],
+            "threats": 13
+          },
+          "6": {
+            "min_anchors": 3,
+            "one_minimum_set": [
+              "baseControl",
+              "chemCPA",
+              "trainMean"
+            ],
+            "threats": 7
+          }
+        },
+        "I": {
+          "16": {
+            "min_anchors": 5,
+            "one_minimum_set": [
+              "PRnet",
+              "baseControl",
+              "baseMLP",
+              "chemCPA",
+              "trainMean"
+            ],
+            "threats": 15
+          },
+          "17": {
+            "min_anchors": 3,
+            "one_minimum_set": [
+              "PRnet",
+              "baseReg",
+              "trainMean"
+            ],
+            "threats": 11
+          }
+        }
+      },
+      "witnesses": {
+        "J": {
+          "exit_names": [
+            "CPA",
+            "PRnet"
+          ],
+          "views": {
+            "chemical_single_100": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_deg",
+                "Rank_was",
+                "Rank_sym"
+              ],
+              "weights": [
+                199352618,
+                4795077705,
+                0,
+                0,
+                1421785044,
+                2041481214
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "chemCPA",
+                    "baseControl"
+                  ],
+                  "before": "1/4",
+                  "after": "-56126235601/1217908307664"
+                },
+                {
+                  "direction": [
+                    "chemCPA",
+                    "baseMLP"
+                  ],
+                  "before": "1/4",
+                  "after": "-302879740307/4262679076824"
+                },
+                {
+                  "direction": [
+                    "chemCPA",
+                    "baseReg"
+                  ],
+                  "before": "1/4",
+                  "after": "-135766306745/4262679076824"
+                }
+              ]
+            },
+            "chemical_single_5000": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_sym"
+              ],
+              "weights": [
+                0,
+                1001567,
+                15216561,
+                4376633
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "baseMLP",
+                    "cycleCDR"
+                  ],
+                  "before": "1/4",
+                  "after": "-15711049/3459919848"
+                },
+                {
+                  "direction": [
+                    "baseReg",
+                    "cycleCDR"
+                  ],
+                  "before": "913366417/3459919848",
+                  "after": "-191883007/3459919848"
+                },
+                {
+                  "direction": [
+                    "trainMean",
+                    "biolord"
+                  ],
+                  "before": "1/4",
+                  "after": "-62782519/2965645584"
+                }
+              ]
+            }
+          }
+        },
+        "I": {
+          "exit_names": [
+            "CPA",
+            "biolord"
+          ],
+          "views": {
+            "chemical_single_100": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_deg",
+                "Rank_was",
+                "Rank_sym"
+              ],
+              "weights": [
+                0,
+                2033827,
+                0,
+                328735,
+                1826827,
+                0
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "chemCPA",
+                    "baseControl"
+                  ],
+                  "before": "796924321/2111452056",
+                  "after": "-408488701/4222904112"
+                },
+                {
+                  "direction": [
+                    "chemCPA",
+                    "baseMLP"
+                  ],
+                  "before": "304460543/603272016",
+                  "after": "0"
+                },
+                {
+                  "direction": [
+                    "cycleCDR",
+                    "baseMLP"
+                  ],
+                  "before": "1089961927/4222904112",
+                  "after": "-49811717/2111452056"
+                },
+                {
+                  "direction": [
+                    "cycleCDR",
+                    "baseReg"
+                  ],
+                  "before": "1/4",
+                  "after": "-28378873/4222904112"
+                }
+              ]
+            },
+            "chemical_single_5000": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_sym"
+              ],
+              "weights": [
+                10726168,
+                15434060,
+                2058311,
+                0
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "chemCPA",
+                    "baseControl"
+                  ],
+                  "before": "1/4",
+                  "after": "-6419665787/28444287312"
+                },
+                {
+                  "direction": [
+                    "chemCPA",
+                    "baseMLP"
+                  ],
+                  "before": "1/4",
+                  "after": "-2994618269/28444287312"
+                }
+              ]
+            }
+          }
+        },
+        "U": {
+          "exit_names": [
+            "CPA",
+            "PRnet"
+          ],
+          "views": {
+            "chemical_single_100": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_deg",
+                "Rank_was",
+                "Rank_sym"
+              ],
+              "weights": [
+                199352618,
+                4795077705,
+                0,
+                0,
+                1421785044,
+                2041481214
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "chemCPA",
+                    "baseControl"
+                  ],
+                  "before": "1/4",
+                  "after": "-56126235601/1217908307664"
+                },
+                {
+                  "direction": [
+                    "chemCPA",
+                    "baseMLP"
+                  ],
+                  "before": "1/4",
+                  "after": "-302879740307/4262679076824"
+                },
+                {
+                  "direction": [
+                    "chemCPA",
+                    "baseReg"
+                  ],
+                  "before": "1/4",
+                  "after": "-135766306745/4262679076824"
+                }
+              ]
+            },
+            "chemical_single_5000": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_sym"
+              ],
+              "weights": [
+                0,
+                1001567,
+                15216561,
+                4376633
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "baseMLP",
+                    "cycleCDR"
+                  ],
+                  "before": "1/4",
+                  "after": "-15711049/3459919848"
+                },
+                {
+                  "direction": [
+                    "baseReg",
+                    "cycleCDR"
+                  ],
+                  "before": "913366417/3459919848",
+                  "after": "-191883007/3459919848"
+                },
+                {
+                  "direction": [
+                    "trainMean",
+                    "biolord"
+                  ],
+                  "before": "1/4",
+                  "after": "-62782519/2965645584"
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "space": "simplex",
+      "pair": "genetic_combo",
+      "checks": {
+        "J": {
+          "7": {
+            "min_anchors": 8,
+            "one_minimum_set": [
+              "AttentionPert",
+              "GEARS",
+              "GenePert",
+              "baseControl",
+              "baseMLP",
+              "baseReg",
+              "linearModel",
+              "scFoundation"
+            ],
+            "threats": 18
+          },
+          "8": {
+            "min_anchors": 5,
+            "one_minimum_set": [
+              "GenePert",
+              "baseControl",
+              "baseReg",
+              "linearModel",
+              "scFoundation"
+            ],
+            "threats": 12
+          }
+        },
+        "I": {
+          "26": {
+            "min_anchors": 8,
+            "one_minimum_set": [
+              "AttentionPert",
+              "GEARS",
+              "GenePert",
+              "baseControl",
+              "baseMLP",
+              "baseReg",
+              "linearModel",
+              "scFoundation"
+            ],
+            "threats": 28
+          },
+          "27": {
+            "min_anchors": 7,
+            "one_minimum_set": [
+              "AttentionPert",
+              "GEARS",
+              "GenePert",
+              "baseControl",
+              "baseReg",
+              "linearModel",
+              "scFoundation"
+            ],
+            "threats": 27
+          }
+        }
+      },
+      "witnesses": {
+        "J": {
+          "exit_names": [
+            "AttentionPert",
+            "GEARS"
+          ],
+          "views": {
+            "genetic_combo_100": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_deg",
+                "Rank_was",
+                "Rank_sym"
+              ],
+              "weights": [
+                5910509,
+                11752730,
+                0,
+                0,
+                15365941,
+                0
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "scFoundation",
+                    "GenePert"
+                  ],
+                  "before": "1/4",
+                  "after": "-48954185/4320216744"
+                },
+                {
+                  "direction": [
+                    "scGPT",
+                    "baseReg"
+                  ],
+                  "before": "1/4",
+                  "after": "-67347599/2700135465"
+                },
+                {
+                  "direction": [
+                    "scGPT",
+                    "trainMean"
+                  ],
+                  "before": "2939415989/10800541860",
+                  "after": "-17096139/7200361240"
+                }
+              ]
+            },
+            "genetic_combo_5000": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_sym"
+              ],
+              "weights": [
+                5690134397,
+                6948420271,
+                2177536884,
+                15238379890
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "GeneCompass",
+                    "scouter"
+                  ],
+                  "before": "1/4",
+                  "after": "-315152612291/19655624323068"
+                },
+                {
+                  "direction": [
+                    "GenePert",
+                    "scGPT"
+                  ],
+                  "before": "3597597165823/9827812161534",
+                  "after": "0"
+                },
+                {
+                  "direction": [
+                    "linearModel",
+                    "scGPT"
+                  ],
+                  "before": "7652366068811/19655624323068",
+                  "after": "-33516626238/1637968693589"
+                },
+                {
+                  "direction": [
+                    "scELMo",
+                    "scouter"
+                  ],
+                  "before": "1/4",
+                  "after": "-52433399161/1637968693589"
+                },
+                {
+                  "direction": [
+                    "trainMean",
+                    "scGPT"
+                  ],
+                  "before": "1068146272833/3275937387178",
+                  "after": "-1095532443559/19655624323068"
+                }
+              ]
+            }
+          }
+        },
+        "I": {
+          "exit_names": [
+            "baseMLP",
+            "scouter"
+          ],
+          "views": {
+            "genetic_combo_100": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_deg",
+                "Rank_was",
+                "Rank_sym"
+              ],
+              "weights": [
+                0,
+                13146544,
+                0,
+                0,
+                13561473,
+                6645087
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "AttentionPert",
+                    "scGPT"
+                  ],
+                  "before": "5975436905/21812930016",
+                  "after": "-727606457/21812930016"
+                },
+                {
+                  "direction": [
+                    "GeneCompass",
+                    "scGPT"
+                  ],
+                  "before": "1/4",
+                  "after": "-179172965/2726616252"
+                },
+                {
+                  "direction": [
+                    "baseReg",
+                    "scGPT"
+                  ],
+                  "before": "2776904285/7270976672",
+                  "after": "0"
+                },
+                {
+                  "direction": [
+                    "trainMean",
+                    "scGPT"
+                  ],
+                  "before": "69951755/200118624",
+                  "after": "-119186899/10906465008"
+                }
+              ]
+            },
+            "genetic_combo_5000": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_sym"
+              ],
+              "weights": [
+                31867169,
+                61264841,
+                0,
+                32594780
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "GEARS",
+                    "scGPT"
+                  ],
+                  "before": "1/4",
+                  "after": "-5687468849/27408440220"
+                },
+                {
+                  "direction": [
+                    "GeneCompass",
+                    "scGPT"
+                  ],
+                  "before": "26395322269/82225320660",
+                  "after": "-2630622752/20556330165"
+                },
+                {
+                  "direction": [
+                    "baseControl",
+                    "scGPT"
+                  ],
+                  "before": "1/4",
+                  "after": "-776960777/6852110055"
+                },
+                {
+                  "direction": [
+                    "scELMo",
+                    "scGPT"
+                  ],
+                  "before": "28194947477/82225320660",
+                  "after": "-454226483/3915491460"
+                }
+              ]
+            }
+          }
+        },
+        "U": {
+          "exit_names": [
+            "AttentionPert",
+            "GEARS"
+          ],
+          "views": {
+            "genetic_combo_100": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_deg",
+                "Rank_was",
+                "Rank_sym"
+              ],
+              "weights": [
+                5910509,
+                11752730,
+                0,
+                0,
+                15365941,
+                0
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "scFoundation",
+                    "GenePert"
+                  ],
+                  "before": "1/4",
+                  "after": "-48954185/4320216744"
+                },
+                {
+                  "direction": [
+                    "scGPT",
+                    "baseReg"
+                  ],
+                  "before": "1/4",
+                  "after": "-67347599/2700135465"
+                },
+                {
+                  "direction": [
+                    "scGPT",
+                    "trainMean"
+                  ],
+                  "before": "2939415989/10800541860",
+                  "after": "-17096139/7200361240"
+                }
+              ]
+            },
+            "genetic_combo_5000": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_sym"
+              ],
+              "weights": [
+                5690134397,
+                6948420271,
+                2177536884,
+                15238379890
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "GeneCompass",
+                    "scouter"
+                  ],
+                  "before": "1/4",
+                  "after": "-315152612291/19655624323068"
+                },
+                {
+                  "direction": [
+                    "GenePert",
+                    "scGPT"
+                  ],
+                  "before": "3597597165823/9827812161534",
+                  "after": "0"
+                },
+                {
+                  "direction": [
+                    "linearModel",
+                    "scGPT"
+                  ],
+                  "before": "7652366068811/19655624323068",
+                  "after": "-33516626238/1637968693589"
+                },
+                {
+                  "direction": [
+                    "scELMo",
+                    "scouter"
+                  ],
+                  "before": "1/4",
+                  "after": "-52433399161/1637968693589"
+                },
+                {
+                  "direction": [
+                    "trainMean",
+                    "scGPT"
+                  ],
+                  "before": "1068146272833/3275937387178",
+                  "after": "-1095532443559/19655624323068"
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "space": "simplex",
+      "pair": "genetic_single",
+      "checks": {
+        "J": {
+          "7": {
+            "min_anchors": 8,
+            "one_minimum_set": [
+              "AttentionPert",
+              "GEARS",
+              "GeneCompass",
+              "GenePert",
+              "baseControl",
+              "baseMLP",
+              "biolord",
+              "linearModel"
+            ],
+            "threats": 25
+          },
+          "8": {
+            "min_anchors": 5,
+            "one_minimum_set": [
+              "GenePert",
+              "baseControl",
+              "baseMLP",
+              "biolord",
+              "linearModel"
+            ],
+            "threats": 16
+          }
+        },
+        "I": {
+          "15": {
+            "min_anchors": 9,
+            "one_minimum_set": [
+              "AttentionPert",
+              "GEARS",
+              "GeneCompass",
+              "GenePert",
+              "baseControl",
+              "baseMLP",
+              "biolord",
+              "linearModel",
+              "scELMo"
+            ],
+            "threats": 32
+          },
+          "16": {
+            "min_anchors": 7,
+            "one_minimum_set": [
+              "AttentionPert",
+              "GEARS",
+              "GeneCompass",
+              "GenePert",
+              "baseControl",
+              "baseMLP",
+              "linearModel"
+            ],
+            "threats": 27
+          }
+        }
+      },
+      "witnesses": {
+        "J": {
+          "exit_names": [
+            "AttentionPert",
+            "GEARS"
+          ],
+          "views": {
+            "genetic_single_100": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_deg",
+                "Rank_was",
+                "Rank_sym"
+              ],
+              "weights": [
+                0,
+                5581505,
+                0,
+                100241832,
+                40525383,
+                0
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "scGPT",
+                    "GenePert"
+                  ],
+                  "before": "1/4",
+                  "after": "-6809718793/63837311664"
+                },
+                {
+                  "direction": [
+                    "scGPT",
+                    "baseMLP"
+                  ],
+                  "before": "25253935997/79796639580",
+                  "after": "-7572122137/53197759720"
+                },
+                {
+                  "direction": [
+                    "scGPT",
+                    "baseReg"
+                  ],
+                  "before": "1343576830/3989831979",
+                  "after": "-20526661157/319186558320"
+                },
+                {
+                  "direction": [
+                    "scGPT",
+                    "biolord"
+                  ],
+                  "before": "489988125/1519935992",
+                  "after": "-358005659/11399519940"
+                },
+                {
+                  "direction": [
+                    "scouter",
+                    "GenePert"
+                  ],
+                  "before": "99000420907/319186558320",
+                  "after": "-563413867/13299439930"
+                },
+                {
+                  "direction": [
+                    "scouter",
+                    "baseMLP"
+                  ],
+                  "before": "8014635021/21279103888",
+                  "after": "-4981214333/63837311664"
+                },
+                {
+                  "direction": [
+                    "scouter",
+                    "baseReg"
+                  ],
+                  "before": "42229975909/106395519440",
+                  "after": "0"
+                }
+              ]
+            },
+            "genetic_single_5000": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_sym"
+              ],
+              "weights": [
+                27487,
+                0,
+                0,
+                82053
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "baseControl",
+                    "scGPT"
+                  ],
+                  "before": "1/4",
+                  "after": "-1150897/238906740"
+                }
+              ]
+            }
+          }
+        },
+        "I": {
+          "exit_names": [
+            "biolord",
+            "trainMean"
+          ],
+          "views": {
+            "genetic_single_100": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_deg",
+                "Rank_was",
+                "Rank_sym"
+              ],
+              "weights": [
+                20989649,
+                183034150,
+                0,
+                0,
+                81592069,
+                0
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "scGPT",
+                    "baseControl"
+                  ],
+                  "before": "1/4",
+                  "after": "-34803329899/622928208108"
+                },
+                {
+                  "direction": [
+                    "scouter",
+                    "baseControl"
+                  ],
+                  "before": "1/4",
+                  "after": "-9178604815/207642736036"
+                }
+              ]
+            },
+            "genetic_single_5000": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_sym"
+              ],
+              "weights": [
+                0,
+                1891,
+                0,
+                58649
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "scGPT",
+                    "AttentionPert"
+                  ],
+                  "before": "8295652/33009435",
+                  "after": "-30403931/132037740"
+                },
+                {
+                  "direction": [
+                    "scGPT",
+                    "GEARS"
+                  ],
+                  "before": "4229443/14670860",
+                  "after": "-13973369/66018870"
+                },
+                {
+                  "direction": [
+                    "scGPT",
+                    "GeneCompass"
+                  ],
+                  "before": "21697087/66018870",
+                  "after": "-22038541/132037740"
+                },
+                {
+                  "direction": [
+                    "scGPT",
+                    "baseMLP"
+                  ],
+                  "before": "3868507/14670860",
+                  "after": "-761233/44012580"
+                },
+                {
+                  "direction": [
+                    "scGPT",
+                    "scELMo"
+                  ],
+                  "before": "3315101/8802516",
+                  "after": "-5778397/44012580"
+                },
+                {
+                  "direction": [
+                    "scouter",
+                    "AttentionPert"
+                  ],
+                  "before": "1/4",
+                  "after": "-15738907/132037740"
+                },
+                {
+                  "direction": [
+                    "scouter",
+                    "GEARS"
+                  ],
+                  "before": "18945907/66018870",
+                  "after": "-737873/7335430"
+                },
+                {
+                  "direction": [
+                    "scouter",
+                    "GeneCompass"
+                  ],
+                  "before": "43221001/132037740",
+                  "after": "-2457839/44012580"
+                },
+                {
+                  "direction": [
+                    "scouter",
+                    "scELMo"
+                  ],
+                  "before": "24776671/66018870",
+                  "after": "-2670167/132037740"
+                }
+              ]
+            }
+          }
+        },
+        "U": {
+          "exit_names": [
+            "baseControl",
+            "linearModel"
+          ],
+          "views": {
+            "genetic_single_100": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_deg",
+                "Rank_was",
+                "Rank_sym"
+              ],
+              "weights": [
+                0,
+                56369,
+                0,
+                0,
+                69091,
+                0
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "GenePert",
+                    "scGPT"
+                  ],
+                  "before": "17175131/68407065",
+                  "after": "-8143463/136814130"
+                },
+                {
+                  "direction": [
+                    "GenePert",
+                    "scouter"
+                  ],
+                  "before": "1/4",
+                  "after": "-3580916/68407065"
+                }
+              ]
+            },
+            "genetic_single_5000": {
+              "metrics": [
+                "Rank_pcc",
+                "Rank_edistance",
+                "Rank_mse",
+                "Rank_sym"
+              ],
+              "weights": [
+                0,
+                1891,
+                0,
+                58649
+              ],
+              "joint_ls": [
+                {
+                  "direction": [
+                    "scGPT",
+                    "AttentionPert"
+                  ],
+                  "before": "8295652/33009435",
+                  "after": "-25954171/132037740"
+                },
+                {
+                  "direction": [
+                    "scGPT",
+                    "GEARS"
+                  ],
+                  "before": "4229443/14670860",
+                  "after": "-24690871/132037740"
+                },
+                {
+                  "direction": [
+                    "scGPT",
+                    "GeneCompass"
+                  ],
+                  "before": "21697087/66018870",
+                  "after": "-3828037/26407548"
+                },
+                {
+                  "direction": [
+                    "scGPT",
+                    "baseMLP"
+                  ],
+                  "before": "3868507/14670860",
+                  "after": "-14529/14670860"
+                },
+                {
+                  "direction": [
+                    "scGPT",
+                    "scELMo"
+                  ],
+                  "before": "3315101/8802516",
+                  "after": "-2916889/26407548"
+                },
+                {
+                  "direction": [
+                    "scouter",
+                    "AttentionPert"
+                  ],
+                  "before": "1/4",
+                  "after": "-12110233/132037740"
+                },
+                {
+                  "direction": [
+                    "scouter",
+                    "GEARS"
+                  ],
+                  "before": "18945907/66018870",
+                  "after": "-10846933/132037740"
+                },
+                {
+                  "direction": [
+                    "scouter",
+                    "GeneCompass"
+                  ],
+                  "before": "43221001/132037740",
+                  "after": "-5296247/132037740"
+                },
+                {
+                  "direction": [
+                    "scouter",
+                    "scELMo"
+                  ],
+                  "before": "24776671/66018870",
+                  "after": "-740507/132037740"
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

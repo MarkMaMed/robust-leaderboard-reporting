@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript and record the commit used for the analysis."
+type: software
+title: "Which Benchmark Comparisons Can Fail Together? Robust Reporting for Virtual Cell Leaderboards"
+authors:
+  - family-names: Ma
+    given-names: Ziang
+    orcid: "https://orcid.org/0009-0008-2629-9975"
+  - family-names: Liu
+    given-names: Kunpeng
+repository-code: "https://github.com/MarkMaMed/robust-leaderboard-reporting"

@@ -1,0 +1,3370 @@
+[
+  {
+    "view": "cellular_iid_5000",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 4,
+    "old_methods": 13,
+    "space": "equal",
+    "margin": "1/10",
+    "rule": "strict",
+    "exit": "trainMean",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "directions": [
+      {
+        "a": "baseReg",
+        "b": "baseControl",
+        "old_gap": "40/217",
+        "post_gap": "-45/434"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_5000",
+    "entrant": "SCREEN",
+    "cases": 217,
+    "criteria": 4,
+    "old_methods": 13,
+    "space": "equal",
+    "margin": "1/10",
+    "rule": "strict",
+    "exit": "CellOT",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "directions": [
+      {
+        "a": "biolord",
+        "b": "scPRAM",
+        "old_gap": "99/434",
+        "post_gap": "-81/868"
+      }
+    ]
+  },
+  {
+    "view": "genetic_single_100",
+    "entrant": "baseMLP",
+    "cases": 2181,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "equal",
+    "margin": "1/10",
+    "rule": "strict",
+    "exit": "GeneCompass",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "directions": [
+      {
+        "a": "scouter",
+        "b": "AttentionPert",
+        "old_gap": "78/727",
+        "post_gap": "-359/6543"
+      },
+      {
+        "a": "scouter",
+        "b": "trainMean",
+        "old_gap": "358/2181",
+        "post_gap": "-4/6543"
+      }
+    ]
+  },
+  {
+    "view": "genetic_single_100",
+    "entrant": "baseMLP",
+    "cases": 2181,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "equal",
+    "margin": "1/10",
+    "rule": "strict",
+    "exit": "GenePert",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "directions": [
+      {
+        "a": "scouter",
+        "b": "AttentionPert",
+        "old_gap": "78/727",
+        "post_gap": "-164/2181"
+      },
+      {
+        "a": "scouter",
+        "b": "trainMean",
+        "old_gap": "358/2181",
+        "post_gap": "-725/13086"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_5000",
+    "entrant": "scPreGAN",
+    "cases": 217,
+    "criteria": 4,
+    "old_methods": 13,
+    "space": "equal",
+    "margin": "1/10",
+    "rule": "strict",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "directions": [
+      {
+        "a": "scPRAM",
+        "b": "biolord",
+        "old_gap": "131/868",
+        "post_gap": "-23/868"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_5000",
+    "entrant": "trainMean",
+    "cases": 217,
+    "criteria": 4,
+    "old_methods": 13,
+    "space": "equal",
+    "margin": "1/10",
+    "rule": "strict",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "directions": [
+      {
+        "a": "baseControl",
+        "b": "baseReg",
+        "old_gap": "45/434",
+        "post_gap": "-55/434"
+      }
+    ]
+  },
+  {
+    "view": "genetic_single_5000",
+    "entrant": "baseMLP",
+    "cases": 2181,
+    "criteria": 4,
+    "old_methods": 13,
+    "space": "equal",
+    "margin": "1/10",
+    "rule": "strict",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "directions": [
+      {
+        "a": "scouter",
+        "b": "GEARS",
+        "old_gap": "586/2181",
+        "post_gap": "-17/727"
+      },
+      {
+        "a": "scouter",
+        "b": "GeneCompass",
+        "old_gap": "383/2908",
+        "post_gap": "-1439/8724"
+      }
+    ]
+  },
+  {
+    "view": "genetic_single_5000",
+    "entrant": "baseReg",
+    "cases": 2181,
+    "criteria": 4,
+    "old_methods": 13,
+    "space": "equal",
+    "margin": "1/10",
+    "rule": "strict",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "directions": [
+      {
+        "a": "scouter",
+        "b": "GEARS",
+        "old_gap": "262/2181",
+        "post_gap": "-17/727"
+      },
+      {
+        "a": "scouter",
+        "b": "scELMo",
+        "old_gap": "1039/8724",
+        "post_gap": "-38/2181"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_5000",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 4,
+    "old_methods": 13,
+    "space": "equal",
+    "margin": "1/10",
+    "rule": "weak",
+    "exit": "trainMean",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "directions": [
+      {
+        "a": "baseReg",
+        "b": "baseControl",
+        "old_gap": "40/217",
+        "post_gap": "-45/434"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_5000",
+    "entrant": "SCREEN",
+    "cases": 217,
+    "criteria": 4,
+    "old_methods": 13,
+    "space": "equal",
+    "margin": "1/10",
+    "rule": "weak",
+    "exit": "CellOT",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "directions": [
+      {
+        "a": "biolord",
+        "b": "scPRAM",
+        "old_gap": "99/434",
+        "post_gap": "-81/868"
+      }
+    ]
+  },
+  {
+    "view": "genetic_single_100",
+    "entrant": "baseMLP",
+    "cases": 2181,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "equal",
+    "margin": "1/10",
+    "rule": "weak",
+    "exit": "GeneCompass",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "directions": [
+      {
+        "a": "scouter",
+        "b": "AttentionPert",
+        "old_gap": "78/727",
+        "post_gap": "-359/6543"
+      },
+      {
+        "a": "scouter",
+        "b": "trainMean",
+        "old_gap": "358/2181",
+        "post_gap": "-4/6543"
+      }
+    ]
+  },
+  {
+    "view": "genetic_single_100",
+    "entrant": "baseMLP",
+    "cases": 2181,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "equal",
+    "margin": "1/10",
+    "rule": "weak",
+    "exit": "GenePert",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "directions": [
+      {
+        "a": "scouter",
+        "b": "AttentionPert",
+        "old_gap": "78/727",
+        "post_gap": "-164/2181"
+      },
+      {
+        "a": "scouter",
+        "b": "trainMean",
+        "old_gap": "358/2181",
+        "post_gap": "-725/13086"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_5000",
+    "entrant": "scPreGAN",
+    "cases": 217,
+    "criteria": 4,
+    "old_methods": 13,
+    "space": "equal",
+    "margin": "1/10",
+    "rule": "weak",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "directions": [
+      {
+        "a": "scPRAM",
+        "b": "biolord",
+        "old_gap": "131/868",
+        "post_gap": "-23/868"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_5000",
+    "entrant": "trainMean",
+    "cases": 217,
+    "criteria": 4,
+    "old_methods": 13,
+    "space": "equal",
+    "margin": "1/10",
+    "rule": "weak",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "directions": [
+      {
+        "a": "baseControl",
+        "b": "baseReg",
+        "old_gap": "45/434",
+        "post_gap": "-55/434"
+      }
+    ]
+  },
+  {
+    "view": "genetic_single_5000",
+    "entrant": "baseMLP",
+    "cases": 2181,
+    "criteria": 4,
+    "old_methods": 13,
+    "space": "equal",
+    "margin": "1/10",
+    "rule": "weak",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "directions": [
+      {
+        "a": "scouter",
+        "b": "GEARS",
+        "old_gap": "586/2181",
+        "post_gap": "-17/727"
+      },
+      {
+        "a": "scouter",
+        "b": "GeneCompass",
+        "old_gap": "383/2908",
+        "post_gap": "-1439/8724"
+      }
+    ]
+  },
+  {
+    "view": "genetic_single_5000",
+    "entrant": "baseReg",
+    "cases": 2181,
+    "criteria": 4,
+    "old_methods": 13,
+    "space": "equal",
+    "margin": "1/10",
+    "rule": "weak",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "directions": [
+      {
+        "a": "scouter",
+        "b": "GEARS",
+        "old_gap": "262/2181",
+        "post_gap": "-17/727"
+      },
+      {
+        "a": "scouter",
+        "b": "scELMo",
+        "old_gap": "1039/8724",
+        "post_gap": "-38/2181"
+      }
+    ]
+  },
+  {
+    "view": "cellular_ood_5000",
+    "entrant": "scDisInFact",
+    "cases": 217,
+    "criteria": 4,
+    "old_methods": 13,
+    "space": "equal",
+    "margin": "1/4",
+    "rule": "strict",
+    "exit": "trVAE",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "directions": [
+      {
+        "a": "baseControl",
+        "b": "trainMean",
+        "old_gap": "117/434",
+        "post_gap": "-1/31"
+      }
+    ]
+  },
+  {
+    "view": "genetic_combo_5000",
+    "entrant": "scGPT",
+    "cases": 654,
+    "criteria": 4,
+    "old_methods": 13,
+    "space": "equal",
+    "margin": "1/4",
+    "rule": "strict",
+    "exit": "AttentionPert",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "directions": [
+      {
+        "a": "biolord",
+        "b": "scouter",
+        "old_gap": "7/24",
+        "post_gap": "-5/2616"
+      }
+    ]
+  },
+  {
+    "view": "genetic_single_5000",
+    "entrant": "GenePert",
+    "cases": 2181,
+    "criteria": 4,
+    "old_methods": 13,
+    "space": "equal",
+    "margin": "1/4",
+    "rule": "strict",
+    "exit": "baseMLP",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "directions": [
+      {
+        "a": "AttentionPert",
+        "b": "scouter",
+        "old_gap": "1589/4362",
+        "post_gap": "-149/2181"
+      },
+      {
+        "a": "GeneCompass",
+        "b": "scouter",
+        "old_gap": "953/2908",
+        "post_gap": "-383/2908"
+      }
+    ]
+  },
+  {
+    "view": "genetic_single_5000",
+    "entrant": "baseMLP",
+    "cases": 2181,
+    "criteria": 4,
+    "old_methods": 13,
+    "space": "equal",
+    "margin": "1/4",
+    "rule": "strict",
+    "exit": "GenePert",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "directions": [
+      {
+        "a": "scouter",
+        "b": "GEARS",
+        "old_gap": "586/2181",
+        "post_gap": "-565/2908"
+      },
+      {
+        "a": "scouter",
+        "b": "scELMo",
+        "old_gap": "604/2181",
+        "post_gap": "-847/4362"
+      }
+    ]
+  },
+  {
+    "view": "genetic_single_5000",
+    "entrant": "baseMLP",
+    "cases": 2181,
+    "criteria": 4,
+    "old_methods": 13,
+    "space": "equal",
+    "margin": "1/4",
+    "rule": "strict",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "directions": [
+      {
+        "a": "scouter",
+        "b": "GEARS",
+        "old_gap": "586/2181",
+        "post_gap": "-17/727"
+      }
+    ]
+  },
+  {
+    "view": "genetic_single_5000",
+    "entrant": "baseMLP",
+    "cases": 2181,
+    "criteria": 4,
+    "old_methods": 13,
+    "space": "equal",
+    "margin": "1/4",
+    "rule": "strict",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "directions": [
+      {
+        "a": "scouter",
+        "b": "GEARS",
+        "old_gap": "586/2181",
+        "post_gap": "-17/727"
+      },
+      {
+        "a": "scouter",
+        "b": "scELMo",
+        "old_gap": "604/2181",
+        "post_gap": "-38/2181"
+      }
+    ]
+  },
+  {
+    "view": "cellular_ood_5000",
+    "entrant": "scDisInFact",
+    "cases": 217,
+    "criteria": 4,
+    "old_methods": 13,
+    "space": "equal",
+    "margin": "1/4",
+    "rule": "weak",
+    "exit": "trVAE",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "directions": [
+      {
+        "a": "baseControl",
+        "b": "trainMean",
+        "old_gap": "117/434",
+        "post_gap": "-1/31"
+      }
+    ]
+  },
+  {
+    "view": "genetic_combo_5000",
+    "entrant": "scGPT",
+    "cases": 654,
+    "criteria": 4,
+    "old_methods": 13,
+    "space": "equal",
+    "margin": "1/4",
+    "rule": "weak",
+    "exit": "AttentionPert",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "directions": [
+      {
+        "a": "biolord",
+        "b": "scouter",
+        "old_gap": "7/24",
+        "post_gap": "-5/2616"
+      }
+    ]
+  },
+  {
+    "view": "genetic_single_5000",
+    "entrant": "GenePert",
+    "cases": 2181,
+    "criteria": 4,
+    "old_methods": 13,
+    "space": "equal",
+    "margin": "1/4",
+    "rule": "weak",
+    "exit": "baseMLP",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "directions": [
+      {
+        "a": "AttentionPert",
+        "b": "scouter",
+        "old_gap": "1589/4362",
+        "post_gap": "-149/2181"
+      },
+      {
+        "a": "GeneCompass",
+        "b": "scouter",
+        "old_gap": "953/2908",
+        "post_gap": "-383/2908"
+      }
+    ]
+  },
+  {
+    "view": "genetic_single_5000",
+    "entrant": "baseMLP",
+    "cases": 2181,
+    "criteria": 4,
+    "old_methods": 13,
+    "space": "equal",
+    "margin": "1/4",
+    "rule": "weak",
+    "exit": "GenePert",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "directions": [
+      {
+        "a": "scouter",
+        "b": "GEARS",
+        "old_gap": "586/2181",
+        "post_gap": "-565/2908"
+      },
+      {
+        "a": "scouter",
+        "b": "scELMo",
+        "old_gap": "604/2181",
+        "post_gap": "-847/4362"
+      }
+    ]
+  },
+  {
+    "view": "genetic_single_5000",
+    "entrant": "baseMLP",
+    "cases": 2181,
+    "criteria": 4,
+    "old_methods": 13,
+    "space": "equal",
+    "margin": "1/4",
+    "rule": "weak",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "directions": [
+      {
+        "a": "scouter",
+        "b": "GEARS",
+        "old_gap": "586/2181",
+        "post_gap": "-17/727"
+      }
+    ]
+  },
+  {
+    "view": "genetic_single_5000",
+    "entrant": "baseMLP",
+    "cases": 2181,
+    "criteria": 4,
+    "old_methods": 13,
+    "space": "equal",
+    "margin": "1/4",
+    "rule": "weak",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "directions": [
+      {
+        "a": "scouter",
+        "b": "GEARS",
+        "old_gap": "586/2181",
+        "post_gap": "-17/727"
+      },
+      {
+        "a": "scouter",
+        "b": "scELMo",
+        "old_gap": "604/2181",
+        "post_gap": "-38/2181"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "near",
+    "margin": "1/10",
+    "rule": "strict",
+    "exit": "SCREEN",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      22133,
+      8045,
+      8045,
+      8045,
+      8045,
+      10047
+    ],
+    "directions": [
+      {
+        "a": "baseMLP",
+        "b": "scDisInFact",
+        "old_gap": "1/10",
+        "post_gap": "-2453/399032"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "near",
+    "margin": "1/10",
+    "rule": "strict",
+    "exit": "baseMLP",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      14203,
+      9455,
+      9455,
+      9455,
+      9455,
+      23617
+    ],
+    "directions": [
+      {
+        "a": "SCREEN",
+        "b": "scDisInFact",
+        "old_gap": "1/10",
+        "post_gap": "-503767/2051735"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "near",
+    "margin": "1/10",
+    "rule": "strict",
+    "exit": "SCREEN",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      7150575,
+      9320199,
+      7150575,
+      12422057,
+      7150575,
+      14010619
+    ],
+    "directions": [
+      {
+        "a": "baseMLP",
+        "b": "scDisInFact",
+        "old_gap": "1/10",
+        "post_gap": "-186180689/12413398200"
+      },
+      {
+        "a": "controlMean",
+        "b": "baseMLP",
+        "old_gap": "1/10",
+        "post_gap": "-37843258/1551674775"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "near",
+    "margin": "1/10",
+    "rule": "strict",
+    "exit": "baseMLP",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      14203,
+      9455,
+      9455,
+      9455,
+      9455,
+      23617
+    ],
+    "directions": [
+      {
+        "a": "SCREEN",
+        "b": "scDisInFact",
+        "old_gap": "1/10",
+        "post_gap": "-503767/2051735"
+      },
+      {
+        "a": "baseReg",
+        "b": "scDisInFact",
+        "old_gap": "402099/3282776",
+        "post_gap": "-635445/3282776"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "near",
+    "margin": "1/10",
+    "rule": "strict",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      14203,
+      9455,
+      9455,
+      9455,
+      9455,
+      23617
+    ],
+    "directions": [
+      {
+        "a": "SCREEN",
+        "b": "scDisInFact",
+        "old_gap": "1/10",
+        "post_gap": "-55005/3282776"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "SCREEN",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "near",
+    "margin": "1/10",
+    "rule": "strict",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      8620,
+      8620,
+      8620,
+      13957,
+      8620,
+      20523
+    ],
+    "directions": [
+      {
+        "a": "inVAE",
+        "b": "scPRAM",
+        "old_gap": "1/10",
+        "post_gap": "-337693/14964320"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "near",
+    "margin": "1/10",
+    "rule": "strict",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      14203,
+      9455,
+      9455,
+      9455,
+      9455,
+      23617
+    ],
+    "directions": [
+      {
+        "a": "SCREEN",
+        "b": "scDisInFact",
+        "old_gap": "1/10",
+        "post_gap": "-55005/3282776"
+      },
+      {
+        "a": "baseReg",
+        "b": "scDisInFact",
+        "old_gap": "402099/3282776",
+        "post_gap": "-81717/16413880"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "baseMLP",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "near",
+    "margin": "1/10",
+    "rule": "strict",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      16007,
+      9815,
+      9815,
+      9815,
+      9815,
+      23253
+    ],
+    "directions": [
+      {
+        "a": "scDisInFact",
+        "b": "SCREEN",
+        "old_gap": "1/10",
+        "post_gap": "-457031/3407768"
+      },
+      {
+        "a": "scDisInFact",
+        "b": "baseReg",
+        "old_gap": "489105/3407768",
+        "post_gap": "-705947/17038840"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "near",
+    "margin": "1/10",
+    "rule": "weak",
+    "exit": "SCREEN",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      22133,
+      8045,
+      8045,
+      8045,
+      8045,
+      10047
+    ],
+    "directions": [
+      {
+        "a": "baseMLP",
+        "b": "scDisInFact",
+        "old_gap": "1/10",
+        "post_gap": "-2453/399032"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "near",
+    "margin": "1/10",
+    "rule": "weak",
+    "exit": "baseMLP",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      14203,
+      9455,
+      9455,
+      9455,
+      9455,
+      23617
+    ],
+    "directions": [
+      {
+        "a": "SCREEN",
+        "b": "scDisInFact",
+        "old_gap": "1/10",
+        "post_gap": "-503767/2051735"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "near",
+    "margin": "1/10",
+    "rule": "weak",
+    "exit": "SCREEN",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      7150575,
+      9320199,
+      7150575,
+      12422057,
+      7150575,
+      14010619
+    ],
+    "directions": [
+      {
+        "a": "baseMLP",
+        "b": "scDisInFact",
+        "old_gap": "1/10",
+        "post_gap": "-186180689/12413398200"
+      },
+      {
+        "a": "controlMean",
+        "b": "baseMLP",
+        "old_gap": "1/10",
+        "post_gap": "-37843258/1551674775"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "near",
+    "margin": "1/10",
+    "rule": "weak",
+    "exit": "baseMLP",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      14203,
+      9455,
+      9455,
+      9455,
+      9455,
+      23617
+    ],
+    "directions": [
+      {
+        "a": "SCREEN",
+        "b": "scDisInFact",
+        "old_gap": "1/10",
+        "post_gap": "-503767/2051735"
+      },
+      {
+        "a": "baseReg",
+        "b": "scDisInFact",
+        "old_gap": "402099/3282776",
+        "post_gap": "-635445/3282776"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "near",
+    "margin": "1/10",
+    "rule": "weak",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      14203,
+      9455,
+      9455,
+      9455,
+      9455,
+      23617
+    ],
+    "directions": [
+      {
+        "a": "SCREEN",
+        "b": "scDisInFact",
+        "old_gap": "1/10",
+        "post_gap": "-55005/3282776"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "SCREEN",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "near",
+    "margin": "1/10",
+    "rule": "weak",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      8620,
+      8620,
+      8620,
+      13957,
+      8620,
+      20523
+    ],
+    "directions": [
+      {
+        "a": "inVAE",
+        "b": "scPRAM",
+        "old_gap": "1/10",
+        "post_gap": "-337693/14964320"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "near",
+    "margin": "1/10",
+    "rule": "weak",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      14203,
+      9455,
+      9455,
+      9455,
+      9455,
+      23617
+    ],
+    "directions": [
+      {
+        "a": "SCREEN",
+        "b": "scDisInFact",
+        "old_gap": "1/10",
+        "post_gap": "-55005/3282776"
+      },
+      {
+        "a": "baseReg",
+        "b": "scDisInFact",
+        "old_gap": "402099/3282776",
+        "post_gap": "-81717/16413880"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "baseMLP",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "near",
+    "margin": "1/10",
+    "rule": "weak",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      16007,
+      9815,
+      9815,
+      9815,
+      9815,
+      23253
+    ],
+    "directions": [
+      {
+        "a": "scDisInFact",
+        "b": "SCREEN",
+        "old_gap": "1/10",
+        "post_gap": "-457031/3407768"
+      },
+      {
+        "a": "scDisInFact",
+        "b": "baseReg",
+        "old_gap": "489105/3407768",
+        "post_gap": "-705947/17038840"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "near",
+    "margin": "1/4",
+    "rule": "strict",
+    "exit": "SCREEN",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      202,
+      105,
+      105,
+      105,
+      105,
+      218
+    ],
+    "directions": [
+      {
+        "a": "baseReg",
+        "b": "scDisInFact",
+        "old_gap": "1/4",
+        "post_gap": "-373/30380"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "near",
+    "margin": "1/4",
+    "rule": "strict",
+    "exit": "baseMLP",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      3101,
+      1891,
+      1891,
+      1891,
+      1891,
+      4463
+    ],
+    "directions": [
+      {
+        "a": "SCREEN",
+        "b": "scDisInFact",
+        "old_gap": "1/4",
+        "post_gap": "-147431/1641388"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "near",
+    "margin": "1/4",
+    "rule": "strict",
+    "exit": "baseMLP",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      1039,
+      1039,
+      1039,
+      1524,
+      1039,
+      2632
+    ],
+    "directions": [
+      {
+        "a": "SCREEN",
+        "b": "scDisInFact",
+        "old_gap": "287993/901852",
+        "post_gap": "-50383/1803704"
+      },
+      {
+        "a": "baseReg",
+        "b": "scDisInFact",
+        "old_gap": "1/4",
+        "post_gap": "-71545/901852"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "biolord",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "near",
+    "margin": "1/4",
+    "rule": "strict",
+    "exit": "baseMLP",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      981182,
+      830347,
+      684561,
+      684561,
+      684561,
+      1611276
+    ],
+    "directions": [
+      {
+        "a": "SCREEN",
+        "b": "scDisInFact",
+        "old_gap": "1/4",
+        "post_gap": "-18285583/396132632"
+      },
+      {
+        "a": "baseReg",
+        "b": "scDisInFact",
+        "old_gap": "1/4",
+        "post_gap": "-1496705/28295188"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_5000",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 4,
+    "old_methods": 13,
+    "space": "near",
+    "margin": "1/4",
+    "rule": "strict",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      5193,
+      6620,
+      5193,
+      10690
+    ],
+    "directions": [
+      {
+        "a": "baseReg",
+        "b": "scDisInFact",
+        "old_gap": "1/4",
+        "post_gap": "-2031/71548"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_5000",
+    "entrant": "SCREEN",
+    "cases": 217,
+    "criteria": 4,
+    "old_methods": 13,
+    "space": "near",
+    "margin": "1/4",
+    "rule": "strict",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      9728,
+      5127,
+      5127,
+      7362
+    ],
+    "directions": [
+      {
+        "a": "scDisInFact",
+        "b": "baseControl",
+        "old_gap": "1/4",
+        "post_gap": "-229399/5933648"
+      }
+    ]
+  },
+  {
+    "view": "cellular_ood_5000",
+    "entrant": "baseMLP",
+    "cases": 217,
+    "criteria": 4,
+    "old_methods": 13,
+    "space": "near",
+    "margin": "1/4",
+    "rule": "strict",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      4920,
+      10357,
+      4920,
+      6043
+    ],
+    "directions": [
+      {
+        "a": "scDisInFact",
+        "b": "SCREEN",
+        "old_gap": "1901043/5694080",
+        "post_gap": "-79021/1423520"
+      },
+      {
+        "a": "scDisInFact",
+        "b": "baseReg",
+        "old_gap": "1/4",
+        "post_gap": "-48777/355880"
+      }
+    ]
+  },
+  {
+    "view": "chemical_single_5000",
+    "entrant": "trainMean",
+    "cases": 1008,
+    "criteria": 4,
+    "old_methods": 8,
+    "space": "near",
+    "margin": "1/4",
+    "rule": "strict",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      142901978,
+      100226019,
+      86835273,
+      76145370
+    ],
+    "directions": [
+      {
+        "a": "baseControl",
+        "b": "biolord",
+        "old_gap": "1/4",
+        "post_gap": "-37971091/266508795"
+      },
+      {
+        "a": "baseMLP",
+        "b": "biolord",
+        "old_gap": "1/4",
+        "post_gap": "-6463547827/81871501824"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "near",
+    "margin": "1/4",
+    "rule": "weak",
+    "exit": "SCREEN",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      202,
+      105,
+      105,
+      105,
+      105,
+      218
+    ],
+    "directions": [
+      {
+        "a": "baseReg",
+        "b": "scDisInFact",
+        "old_gap": "1/4",
+        "post_gap": "-373/30380"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "near",
+    "margin": "1/4",
+    "rule": "weak",
+    "exit": "baseMLP",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      3101,
+      1891,
+      1891,
+      1891,
+      1891,
+      4463
+    ],
+    "directions": [
+      {
+        "a": "SCREEN",
+        "b": "scDisInFact",
+        "old_gap": "1/4",
+        "post_gap": "-147431/1641388"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "near",
+    "margin": "1/4",
+    "rule": "weak",
+    "exit": "baseMLP",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      1039,
+      1039,
+      1039,
+      1524,
+      1039,
+      2632
+    ],
+    "directions": [
+      {
+        "a": "SCREEN",
+        "b": "scDisInFact",
+        "old_gap": "287993/901852",
+        "post_gap": "-50383/1803704"
+      },
+      {
+        "a": "baseReg",
+        "b": "scDisInFact",
+        "old_gap": "1/4",
+        "post_gap": "-71545/901852"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "biolord",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "near",
+    "margin": "1/4",
+    "rule": "weak",
+    "exit": "baseMLP",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      981182,
+      830347,
+      684561,
+      684561,
+      684561,
+      1611276
+    ],
+    "directions": [
+      {
+        "a": "SCREEN",
+        "b": "scDisInFact",
+        "old_gap": "1/4",
+        "post_gap": "-18285583/396132632"
+      },
+      {
+        "a": "baseReg",
+        "b": "scDisInFact",
+        "old_gap": "1/4",
+        "post_gap": "-1496705/28295188"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_5000",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 4,
+    "old_methods": 13,
+    "space": "near",
+    "margin": "1/4",
+    "rule": "weak",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      5193,
+      6620,
+      5193,
+      10690
+    ],
+    "directions": [
+      {
+        "a": "baseReg",
+        "b": "scDisInFact",
+        "old_gap": "1/4",
+        "post_gap": "-2031/71548"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_5000",
+    "entrant": "SCREEN",
+    "cases": 217,
+    "criteria": 4,
+    "old_methods": 13,
+    "space": "near",
+    "margin": "1/4",
+    "rule": "weak",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      9728,
+      5127,
+      5127,
+      7362
+    ],
+    "directions": [
+      {
+        "a": "scDisInFact",
+        "b": "baseControl",
+        "old_gap": "1/4",
+        "post_gap": "-229399/5933648"
+      }
+    ]
+  },
+  {
+    "view": "cellular_ood_5000",
+    "entrant": "baseMLP",
+    "cases": 217,
+    "criteria": 4,
+    "old_methods": 13,
+    "space": "near",
+    "margin": "1/4",
+    "rule": "weak",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      4920,
+      10357,
+      4920,
+      6043
+    ],
+    "directions": [
+      {
+        "a": "scDisInFact",
+        "b": "SCREEN",
+        "old_gap": "1901043/5694080",
+        "post_gap": "-79021/1423520"
+      },
+      {
+        "a": "scDisInFact",
+        "b": "baseReg",
+        "old_gap": "1/4",
+        "post_gap": "-48777/355880"
+      }
+    ]
+  },
+  {
+    "view": "chemical_single_5000",
+    "entrant": "trainMean",
+    "cases": 1008,
+    "criteria": 4,
+    "old_methods": 8,
+    "space": "near",
+    "margin": "1/4",
+    "rule": "weak",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      142901978,
+      100226019,
+      86835273,
+      76145370
+    ],
+    "directions": [
+      {
+        "a": "baseControl",
+        "b": "biolord",
+        "old_gap": "1/4",
+        "post_gap": "-37971091/266508795"
+      },
+      {
+        "a": "baseMLP",
+        "b": "biolord",
+        "old_gap": "1/4",
+        "post_gap": "-6463547827/81871501824"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "simplex",
+    "margin": "1/10",
+    "rule": "strict",
+    "exit": "SCREEN",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      5093,
+      2287,
+      0,
+      0,
+      0,
+      0
+    ],
+    "directions": [
+      {
+        "a": "baseMLP",
+        "b": "scDisInFact",
+        "old_gap": "1/10",
+        "post_gap": "-1277/177940"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "simplex",
+    "margin": "1/10",
+    "rule": "strict",
+    "exit": "baseMLP",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      7937,
+      0,
+      0,
+      0,
+      0,
+      5723
+    ],
+    "directions": [
+      {
+        "a": "SCREEN",
+        "b": "baseReg",
+        "old_gap": "1/10",
+        "post_gap": "-94326/741055"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "simplex",
+    "margin": "1/10",
+    "rule": "strict",
+    "exit": "SCREEN",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      356562841,
+      436127581,
+      0,
+      235422500,
+      0,
+      206945958
+    ],
+    "directions": [
+      {
+        "a": "baseMLP",
+        "b": "scDisInFact",
+        "old_gap": "1/10",
+        "post_gap": "-192691649/24364343360"
+      },
+      {
+        "a": "baseReg",
+        "b": "baseMLP",
+        "old_gap": "1/10",
+        "post_gap": "-192691649/24364343360"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "simplex",
+    "margin": "1/10",
+    "rule": "strict",
+    "exit": "baseMLP",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      332175434,
+      84139389,
+      0,
+      198669516,
+      0,
+      502455101
+    ],
+    "directions": [
+      {
+        "a": "SCREEN",
+        "b": "baseReg",
+        "old_gap": "1/10",
+        "post_gap": "-949326921/18652642960"
+      },
+      {
+        "a": "biolord",
+        "b": "scDisInFact",
+        "old_gap": "1/10",
+        "post_gap": "-949326921/18652642960"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "simplex",
+    "margin": "1/10",
+    "rule": "strict",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      0,
+      5299,
+      0,
+      0,
+      0,
+      2231
+    ],
+    "directions": [
+      {
+        "a": "SCREEN",
+        "b": "scDisInFact",
+        "old_gap": "1/10",
+        "post_gap": "-4569/77810"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "SCREEN",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "simplex",
+    "margin": "1/10",
+    "rule": "strict",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      10397,
+      0,
+      0,
+      7633,
+      0,
+      0
+    ],
+    "directions": [
+      {
+        "a": "CellOT",
+        "b": "scPRAM",
+        "old_gap": "1/10",
+        "post_gap": "-419549/3912510"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "simplex",
+    "margin": "1/10",
+    "rule": "strict",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      1788648,
+      3558391,
+      0,
+      0,
+      0,
+      1837171
+    ],
+    "directions": [
+      {
+        "a": "SCREEN",
+        "b": "scDisInFact",
+        "old_gap": "1/10",
+        "post_gap": "-5324371/141724870"
+      },
+      {
+        "a": "baseReg",
+        "b": "scDisInFact",
+        "old_gap": "1/10",
+        "post_gap": "-22147523/779486785"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "SCREEN",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "simplex",
+    "margin": "1/10",
+    "rule": "strict",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      302329,
+      0,
+      0,
+      2517733,
+      0,
+      2136328
+    ],
+    "directions": [
+      {
+        "a": "CellOT",
+        "b": "scPRAM",
+        "old_gap": "1/10",
+        "post_gap": "-35618621/215107326"
+      },
+      {
+        "a": "baseMLP",
+        "b": "baseReg",
+        "old_gap": "1/10",
+        "post_gap": "-66708871/1075536630"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "simplex",
+    "margin": "1/10",
+    "rule": "weak",
+    "exit": "SCREEN",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      5093,
+      2287,
+      0,
+      0,
+      0,
+      0
+    ],
+    "directions": [
+      {
+        "a": "baseMLP",
+        "b": "scDisInFact",
+        "old_gap": "1/10",
+        "post_gap": "-1277/177940"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "simplex",
+    "margin": "1/10",
+    "rule": "weak",
+    "exit": "baseMLP",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      7937,
+      0,
+      0,
+      0,
+      0,
+      5723
+    ],
+    "directions": [
+      {
+        "a": "SCREEN",
+        "b": "baseReg",
+        "old_gap": "1/10",
+        "post_gap": "-94326/741055"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "simplex",
+    "margin": "1/10",
+    "rule": "weak",
+    "exit": "SCREEN",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      96208737,
+      146683936,
+      0,
+      97930499,
+      0,
+      82943798
+    ],
+    "directions": [
+      {
+        "a": "baseMLP",
+        "b": "scDisInFact",
+        "old_gap": "1/10",
+        "post_gap": "0"
+      },
+      {
+        "a": "baseReg",
+        "b": "baseMLP",
+        "old_gap": "1/10",
+        "post_gap": "-192691649/8359766590"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "simplex",
+    "margin": "1/10",
+    "rule": "weak",
+    "exit": "baseMLP",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      214204595,
+      245268846,
+      0,
+      371580567,
+      0,
+      654910862
+    ],
+    "directions": [
+      {
+        "a": "SCREEN",
+        "b": "baseReg",
+        "old_gap": "1/10",
+        "post_gap": "0"
+      },
+      {
+        "a": "biolord",
+        "b": "scDisInFact",
+        "old_gap": "1/10",
+        "post_gap": "-2847980763/24804182830"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "simplex",
+    "margin": "1/10",
+    "rule": "weak",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      0,
+      5299,
+      0,
+      0,
+      0,
+      2231
+    ],
+    "directions": [
+      {
+        "a": "SCREEN",
+        "b": "scDisInFact",
+        "old_gap": "1/10",
+        "post_gap": "-4569/77810"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "SCREEN",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "simplex",
+    "margin": "1/10",
+    "rule": "weak",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      10397,
+      0,
+      0,
+      7633,
+      0,
+      0
+    ],
+    "directions": [
+      {
+        "a": "CellOT",
+        "b": "scPRAM",
+        "old_gap": "1/10",
+        "post_gap": "-419549/3912510"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "simplex",
+    "margin": "1/10",
+    "rule": "weak",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      1788648,
+      3558391,
+      0,
+      0,
+      0,
+      1837171
+    ],
+    "directions": [
+      {
+        "a": "SCREEN",
+        "b": "scDisInFact",
+        "old_gap": "1/10",
+        "post_gap": "-5324371/141724870"
+      },
+      {
+        "a": "baseReg",
+        "b": "scDisInFact",
+        "old_gap": "1/10",
+        "post_gap": "-22147523/779486785"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "SCREEN",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "simplex",
+    "margin": "1/10",
+    "rule": "weak",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      302329,
+      0,
+      0,
+      2517733,
+      0,
+      2136328
+    ],
+    "directions": [
+      {
+        "a": "CellOT",
+        "b": "scPRAM",
+        "old_gap": "1/10",
+        "post_gap": "-35618621/215107326"
+      },
+      {
+        "a": "baseMLP",
+        "b": "baseReg",
+        "old_gap": "1/10",
+        "post_gap": "-66708871/1075536630"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "simplex",
+    "margin": "1/4",
+    "rule": "strict",
+    "exit": "SCREEN",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      0,
+      7481,
+      0,
+      0,
+      0,
+      1907
+    ],
+    "directions": [
+      {
+        "a": "baseMLP",
+        "b": "scDisInFact",
+        "old_gap": "1/4",
+        "post_gap": "-207701/2037196"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "simplex",
+    "margin": "1/4",
+    "rule": "strict",
+    "exit": "baseMLP",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      0,
+      721,
+      0,
+      0,
+      0,
+      283
+    ],
+    "directions": [
+      {
+        "a": "SCREEN",
+        "b": "scDisInFact",
+        "old_gap": "1/4",
+        "post_gap": "-11052/54467"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "simplex",
+    "margin": "1/4",
+    "rule": "strict",
+    "exit": "SCREEN",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      0,
+      2162823,
+      0,
+      0,
+      2919080,
+      1727781
+    ],
+    "directions": [
+      {
+        "a": "baseMLP",
+        "b": "scDisInFact",
+        "old_gap": "1/4",
+        "post_gap": "-48341043/1477701428"
+      },
+      {
+        "a": "controlMean",
+        "b": "scDisInFact",
+        "old_gap": "1/4",
+        "post_gap": "-62659033/738850714"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "simplex",
+    "margin": "1/4",
+    "rule": "strict",
+    "exit": "baseMLP",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      658692,
+      1512283,
+      0,
+      0,
+      0,
+      702709
+    ],
+    "directions": [
+      {
+        "a": "SCREEN",
+        "b": "scDisInFact",
+        "old_gap": "1/4",
+        "post_gap": "-19914813/155897357"
+      },
+      {
+        "a": "baseReg",
+        "b": "scDisInFact",
+        "old_gap": "1/4",
+        "post_gap": "-7367007/89084204"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "simplex",
+    "margin": "1/4",
+    "rule": "strict",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      0,
+      0,
+      1751,
+      0,
+      0,
+      2105
+    ],
+    "directions": [
+      {
+        "a": "scPRAM",
+        "b": "scDisInFact",
+        "old_gap": "1/4",
+        "post_gap": "-499/119536"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "SCREEN",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "simplex",
+    "margin": "1/4",
+    "rule": "strict",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      0,
+      0,
+      0,
+      4339,
+      0,
+      4289
+    ],
+    "directions": [
+      {
+        "a": "CellOT",
+        "b": "scPRAM",
+        "old_gap": "1/4",
+        "post_gap": "-6483/624092"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "SCREEN",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "simplex",
+    "margin": "1/4",
+    "rule": "strict",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      0,
+      0,
+      2982301,
+      3114599,
+      0,
+      7411712
+    ],
+    "directions": [
+      {
+        "a": "biolord",
+        "b": "scPRAM",
+        "old_gap": "1/4",
+        "post_gap": "-16573223/2931368804"
+      },
+      {
+        "a": "scDisInFact",
+        "b": "scPRAM",
+        "old_gap": "1/4",
+        "post_gap": "-70620477/2931368804"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "baseMLP",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "simplex",
+    "margin": "1/4",
+    "rule": "strict",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      0,
+      221311,
+      1709003,
+      0,
+      0,
+      844638
+    ],
+    "directions": [
+      {
+        "a": "scDisInFact",
+        "b": "SCREEN",
+        "old_gap": "1/4",
+        "post_gap": "-13360307/301082292"
+      },
+      {
+        "a": "scDisInFact",
+        "b": "controlMean",
+        "old_gap": "1/4",
+        "post_gap": "-953881/19424664"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "simplex",
+    "margin": "1/4",
+    "rule": "weak",
+    "exit": "SCREEN",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      0,
+      7481,
+      0,
+      0,
+      0,
+      1907
+    ],
+    "directions": [
+      {
+        "a": "baseMLP",
+        "b": "scDisInFact",
+        "old_gap": "1/4",
+        "post_gap": "-207701/2037196"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "simplex",
+    "margin": "1/4",
+    "rule": "weak",
+    "exit": "baseMLP",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      0,
+      721,
+      0,
+      0,
+      0,
+      283
+    ],
+    "directions": [
+      {
+        "a": "SCREEN",
+        "b": "scDisInFact",
+        "old_gap": "1/4",
+        "post_gap": "-11052/54467"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "simplex",
+    "margin": "1/4",
+    "rule": "weak",
+    "exit": "SCREEN",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      0,
+      2162823,
+      0,
+      0,
+      2919080,
+      1727781
+    ],
+    "directions": [
+      {
+        "a": "baseMLP",
+        "b": "scDisInFact",
+        "old_gap": "1/4",
+        "post_gap": "-48341043/1477701428"
+      },
+      {
+        "a": "controlMean",
+        "b": "scDisInFact",
+        "old_gap": "1/4",
+        "post_gap": "-62659033/738850714"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "simplex",
+    "margin": "1/4",
+    "rule": "weak",
+    "exit": "baseMLP",
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      658692,
+      1512283,
+      0,
+      0,
+      0,
+      702709
+    ],
+    "directions": [
+      {
+        "a": "SCREEN",
+        "b": "scDisInFact",
+        "old_gap": "1/4",
+        "post_gap": "-19914813/155897357"
+      },
+      {
+        "a": "baseReg",
+        "b": "scDisInFact",
+        "old_gap": "1/4",
+        "post_gap": "-7367007/89084204"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "CellOT",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "simplex",
+    "margin": "1/4",
+    "rule": "weak",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      0,
+      0,
+      1751,
+      0,
+      0,
+      2105
+    ],
+    "directions": [
+      {
+        "a": "scPRAM",
+        "b": "scDisInFact",
+        "old_gap": "1/4",
+        "post_gap": "-499/119536"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "SCREEN",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "simplex",
+    "margin": "1/4",
+    "rule": "weak",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      0,
+      0,
+      0,
+      4339,
+      0,
+      4289
+    ],
+    "directions": [
+      {
+        "a": "CellOT",
+        "b": "scPRAM",
+        "old_gap": "1/4",
+        "post_gap": "-6483/624092"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "SCREEN",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "simplex",
+    "margin": "1/4",
+    "rule": "weak",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      0,
+      0,
+      2982301,
+      3114599,
+      0,
+      7411712
+    ],
+    "directions": [
+      {
+        "a": "biolord",
+        "b": "scPRAM",
+        "old_gap": "1/4",
+        "post_gap": "-16573223/2931368804"
+      },
+      {
+        "a": "scDisInFact",
+        "b": "scPRAM",
+        "old_gap": "1/4",
+        "post_gap": "-70620477/2931368804"
+      }
+    ]
+  },
+  {
+    "view": "cellular_iid_100",
+    "entrant": "baseMLP",
+    "cases": 217,
+    "criteria": 6,
+    "old_methods": 13,
+    "space": "simplex",
+    "margin": "1/4",
+    "rule": "weak",
+    "exit": null,
+    "metric_columns": [
+      "Rank_pcc",
+      "Rank_edistance",
+      "Rank_mse",
+      "Rank_deg",
+      "Rank_was",
+      "Rank_sym"
+    ],
+    "weights_proportional_to": [
+      0,
+      221311,
+      1709003,
+      0,
+      0,
+      844638
+    ],
+    "directions": [
+      {
+        "a": "scDisInFact",
+        "b": "SCREEN",
+        "old_gap": "1/4",
+        "post_gap": "-13360307/301082292"
+      },
+      {
+        "a": "scDisInFact",
+        "b": "controlMean",
+        "old_gap": "1/4",
+        "post_gap": "-953881/19424664"
+      }
+    ]
+  }
+]

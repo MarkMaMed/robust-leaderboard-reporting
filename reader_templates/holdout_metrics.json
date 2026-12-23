@@ -1,0 +1,11 @@
+{
+  "full_profile_labels": 14102,
+  "full_distinct_profiles": 14042,
+  "held_profile_labels": 166540,
+  "held_distinct_profiles": 166300,
+  "observed_edges": 1671,
+  "strict_loss_edges": 1671,
+  "strict_loss_and_qualification_edges": 1671,
+  "rosters_with_observed": 71,
+  "eligible_rosters": 142
+}

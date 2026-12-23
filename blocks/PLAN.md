@@ -1,0 +1,10 @@
+# Frozen analysis plan
+
+Population and rule. Use the twelve cleaned pooled primary ranking views and their archived Rank_ weak orders, omit incomplete cases as in the archive, and remove CPA from genetic views before computing competition ranks. Weights are common across both directions and live on the full simplex. A direction qualifies when its original average lead is at least 1/4 and is lost when its post-entry lead is nonpositive. One entrant is added and nobody departs.
+
+Profile family. Enumerate every incumbent as the default template, every distinct incumbent as the alternate template, and every observed DataSet value in a view as the exception. The entrant ties the selected incumbent in every criterion in all cases of the exception dataset and ties the default template in every other case. Include all constant templates. Count coverage by view, and use no frequency model.
+
+Primary computation. Derive the rank-sum changes from strict comparison counts within datasets. Exhaustively compute feasible pair losses with exact rational simplex clipping, pruning via single-direction feasibility and using pure-criterion witnesses if available. The earlier single-template and unrestricted graphs may pre-classify provable cases, subject to verifying the reported graph inclusions. Solve maximum independent sets and require closed integer upper bounds for every view.
+
+Verification. Independently parse the archived raw rank CSVs and directly rerank entrants in the exception profiles. Recheck edge witnesses in integer arithmetic. Independently verify exact graph optimization and, within the stated resources, cross-check pair feasibility by a second implementation. Check single-template <= dataset exception <= unrestricted <= separate for edge sets, with the reverse direction for one-loss lengths. Distinguish a newly added conflict from changes in optimal list length and give concrete checked examples and equality views. Report all twelve views, set-level comparisons, and ordinal/scenario limitations.
+

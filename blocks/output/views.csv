@@ -1,0 +1,13 @@
+view,cases,datasets,profiles,eligible,fixed_edges,exception_edges,unrestricted_edges,separate_edges,fixed_max,exception_max,exception_upper,unrestricted_max,separate_max,fixed_list_lost,exception_list_added,new_conflicts_on_fixed_list,exception_common_unrestricted,search_nodes
+cellular_iid_100,217,12,2198,152,250,360,3679,4119,86,80,80,45,38,13,7,17,41,1
+cellular_iid_5000,217,12,2198,150,302,453,2629,2995,82,77,77,48,43,13,8,12,39,5
+cellular_ood_100,215,12,2198,171,513,644,6435,7215,65,60,60,33,27,13,8,12,28,3
+cellular_ood_5000,217,12,2198,150,350,547,3484,3864,75,72,72,47,43,16,13,11,42,2
+chemical_combo_100,59,1,36,26,22,22,105,152,15,15,15,11,9,0,0,0,9,0
+chemical_combo_5000,59,1,36,22,5,5,24,28,17,17,17,15,15,0,0,0,14,0
+chemical_single_100,1008,3,225,64,147,264,969,1154,28,26,26,17,14,6,4,11,13,2
+chemical_single_5000,1008,3,225,58,56,117,342,406,38,34,34,26,25,6,2,9,20,0
+genetic_combo_100,654,4,742,166,532,1084,5451,6395,71,64,64,33,29,15,8,37,26,9
+genetic_combo_5000,654,4,742,142,284,1075,3290,3611,73,63,63,44,41,18,8,66,38,3
+genetic_single_100,2181,9,1652,149,453,1059,5102,5839,63,56,56,30,29,13,6,58,25,2
+genetic_single_5000,2181,9,1652,130,251,558,1845,2084,80,75,75,55,51,10,5,40,49,2

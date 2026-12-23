@@ -1,0 +1,3 @@
+# Secondary objective on frozen held-out graphs
+
+Exploratory follow-up after inspecting the longest-list tie sensitivity. Keep all 142 rosters, both full-simplex across-reader graphs, no exit and the same withheld restorations. Primary objective is length. Secondary objective is the worst valid coverage at equal weights across training templates. Evaluate uniform selection among all lists attaining both optima, and report some/every and the aggregate expected number of violating rosters. Use the recorded positions only for evaluation. Compare against pure length and retain adverse outcomes. No empirical distribution of user weights is assumed. Also measure whether the secondary objective has any effect when no equal-weight losses are possible.

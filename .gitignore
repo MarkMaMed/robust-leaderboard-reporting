@@ -1,0 +1,29 @@
+# Python, environments, editors and platform metadata
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+build/
+dist/
+
+# Local replay outputs, scratch files and downloaded raw inputs
+/replay-*/
+/outputs/
+/inputs/
+/figures/out/
+*.tmp
+/logs/
+.env
+.env.*
+*.pem
+*.key

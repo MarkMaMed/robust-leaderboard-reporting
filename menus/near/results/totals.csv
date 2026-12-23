@@ -1,0 +1,3 @@
+template,eligible,equal,per_edges,across_edges,per_length,across_length,per_coverage,across_coverage,per_conditional,across_conditional
+fixed,958,750,1351,3370,694,600,474,446,468,445
+exception,958,750,2891,7090,639,570,454,429,452,428

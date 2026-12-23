@@ -1,0 +1,15 @@
+cellular_iid_100: full table and 14 holdouts verified
+cellular_iid_5000: full table and 14 holdouts verified
+cellular_ood_100: full table and 14 holdouts verified
+cellular_ood_5000: full table and 14 holdouts verified
+chemical_combo_100: full table and 6 holdouts verified
+chemical_combo_5000: full table and 6 holdouts verified
+chemical_single_100: full table and 9 holdouts verified
+chemical_single_5000: full table and 9 holdouts verified
+genetic_combo_100: full table and 14 holdouts verified
+genetic_combo_5000: full table and 14 holdouts verified
+genetic_single_100: full table and 14 holdouts verified
+genetic_single_5000: full table and 14 holdouts verified
+all 12 {'eligible': 1380, 'profiles': 14102, 'fixed_edges': 8487, 'fixed_length': 345, 'exception_edges': 19806, 'exception_length': 342, 'fixed_common': 693, 'exception_common': 639}
+held 142 {'eligible': 15515, 'profiles': 166540, 'fixed_edges': 84906, 'fixed_length': 3890, 'exception_edges': 191886, 'exception_length': 3853, 'observed': 1671, 'affected': 71, 'fixed_captured': 802, 'fixed_exposed': 5, 'fixed_violations': 3, 'exception_captured': 1227, 'exception_exposed': 0, 'exception_violations': 0}
+sensitivity 142 {'strictly_observed': 1671, 'strict_affected': 71, 'fixed_strict_captured': 802, 'fixed_strict_exposed': 5, 'fixed_strict_violations': 3, 'fixed_some': 24, 'fixed_every': 0, 'fixed_some_strict': 24, 'fixed_possible_edges': 335, 'exception_strict_captured': 1227, 'exception_strict_exposed': 0, 'exception_strict_violations': 0, 'exception_some': 6, 'exception_every': 0, 'exception_some_strict': 6, 'exception_possible_edges': 54}
